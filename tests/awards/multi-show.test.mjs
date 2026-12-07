@@ -50,5 +50,26 @@ test("an earlier ceremony and confirmed editions work without conflating remaste
     assert.equal(rows[0].owned, true);
     assert.deepEqual(rows[0].library_game_ids.sort(), [1,2]);
     assert.equal(rows[1].game_id, 5);
+
+    const aliases = (await readdir("supabase/migrations")).find(name => name.endsWith("_award_release_aliases.sql"));
+    await db.exec(await readFile(`supabase/migrations/${aliases}`, "utf8"));
+    await db.exec(`
+      insert into games values
+        (8,'Silent Hill 2',481,'Unplayed',null,null),
+        (9,'Silent Hill 2',222341,'Completed',null,null),
+        (10,'Elden Ring',119133,'Completed',null,null),
+        (11,'Elden Ring: Shadow of the Erdtree',240009,'Completed',null,null);
+    `);
+    for (const year of [2001, 2024]) {
+      await db.query("select import_award_event($1::jsonb)", [JSON.stringify({
+        organization:"tga", year, ceremony_name:"Test", status:"incomplete", source_url:"https://example.org",
+        categories:[{key:"game-of-the-year",name:"Game of the Year",display_order:0,entries:[
+          {key:"silent",nominee_name:"Silent Hill 2",nominee_type:"game",status:"winner"},
+          {key:"expansion",nominee_name:"Elden Ring Shadow of the Erdtree",nominee_type:"game",status:"nominee"},
+        ]}],
+      })]);
+    }
+    const matches = (await db.query("select year,nominee_name,game_id from award_details where organization='tga' order by year,nominee_name")).rows;
+    assert.deepEqual(matches.map(row => row.game_id), [null, null, 11, 9]);
   } finally { await db.close(); }
 });

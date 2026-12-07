@@ -6,7 +6,7 @@ The GOTY showcase supports ceremony years, category anchors, search, winners, an
 
 ## Multi-show comparison
 
-The year picker uses award seasons across imported programs. Each event retains its ceremony date. The first comparison season is 2024, with D.I.C.E., Game Developers Choice, BAFTA, and Golden Joystick added alongside The Game Awards. The four new edition records are provisional. Their 78 categories include 24 Golden Joystick winners whose nominee lists are still pending. The source URL and coverage note are stored per edition.
+The year picker uses award seasons across imported programs. Each event retains its ceremony date. The first comparison season is 2024, with D.I.C.E., Game Developers Choice, BAFTA, and Golden Joystick added alongside The Game Awards. The four new edition records are provisional. Their 78 categories include all 24 Golden Joystick winners and the 21 published shortlists. Breakthrough, Critics’ Choice, and Streamers’ Choice have winner records. The source URL and coverage note are stored per edition.
 
 The 2024 data and edition-aware matching are installed by `supabase/migrations/20261207162123_multi_show_awards.sql` after the original awards migrations. Historical editions of the added programs can be imported using the same event format, including seasons before The Game Awards began. Older The Game Awards imports remain governed by their existing publication proofs.
 

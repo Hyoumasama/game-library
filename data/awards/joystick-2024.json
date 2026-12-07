@@ -5,7 +5,7 @@
   "ceremony_date": "2024-11-21",
   "status": "incomplete",
   "source_url": "https://www.gamesradar.com/games/here-are-all-the-golden-joystick-awards-2024-winners/",
-  "data_notes": "All winners are listed. The organizer’s complete nominee lists have not been imported.",
+  "data_notes": "Twenty-one published shortlists are included. Breakthrough, Critics’ Choice, and Streamers’ Choice are recorded from the winner announcement.",
   "categories": [
     {
       "key": "best-audio-design",
@@ -17,6 +17,46 @@
           "nominee_type": "game",
           "game_title": "Astro Bot",
           "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "balatro",
+          "nominee_name": "Balatro",
+          "nominee_type": "game",
+          "game_title": "Balatro",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "robobeat",
+          "nominee_name": "Robobeat",
+          "nominee_type": "game",
+          "game_title": "Robobeat",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "senuas-saga-hellblade-ii",
+          "nominee_name": "Senua's Saga: Hellblade II",
+          "nominee_type": "game",
+          "game_title": "Senua's Saga: Hellblade II",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "star-wars-outlaws",
+          "nominee_name": "Star Wars Outlaws",
+          "nominee_type": "game",
+          "game_title": "Star Wars Outlaws",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "still-wakes-the-deep",
+          "nominee_name": "Still Wakes the Deep",
+          "nominee_type": "game",
+          "game_title": "Still Wakes the Deep",
+          "status": "nominee",
           "image_url": null
         }
       ],
@@ -34,6 +74,46 @@
           "game_title": "Final Fantasy VII Rebirth",
           "status": "winner",
           "image_url": null
+        },
+        {
+          "key": "a-highland-song",
+          "nominee_name": "A Highland Song",
+          "nominee_type": "game",
+          "game_title": "A Highland Song",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "astro-bot",
+          "nominee_name": "Astro Bot",
+          "nominee_type": "game",
+          "game_title": "Astro Bot",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "hauntii",
+          "nominee_name": "Hauntii",
+          "nominee_type": "game",
+          "game_title": "Hauntii",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "silent-hill-2",
+          "nominee_name": "Silent Hill 2",
+          "nominee_type": "game",
+          "game_title": "Silent Hill 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "shin-megami-tensei-v-vengeance",
+          "nominee_name": "Shin Megami Tensei V: Vengeance",
+          "nominee_type": "game",
+          "game_title": "Shin Megami Tensei V: Vengeance",
+          "status": "nominee",
+          "image_url": null
         }
       ],
       "honorary": false,
@@ -49,6 +129,46 @@
           "nominee_type": "game",
           "game_title": "Final Fantasy VII Rebirth",
           "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "1000xresist",
+          "nominee_name": "1000xResist",
+          "nominee_type": "game",
+          "game_title": "1000xResist",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "emio-the-smiling-man-famicom-detective-club",
+          "nominee_name": "Emio - The Smiling Man: Famicom Detective Club",
+          "nominee_type": "game",
+          "game_title": "Emio - The Smiling Man: Famicom Detective Club",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "like-a-dragon-infinite-wealth",
+          "nominee_name": "Like a Dragon: Infinite Wealth",
+          "nominee_type": "game",
+          "game_title": "Like a Dragon: Infinite Wealth",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "lorelei-and-the-laser-eyes",
+          "nominee_name": "Lorelei and the Laser Eyes",
+          "nominee_type": "game",
+          "game_title": "Lorelei and the Laser Eyes",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "tactical-breach-wizards",
+          "nominee_name": "Tactical Breach Wizards",
+          "nominee_type": "game",
+          "game_title": "Tactical Breach Wizards",
+          "status": "nominee",
           "image_url": null
         }
       ],
@@ -66,6 +186,46 @@
           "game_title": "Helldivers 2",
           "status": "winner",
           "image_url": null
+        },
+        {
+          "key": "abiotic-factor",
+          "nominee_name": "Abiotic Factor",
+          "nominee_type": "game",
+          "game_title": "Abiotic Factor",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "ea-sports-college-football-25",
+          "nominee_name": "EA Sports College Football 25",
+          "nominee_type": "game",
+          "game_title": "EA Sports College Football 25",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "sons-of-the-forest",
+          "nominee_name": "Sons of the Forest",
+          "nominee_type": "game",
+          "game_title": "Sons of the Forest",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "tekken-8",
+          "nominee_name": "Tekken 8",
+          "nominee_type": "game",
+          "game_title": "Tekken 8",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "the-finals",
+          "nominee_name": "The Finals",
+          "nominee_type": "game",
+          "game_title": "The Finals",
+          "status": "nominee",
+          "image_url": null
         }
       ],
       "honorary": false,
@@ -81,6 +241,46 @@
           "nominee_type": "game",
           "game_title": "Black Myth: Wukong",
           "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "astro-bot",
+          "nominee_name": "Astro Bot",
+          "nominee_type": "game",
+          "game_title": "Astro Bot",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "harold-halibut",
+          "nominee_name": "Harold Halibut",
+          "nominee_type": "game",
+          "game_title": "Harold Halibut",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "metaphor-refantazio",
+          "nominee_name": "Metaphor: ReFantazio",
+          "nominee_type": "game",
+          "game_title": "Metaphor: ReFantazio",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "senuas-saga-hellblade-ii",
+          "nominee_name": "Senua's Saga: Hellblade II",
+          "nominee_type": "game",
+          "game_title": "Senua's Saga: Hellblade II",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "warhammer-40-000-space-marine-2",
+          "nominee_name": "Warhammer 40,000: Space Marine 2",
+          "nominee_type": "game",
+          "game_title": "Warhammer 40,000: Space Marine 2",
+          "status": "nominee",
           "image_url": null
         }
       ],
@@ -98,6 +298,78 @@
           "game_title": "Balatro",
           "status": "winner",
           "image_url": null
+        },
+        {
+          "key": "animal-well",
+          "nominee_name": "Animal Well",
+          "nominee_type": "game",
+          "game_title": "Animal Well",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "arco",
+          "nominee_name": "Arco",
+          "nominee_type": "game",
+          "game_title": "Arco",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "beyond-galaxyland",
+          "nominee_name": "Beyond Galaxyland",
+          "nominee_type": "game",
+          "game_title": "Beyond Galaxyland",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "conscript",
+          "nominee_name": "Conscript",
+          "nominee_type": "game",
+          "game_title": "Conscript",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "indika",
+          "nominee_name": "Indika",
+          "nominee_type": "game",
+          "game_title": "Indika",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "lorelei-and-the-laser-eyes",
+          "nominee_name": "Lorelei and the Laser Eyes",
+          "nominee_type": "game",
+          "game_title": "Lorelei and the Laser Eyes",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "thank-goodness-youre-here",
+          "nominee_name": "Thank Goodness You're Here!",
+          "nominee_type": "game",
+          "game_title": "Thank Goodness You're Here!",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "the-plucky-squire",
+          "nominee_name": "The Plucky Squire",
+          "nominee_type": "game",
+          "game_title": "The Plucky Squire",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "ultros",
+          "nominee_name": "Ultros",
+          "nominee_type": "game",
+          "game_title": "Ultros",
+          "status": "nominee",
+          "image_url": null
         }
       ],
       "honorary": false,
@@ -113,6 +385,78 @@
           "nominee_type": "game",
           "game_title": "Another Crab's Treasure",
           "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "arctic-eggs",
+          "nominee_name": "Arctic Eggs",
+          "nominee_type": "game",
+          "game_title": "Arctic Eggs",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "crow-country",
+          "nominee_name": "Crow Country",
+          "nominee_type": "game",
+          "game_title": "Crow Country",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "duck-detective-the-secret-salami",
+          "nominee_name": "Duck Detective: The Secret Salami",
+          "nominee_type": "game",
+          "game_title": "Duck Detective: The Secret Salami",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "i-am-your-beast",
+          "nominee_name": "I Am Your Beast",
+          "nominee_type": "game",
+          "game_title": "I Am Your Beast",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "little-kitty-big-city",
+          "nominee_name": "Little Kitty, Big City",
+          "nominee_type": "game",
+          "game_title": "Little Kitty, Big City",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "riven",
+          "nominee_name": "Riven",
+          "nominee_type": "game",
+          "game_title": "Riven",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "tactical-breach-wizards",
+          "nominee_name": "Tactical Breach Wizards",
+          "nominee_type": "game",
+          "game_title": "Tactical Breach Wizards",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "tiny-glade",
+          "nominee_name": "Tiny Glade",
+          "nominee_type": "game",
+          "game_title": "Tiny Glade",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "ufo-50",
+          "nominee_name": "UFO 50",
+          "nominee_type": "game",
+          "game_title": "UFO 50",
+          "status": "nominee",
           "image_url": null
         }
       ],
@@ -130,6 +474,46 @@
           "game_title": null,
           "status": "winner",
           "image_url": null
+        },
+        {
+          "key": "11-bit-studios",
+          "nominee_name": "11 Bit Studios",
+          "nominee_type": "team",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "arrowhead-game-studios",
+          "nominee_name": "Arrowhead Game Studios",
+          "nominee_type": "team",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "capcom",
+          "nominee_name": "Capcom",
+          "nominee_type": "team",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "digital-eclipse",
+          "nominee_name": "Digital Eclipse",
+          "nominee_type": "team",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "visual-concepts",
+          "nominee_name": "Visual Concepts",
+          "nominee_type": "team",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
         }
       ],
       "honorary": false,
@@ -146,6 +530,46 @@
           "game_title": "Final Fantasy VII Rebirth",
           "status": "winner",
           "image_url": null
+        },
+        {
+          "key": "kaiji-tang",
+          "nominee_name": "Kaiji Tang",
+          "nominee_type": "person",
+          "game_title": "Like a Dragon: Infinite Wealth",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "humberly-gonzalez",
+          "nominee_name": "Humberly Gonzalez",
+          "nominee_type": "person",
+          "game_title": "Star Wars Outlaws",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "luke-roberts",
+          "nominee_name": "Luke Roberts",
+          "nominee_type": "person",
+          "game_title": "Silent Hill 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "melina-juergens",
+          "nominee_name": "Melina Juergens",
+          "nominee_type": "person",
+          "game_title": "Senua's Saga: Hellblade II",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "sonequa-martin-green",
+          "nominee_name": "Sonequa Martin-Green",
+          "nominee_type": "person",
+          "game_title": "Asgard's Wrath 2",
+          "status": "nominee",
+          "image_url": null
         }
       ],
       "honorary": false,
@@ -161,6 +585,46 @@
           "nominee_type": "person",
           "game_title": "Final Fantasy VII Rebirth",
           "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "abbi-greenland-and-helen-goalen",
+          "nominee_name": "Abbi Greenland and Helen Goalen",
+          "nominee_type": "person",
+          "game_title": "Senua's Saga: Hellblade II",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "dawn-m-bennett",
+          "nominee_name": "Dawn M. Bennett",
+          "nominee_type": "person",
+          "game_title": "Persona 3 Reload",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "debra-wilson",
+          "nominee_name": "Debra Wilson",
+          "nominee_type": "person",
+          "game_title": "Suicide Squad",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "matt-berry",
+          "nominee_name": "Matt Berry",
+          "nominee_type": "person",
+          "game_title": "Thank Goodness You're Here!",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "neve-mcintosh",
+          "nominee_name": "Neve McIntosh",
+          "nominee_type": "person",
+          "game_title": "Still Wakes the Deep",
+          "status": "nominee",
           "image_url": null
         }
       ],
@@ -194,6 +658,94 @@
           "game_title": "Minecraft",
           "status": "winner",
           "image_url": null
+        },
+        {
+          "key": "apex-legends",
+          "nominee_name": "Apex Legends",
+          "nominee_type": "game",
+          "game_title": "Apex Legends",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "counter-strike-2",
+          "nominee_name": "Counter-Strike 2",
+          "nominee_type": "game",
+          "game_title": "Counter-Strike 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "ea-sports-fc",
+          "nominee_name": "EA Sports FC",
+          "nominee_type": "game",
+          "game_title": "EA Sports FC",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "dota-2",
+          "nominee_name": "Dota 2",
+          "nominee_type": "game",
+          "game_title": "Dota 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "fortnite",
+          "nominee_name": "Fortnite",
+          "nominee_type": "game",
+          "game_title": "Fortnite",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "gta-online",
+          "nominee_name": "GTA Online",
+          "nominee_type": "game",
+          "game_title": "GTA Online",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "naraka-bladepoint",
+          "nominee_name": "Naraka: Bladepoint",
+          "nominee_type": "game",
+          "game_title": "Naraka: Bladepoint",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "roblox",
+          "nominee_name": "Roblox",
+          "nominee_type": "game",
+          "game_title": "Roblox",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "tom-clancys-rainbow-six-siege",
+          "nominee_name": "Tom Clancy's Rainbow Six Siege",
+          "nominee_type": "game",
+          "game_title": "Tom Clancy's Rainbow Six Siege",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "valorant",
+          "nominee_name": "Valorant",
+          "nominee_type": "game",
+          "game_title": "Valorant",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "warframe",
+          "nominee_name": "Warframe",
+          "nominee_type": "game",
+          "game_title": "Warframe",
+          "status": "nominee",
+          "image_url": null
         }
       ],
       "honorary": false,
@@ -209,6 +761,94 @@
           "nominee_type": "game",
           "game_title": "Honkai: Star Rail",
           "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "call-of-duty-warzone-mobile",
+          "nominee_name": "Call of Duty: Warzone Mobile",
+          "nominee_type": "game",
+          "game_title": "Call of Duty: Warzone Mobile",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "free-fire",
+          "nominee_name": "Free Fire",
+          "nominee_type": "game",
+          "game_title": "Free Fire",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "roblox",
+          "nominee_name": "Roblox",
+          "nominee_type": "game",
+          "game_title": "Roblox",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "marvel-snap",
+          "nominee_name": "Marvel Snap",
+          "nominee_type": "game",
+          "game_title": "Marvel Snap",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "monopoly-go",
+          "nominee_name": "Monopoly Go!",
+          "nominee_type": "game",
+          "game_title": "Monopoly Go!",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "mini-motorways",
+          "nominee_name": "Mini Motorways",
+          "nominee_type": "game",
+          "game_title": "Mini Motorways",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "pubg-battlegrounds",
+          "nominee_name": "PUBG: Battlegrounds",
+          "nominee_type": "game",
+          "game_title": "PUBG: Battlegrounds",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "squad-busters",
+          "nominee_name": "Squad Busters",
+          "nominee_type": "game",
+          "game_title": "Squad Busters",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "star-wars-hunters",
+          "nominee_name": "Star Wars: Hunters",
+          "nominee_type": "game",
+          "game_title": "Star Wars: Hunters",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "subway-surfers",
+          "nominee_name": "Subway Surfers",
+          "nominee_type": "game",
+          "game_title": "Subway Surfers",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "the-sims-mobile",
+          "nominee_name": "The Sims Mobile",
+          "nominee_type": "game",
+          "game_title": "The Sims Mobile",
+          "status": "nominee",
           "image_url": null
         }
       ],
@@ -226,6 +866,46 @@
           "game_title": "Satisfactory",
           "status": "winner",
           "image_url": null
+        },
+        {
+          "key": "animal-well",
+          "nominee_name": "Animal Well",
+          "nominee_type": "game",
+          "game_title": "Animal Well",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "balatro",
+          "nominee_name": "Balatro",
+          "nominee_type": "game",
+          "game_title": "Balatro",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "frostpunk-2",
+          "nominee_name": "Frostpunk 2",
+          "nominee_type": "game",
+          "game_title": "Frostpunk 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "tactical-breach-wizards",
+          "nominee_name": "Tactical Breach Wizards",
+          "nominee_type": "game",
+          "game_title": "Tactical Breach Wizards",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "ufo-50",
+          "nominee_name": "UFO 50",
+          "nominee_type": "game",
+          "game_title": "UFO 50",
+          "status": "nominee",
+          "image_url": null
         }
       ],
       "honorary": false,
@@ -242,6 +922,46 @@
           "game_title": "Helldivers 2",
           "status": "winner",
           "image_url": null
+        },
+        {
+          "key": "astro-bot",
+          "nominee_name": "Astro Bot",
+          "nominee_type": "game",
+          "game_title": "Astro Bot",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "dragons-dogma-2",
+          "nominee_name": "Dragon's Dogma 2",
+          "nominee_type": "game",
+          "game_title": "Dragon's Dogma 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "final-fantasy-vii-rebirth",
+          "nominee_name": "Final Fantasy VII Rebirth",
+          "nominee_type": "game",
+          "game_title": "Final Fantasy VII Rebirth",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "prince-of-persia-the-lost-crown",
+          "nominee_name": "Prince of Persia: The Lost Crown",
+          "nominee_type": "game",
+          "game_title": "Prince of Persia: The Lost Crown",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "the-legend-of-zelda-echoes-of-wisdom",
+          "nominee_name": "The Legend of Zelda: Echoes of Wisdom",
+          "nominee_type": "game",
+          "game_title": "The Legend of Zelda: Echoes of Wisdom",
+          "status": "nominee",
+          "image_url": null
         }
       ],
       "honorary": false,
@@ -257,6 +977,158 @@
           "nominee_type": "game",
           "game_title": "Grand Theft Auto VI",
           "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "atomfall",
+          "nominee_name": "Atomfall",
+          "nominee_type": "game",
+          "game_title": "Atomfall",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "assassins-creed-shadows",
+          "nominee_name": "Assassin's Creed Shadows",
+          "nominee_type": "game",
+          "game_title": "Assassin's Creed Shadows",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "sid-meiers-civilization-vii",
+          "nominee_name": "Sid Meier's Civilization VII",
+          "nominee_type": "game",
+          "game_title": "Sid Meier's Civilization VII",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "clair-obscur-expedition-33",
+          "nominee_name": "Clair Obscur: Expedition 33",
+          "nominee_type": "game",
+          "game_title": "Clair Obscur: Expedition 33",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "deadlock",
+          "nominee_name": "Deadlock",
+          "nominee_type": "game",
+          "game_title": "Deadlock",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "death-stranding-2-on-the-beach",
+          "nominee_name": "Death Stranding 2: On The Beach",
+          "nominee_type": "game",
+          "game_title": "Death Stranding 2: On The Beach",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "doom-the-dark-ages",
+          "nominee_name": "Doom: The Dark Ages",
+          "nominee_type": "game",
+          "game_title": "Doom: The Dark Ages",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "exodus",
+          "nominee_name": "Exodus",
+          "nominee_type": "game",
+          "game_title": "Exodus",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "fable",
+          "nominee_name": "Fable",
+          "nominee_type": "game",
+          "game_title": "Fable",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "ghost-of-yotei",
+          "nominee_name": "Ghost of Yotei",
+          "nominee_type": "game",
+          "game_title": "Ghost of Yōtei",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "hollow-knight-silksong",
+          "nominee_name": "Hollow Knight: Silksong",
+          "nominee_type": "game",
+          "game_title": "Hollow Knight: Silksong",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "indiana-jones-and-the-great-circle",
+          "nominee_name": "Indiana Jones and the Great Circle",
+          "nominee_type": "game",
+          "game_title": "Indiana Jones and the Great Circle",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "kingdom-come-deliverance-ii",
+          "nominee_name": "Kingdom Come: Deliverance II",
+          "nominee_type": "game",
+          "game_title": "Kingdom Come: Deliverance II",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "light-no-fire",
+          "nominee_name": "Light No Fire",
+          "nominee_type": "game",
+          "game_title": "Light No Fire",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "mafia-the-old-country",
+          "nominee_name": "Mafia: The Old Country",
+          "nominee_type": "game",
+          "game_title": "Mafia: The Old Country",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "monster-hunter-wilds",
+          "nominee_name": "Monster Hunter Wilds",
+          "nominee_type": "game",
+          "game_title": "Monster Hunter Wilds",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "skate",
+          "nominee_name": "Skate.",
+          "nominee_type": "game",
+          "game_title": "Skate.",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "slay-the-spire-2",
+          "nominee_name": "Slay the Spire 2",
+          "nominee_type": "game",
+          "game_title": "Slay the Spire 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "south-of-midnight",
+          "nominee_name": "South of Midnight",
+          "nominee_type": "game",
+          "game_title": "South of Midnight",
+          "status": "nominee",
           "image_url": null
         }
       ],
@@ -290,6 +1162,46 @@
           "game_title": "Elden Ring: Shadow of the Erdtree",
           "status": "winner",
           "image_url": null
+        },
+        {
+          "key": "alan-wake-2-expansion-pass",
+          "nominee_name": "Alan Wake 2 Expansion Pass",
+          "nominee_type": "game",
+          "game_title": "Alan Wake 2 Expansion Pass",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "destiny-2-the-final-shape",
+          "nominee_name": "Destiny 2: The Final Shape",
+          "nominee_type": "game",
+          "game_title": "Destiny 2: The Final Shape",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "diablo-iv-vessel-of-hatred",
+          "nominee_name": "Diablo IV: Vessel of Hatred",
+          "nominee_type": "game",
+          "game_title": "Diablo IV: Vessel of Hatred",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "god-of-war-ragnar-k-valhalla",
+          "nominee_name": "God of War Ragnarök: Valhalla",
+          "nominee_type": "game",
+          "game_title": "God of War Ragnarök: Valhalla",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "world-of-warcraft-the-war-within",
+          "nominee_name": "World of Warcraft: The War Within",
+          "nominee_type": "game",
+          "game_title": "World of Warcraft: The War Within",
+          "status": "nominee",
+          "image_url": null
         }
       ],
       "honorary": false,
@@ -305,6 +1217,46 @@
           "nominee_type": "other",
           "game_title": null,
           "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "asus-rog-zephyrus-g14-2024",
+          "nominee_name": "Asus ROG Zephyrus G14 (2024)",
+          "nominee_type": "other",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "backbone-one-2nd-gen",
+          "nominee_name": "Backbone One (2nd Gen)",
+          "nominee_type": "other",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "lg-ultragear-32gs95ue",
+          "nominee_name": "LG UltraGear 32GS95UE",
+          "nominee_type": "other",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "nvidia-geforce-rtx-4070-super",
+          "nominee_name": "Nvidia GeForce RTX 4070 Super",
+          "nominee_type": "other",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "turtle-beach-stealth-ultra",
+          "nominee_name": "Turtle Beach Stealth Ultra",
+          "nominee_type": "other",
+          "game_title": null,
+          "status": "nominee",
           "image_url": null
         }
       ],
@@ -322,6 +1274,46 @@
           "game_title": "Lethal Company",
           "status": "winner",
           "image_url": null
+        },
+        {
+          "key": "enshrouded",
+          "nominee_name": "Enshrouded",
+          "nominee_type": "game",
+          "game_title": "Enshrouded",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "deep-rock-galactic-survivor",
+          "nominee_name": "Deep Rock Galactic: Survivor",
+          "nominee_type": "game",
+          "game_title": "Deep Rock Galactic: Survivor",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "hades-ii",
+          "nominee_name": "Hades II",
+          "nominee_type": "game",
+          "game_title": "Hades II",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "manor-lords",
+          "nominee_name": "Manor Lords",
+          "nominee_type": "game",
+          "game_title": "Manor Lords",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "palworld",
+          "nominee_name": "Palworld",
+          "nominee_type": "game",
+          "game_title": "Palworld",
+          "status": "nominee",
+          "image_url": null
         }
       ],
       "honorary": false,
@@ -337,6 +1329,46 @@
           "nominee_type": "other",
           "game_title": null,
           "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "caravan-sandwitch-launch-trailer",
+          "nominee_name": "Caravan Sandwitch - Launch Trailer",
+          "nominee_type": "other",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "death-stranding-2-on-the-beach-state-of-play-announce-trailer",
+          "nominee_name": "Death Stranding 2: On The Beach - State of Play Announce Trailer",
+          "nominee_type": "other",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "kingmakers-official-announcement-trailer",
+          "nominee_name": "Kingmakers - Official Announcement Trailer",
+          "nominee_type": "other",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "sid-meiers-civilization-vii-narrator-reveal-trailer",
+          "nominee_name": "Sid Meier's Civilization VII - Narrator Reveal Trailer",
+          "nominee_type": "other",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "the-plucky-squire-launch-trailer",
+          "nominee_name": "The Plucky Squire - Launch Trailer",
+          "nominee_type": "other",
+          "game_title": null,
+          "status": "nominee",
           "image_url": null
         }
       ],
@@ -370,6 +1402,46 @@
           "game_title": null,
           "status": "winner",
           "image_url": null
+        },
+        {
+          "key": "borderlands",
+          "nominee_name": "Borderlands",
+          "nominee_type": "adaptation",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "halo-season-2",
+          "nominee_name": "Halo Season 2",
+          "nominee_type": "adaptation",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "knuckles",
+          "nominee_name": "Knuckles",
+          "nominee_type": "adaptation",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "like-a-dragon-yakuza",
+          "nominee_name": "Like a Dragon: Yakuza",
+          "nominee_type": "adaptation",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "tomb-raider-the-legend-of-lara-croft",
+          "nominee_name": "Tomb Raider: The Legend of Lara Croft",
+          "nominee_type": "adaptation",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
         }
       ],
       "honorary": false,
@@ -386,10 +1458,102 @@
           "game_title": "Black Myth: Wukong",
           "status": "winner",
           "image_url": null
+        },
+        {
+          "key": "animal-well",
+          "nominee_name": "Animal Well",
+          "nominee_type": "game",
+          "game_title": "Animal Well",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "astro-bot",
+          "nominee_name": "Astro Bot",
+          "nominee_type": "game",
+          "game_title": "Astro Bot",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "balatro",
+          "nominee_name": "Balatro",
+          "nominee_type": "game",
+          "game_title": "Balatro",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "call-of-duty-black-ops-6",
+          "nominee_name": "Call of Duty: Black Ops 6",
+          "nominee_type": "game",
+          "game_title": "Call of Duty: Black Ops 6",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "dragon-age-the-veilguard",
+          "nominee_name": "Dragon Age: The Veilguard",
+          "nominee_type": "game",
+          "game_title": "Dragon Age: The Veilguard",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "final-fantasy-vii-rebirth",
+          "nominee_name": "Final Fantasy VII Rebirth",
+          "nominee_type": "game",
+          "game_title": "Final Fantasy VII Rebirth",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "helldivers-2",
+          "nominee_name": "Helldivers 2",
+          "nominee_type": "game",
+          "game_title": "Helldivers 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "metaphor-refantazio",
+          "nominee_name": "Metaphor: ReFantazio",
+          "nominee_type": "game",
+          "game_title": "Metaphor: ReFantazio",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "satisfactory",
+          "nominee_name": "Satisfactory",
+          "nominee_type": "game",
+          "game_title": "Satisfactory",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "silent-hill-2",
+          "nominee_name": "Silent Hill 2",
+          "nominee_type": "game",
+          "game_title": "Silent Hill 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "tekken-8",
+          "nominee_name": "Tekken 8",
+          "nominee_type": "game",
+          "game_title": "Tekken 8",
+          "status": "nominee",
+          "image_url": null
         }
       ],
       "honorary": false,
       "display_order": 230
     }
+  ],
+  "nominee_sources": [
+    "https://www.forbes.com/sites/mattgardner1/2024/10/04/2024-golden-joystick-awards-nominations-a-big-year-for-indie-games/",
+    "https://www.forbes.com/sites/mattgardner1/2024/11/04/2024-golden-joysticks-unveils-intriguing-game-of-the-year-shortlist/"
   ]
 }

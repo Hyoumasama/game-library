@@ -8,12 +8,25 @@ import type { AwardEvent } from "@/lib/server/awards";
 import TrophyIcon from "./TrophyIcon";
 import { useIsAdmin } from "@/lib/useAdminStatus";
 
-function EntryCard({ entry, featured = false, published }: { entry: Award; featured?: boolean; published: boolean }) {
+function EntryCard({ entry, featured = false }: { entry: Award; featured?: boolean }) {
   const winner = entry.status === "winner";
-  const body = <><div className={`relative overflow-hidden rounded-xl bg-zinc-900 ${featured ? "aspect-[16/11]" : "aspect-[4/3]"}`}>
-    {entry.image_url ? <SafeImage src={entry.image_url} alt={entry.nominee_name} fill loading={featured ? "eager" : "lazy"} sizes={featured ? "(min-width: 768px) 45vw, 90vw" : "(min-width: 1024px) 15vw, 40vw"} className="object-cover motion-safe:transition-transform motion-safe:duration-700 motion-safe:group-hover:scale-105"/> : <div className="flex h-full items-center justify-center bg-[radial-gradient(ellipse_at_top,rgba(251,191,36,.12),transparent_70%)]"><TrophyIcon status={entry.status} className={`${featured ? "h-20 w-20" : "h-10 w-10"} text-amber-200/40`}/></div>}
-    <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black to-transparent p-3 pt-12"><span className={`inline-flex items-center gap-1 text-[10px] font-black uppercase tracking-widest ${winner ? "text-amber-200" : "text-zinc-300"}`}><TrophyIcon status={entry.status} className="h-6 w-5"/>{winner ? published ? "Winner" : "Reported winner" : "Nominee"}</span></div>
-  </div><div className="px-1 pb-1 pt-3"><h3 className={`${featured ? "text-2xl" : "text-sm"} font-bold leading-snug`}>{entry.nominee_name}</h3>{entry.nominee_type !== "game" && <p className="mt-1 text-xs text-zinc-500">{entry.game_title || entry.nominee_type}</p>}<p className={`mt-2 text-[10px] font-bold uppercase tracking-wider ${entry.owned ? "text-cyan-300" : "text-zinc-500"}`}>{entry.owned ? "In your library" : entry.game_id ? "On your wishlist" : entry.nominee_type === "game" ? "Outside your library" : ""}</p></div></>;
+  const trophy = <TrophyIcon organization={entry.organization} status={entry.status} className={featured ? "h-20 w-20" : "h-10 w-10"} />;
+  const body = <>
+    <div className={`relative overflow-hidden rounded-xl bg-zinc-900 ${featured ? "aspect-[16/11]" : "aspect-[4/3]"}`}>
+      {entry.image_url ? <>
+        <SafeImage src={entry.image_url} alt="" fill loading={featured ? "eager" : "lazy"}
+          sizes={featured ? "(min-width: 1024px) 22vw, 78vw" : "(min-width: 1024px) 11vw, 45vw"}
+          className="object-cover motion-safe:transition-transform motion-safe:duration-700 motion-safe:group-hover:scale-105" />
+        {winner && <span className="absolute bottom-2 right-2 rounded-lg bg-black/65 p-1">
+          <TrophyIcon organization={entry.organization} status="winner" className="h-7 w-7" />
+        </span>}
+      </> : <div className="flex h-full items-center justify-center bg-[radial-gradient(ellipse_at_top,rgba(251,191,36,.12),transparent_70%)]">{trophy}</div>}
+    </div>
+    <div className="px-1 pb-1 pt-3">
+      <h3 className={`${featured ? "text-xl" : "text-sm"} font-bold leading-snug`}>{entry.nominee_name}</h3>
+      {entry.nominee_type !== "game" && entry.game_title && <p className="mt-1 text-xs text-zinc-500">{entry.game_title}</p>}
+    </div>
+  </>;
   const style = `group block min-w-0 overflow-hidden rounded-2xl border p-2 motion-safe:transition-all motion-safe:duration-300 motion-safe:hover:-translate-y-1 ${winner ? "border-amber-300/35 bg-amber-300/[.04] shadow-[0_0_25px_rgba(251,191,36,.06)]" : "border-zinc-800 bg-zinc-950/60"} ${entry.game_id ? "hover:border-cyan-300/60 focus-visible:outline-2 focus-visible:outline-cyan-300" : ""}`;
   return entry.game_id ? <Link href={`/game/${entry.game_id}`} className={style}>{body}</Link> : <article className={style}>{body}</article>;
 }
@@ -100,20 +113,17 @@ export default function AwardsShowcase({ events, event, entries }: { events: Awa
           style={{ "--show-count": category.columns.length } as React.CSSProperties}>
           {category.columns.map(({ edition, winners, nominees }) => {
             const show = awardShows[edition.award_organization] ?? edition.ceremony_name;
-            const published = edition.status === "published";
             const exactName = (winners[0] ?? nominees[0]).category_name;
             return <div key={edition.id} className={`w-[78%] max-w-xs shrink-0 snap-start sm:w-[42%] lg:w-auto ${category.columns.length === 1 ? "lg:max-w-md" : "lg:max-w-none"}`}>
               <div className="mb-2 md:min-h-20">
                 <a className="text-sm font-bold hover:underline" href={edition.source_url}>{show}</a>
                 <p className="text-xs text-zinc-400">{exactName}{edition.ceremony_date ? ` · ${edition.ceremony_date.slice(0, 4)} ceremony` : ""}</p>
               </div>
-              <div className="space-y-2">{winners.map(entry => <EntryCard key={entry.id} entry={entry} featured published={published}/>)}</div>
+              <div className="space-y-2">{winners.map(entry => <EntryCard key={entry.id} entry={entry} featured/>)}</div>
               {nominees.length > 0 && <div className="mt-4 hidden lg:block">
                 <h3 className="mb-2 text-sm font-semibold">Nominees</h3>
-                <div className="grid grid-cols-2 gap-2">{nominees.map(entry => <EntryCard key={entry.id} entry={entry} published={published}/>)}</div>
+                <div className="grid grid-cols-2 gap-2">{nominees.map(entry => <EntryCard key={entry.id} entry={entry}/>)}</div>
               </div>}
-              {filter === "all" && !search.trim() && !nominees.length && edition.award_organization === "joystick" &&
-                <p className="mt-3 text-xs text-zinc-500">Nominee list pending</p>}
             </div>;
           })}
         </div>
@@ -124,7 +134,7 @@ export default function AwardsShowcase({ events, event, entries }: { events: Awa
               {withNominees.map(({ edition }) => <option key={edition.id} value={edition.award_organization}>{awardShows[edition.award_organization] ?? edition.ceremony_name}</option>)}
             </select>
           </label>
-          <div className="mt-3 grid grid-cols-2 gap-2">{selected.nominees.map(entry => <EntryCard key={entry.id} entry={entry} published={selected.edition.status === "published"}/>)}</div>
+          <div className="mt-3 grid grid-cols-2 gap-2">{selected.nominees.map(entry => <EntryCard key={entry.id} entry={entry}/>)}</div>
         </div>}
       </section>;
     })}</div>

@@ -59,7 +59,7 @@ export type Award = {
   display_order: number; year: number; organization: string; event_status?: string; owned: boolean;
   library_game_ids?: number[];
 };
-export type AwardSummary = { wins: number; nominations: number; goty: boolean; label: string };
+export type AwardSummary = { wins: number; nominations: number; goty: boolean; label: string; organization?: string };
 // Deliberately retain edition, remake, DLC and collection words, numbers, and accents.
 export function normalizeAwardTitle(title: string) {
   return title.normalize("NFC").toLowerCase().replace(/[™®]/g, "").replace(/[’‘]/g, "'").replace(/\s+/g, " ").trim();
@@ -93,7 +93,7 @@ export function summarizeAwards(entries: Award[]): AwardSummary | undefined {
   if (!entries.length) return;
   const sorted = [...entries].sort((a,b) => Number(b.status === "winner") - Number(a.status === "winner") || Number(comparisonCategory(b.organization ?? "tga", b.category_key) === "game-of-the-year") - Number(comparisonCategory(a.organization ?? "tga", a.category_key) === "game-of-the-year") || b.year-a.year);
   const best = sorted[0];
-  return { wins: entries.filter(e => e.status === "winner").length, nominations: entries.length,
+  return { organization: best.organization, wins: entries.filter(e => e.status === "winner").length, nominations: entries.length,
     goty: entries.some(e => e.status === "winner" && comparisonCategory(e.organization ?? "tga", e.category_key) === "game-of-the-year"),
     label: `${best.category_name} ${best.status === "winner" ? "Winner" : "Nominee"} — ${best.year}${entries.length > 1 ? ` · ${entries.length} nominations, ${entries.filter(e => e.status === "winner").length} wins` : ""}` };
 }
