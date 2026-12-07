@@ -32,7 +32,7 @@ export async function GET(request: Request) {
     return Response.json({ games: data });
   }
   const page = Math.max(1, Math.min(1000, Number(params.get("page")) || 1));
-  const { data, error, count } = await supabase.from("award_entries").select("id,nominee_name,nominee_type,game_title,match_method,award_events(year),award_categories(name)", { count: "exact" }).is("game_id", null).in("nominee_type", ["game", "person"]).or("nominee_type.eq.game,game_title.not.is.null").order("id").range((page-1)*30,page*30-1);
+  const { data, error, count } = await supabase.from("award_entries").select("id,nominee_name,nominee_type,game_title,match_method,award_events(year,award_organization),award_categories(name)", { count: "exact" }).is("game_id", null).in("nominee_type", ["game", "person"]).or("nominee_type.eq.game,game_title.not.is.null").order("id").range((page-1)*30,page*30-1);
   if (error) return Response.json({ error: "Unable to load review queue. Apply the awards migration and import first." }, { status: 500 });
   return Response.json({ entries: data, count, page });
 }

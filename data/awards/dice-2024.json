@@ -1,0 +1,1123 @@
+{
+  "organization": "dice",
+  "year": 2024,
+  "ceremony_name": "28th D.I.C.E. Awards",
+  "ceremony_date": "2025-02-13",
+  "status": "incomplete",
+  "source_url": "https://en.wikipedia.org/wiki/28th_Annual_D.I.C.E._Awards",
+  "data_notes": "Winners and nominees transcribed from the linked edition record. Independent source review is pending.",
+  "categories": [
+    {
+      "key": "game-of-the-year",
+      "name": "Game of the Year",
+      "entries": [
+        {
+          "key": "astro-bot",
+          "nominee_name": "Astro Bot",
+          "nominee_type": "game",
+          "game_title": "Astro Bot",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "balatro",
+          "nominee_name": "Balatro",
+          "nominee_type": "game",
+          "game_title": "Balatro",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "black-myth-wukong",
+          "nominee_name": "Black Myth: Wukong",
+          "nominee_type": "game",
+          "game_title": "Black Myth: Wukong",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "helldivers-2",
+          "nominee_name": "Helldivers 2",
+          "nominee_type": "game",
+          "game_title": "Helldivers 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "indiana-jones-and-the-great-circle",
+          "nominee_name": "Indiana Jones and the Great Circle",
+          "nominee_type": "game",
+          "game_title": "Indiana Jones and the Great Circle",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 0
+    },
+    {
+      "key": "online-game-of-the-year",
+      "name": "Online Game of the Year",
+      "entries": [
+        {
+          "key": "helldivers-2",
+          "nominee_name": "Helldivers 2",
+          "nominee_type": "game",
+          "game_title": "Helldivers 2",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "call-of-duty-black-ops-6",
+          "nominee_name": "Call of Duty: Black Ops 6",
+          "nominee_type": "game",
+          "game_title": "Call of Duty: Black Ops 6",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "diablo-iv-vessel-of-hatred",
+          "nominee_name": "Diablo IV: Vessel of Hatred",
+          "nominee_type": "game",
+          "game_title": "Diablo IV: Vessel of Hatred",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "marvel-rivals",
+          "nominee_name": "Marvel Rivals",
+          "nominee_type": "game",
+          "game_title": "Marvel Rivals",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "warhammer-40-000-space-marine-2",
+          "nominee_name": "Warhammer 40,000: Space Marine 2",
+          "nominee_type": "game",
+          "game_title": "Warhammer 40,000: Space Marine 2",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 10
+    },
+    {
+      "key": "mobile-game-of-the-year",
+      "name": "Mobile Game of the Year",
+      "entries": [
+        {
+          "key": "balatro",
+          "nominee_name": "Balatro",
+          "nominee_type": "game",
+          "game_title": "Balatro",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "halls-of-torment",
+          "nominee_name": "Halls of Torment",
+          "nominee_type": "game",
+          "game_title": "Halls of Torment",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "monument-valley-3",
+          "nominee_name": "Monument Valley 3",
+          "nominee_type": "game",
+          "game_title": "Monument Valley 3",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "paper-trail",
+          "nominee_name": "Paper Trail",
+          "nominee_type": "game",
+          "game_title": "Paper Trail",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "wuthering-waves",
+          "nominee_name": "Wuthering Waves",
+          "nominee_type": "game",
+          "game_title": "Wuthering Waves",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 20
+    },
+    {
+      "key": "outstanding-achievement-for-an-independent-game",
+      "name": "Outstanding Achievement for an Independent Game",
+      "entries": [
+        {
+          "key": "balatro",
+          "nominee_name": "Balatro",
+          "nominee_type": "game",
+          "game_title": "Balatro",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "animal-well",
+          "nominee_name": "Animal Well",
+          "nominee_type": "game",
+          "game_title": "Animal Well",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "grunn",
+          "nominee_name": "Grunn",
+          "nominee_type": "game",
+          "game_title": "Grunn",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "indika",
+          "nominee_name": "Indika",
+          "nominee_type": "game",
+          "game_title": "Indika",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "mouthwashing",
+          "nominee_name": "Mouthwashing",
+          "nominee_type": "game",
+          "game_title": "Mouthwashing",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 30
+    },
+    {
+      "key": "immersive-reality-game-of-the-year",
+      "name": "Immersive Reality Game of the Year",
+      "entries": [
+        {
+          "key": "batman-arkham-shadow",
+          "nominee_name": "Batman: Arkham Shadow",
+          "nominee_type": "game",
+          "game_title": "Batman: Arkham Shadow",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "alien-rogue-incursion",
+          "nominee_name": "Alien: Rogue Incursion",
+          "nominee_type": "game",
+          "game_title": "Alien: Rogue Incursion",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "escaping-wonderland",
+          "nominee_name": "Escaping Wonderland",
+          "nominee_type": "game",
+          "game_title": "Escaping Wonderland",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "skydance-s-behemoth",
+          "nominee_name": "Skydance's Behemoth",
+          "nominee_type": "game",
+          "game_title": "Skydance's Behemoth",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "underdogs",
+          "nominee_name": "Underdogs",
+          "nominee_type": "game",
+          "game_title": "Underdogs",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 40
+    },
+    {
+      "key": "immersive-reality-technical-achievement",
+      "name": "Immersive Reality Technical Achievement",
+      "entries": [
+        {
+          "key": "starship-home",
+          "nominee_name": "Starship Home",
+          "nominee_type": "game",
+          "game_title": "Starship Home",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "alien-rogue-incursion",
+          "nominee_name": "Alien: Rogue Incursion",
+          "nominee_type": "game",
+          "game_title": "Alien: Rogue Incursion",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "batman-arkham-shadow",
+          "nominee_name": "Batman: Arkham Shadow",
+          "nominee_type": "game",
+          "game_title": "Batman: Arkham Shadow",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "skydance-s-behemoth",
+          "nominee_name": "Skydance's Behemoth",
+          "nominee_type": "game",
+          "game_title": "Skydance's Behemoth",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "underdogs",
+          "nominee_name": "Underdogs",
+          "nominee_type": "game",
+          "game_title": "Underdogs",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 50
+    },
+    {
+      "key": "outstanding-achievement-in-game-direction",
+      "name": "Outstanding Achievement in Game Direction",
+      "entries": [
+        {
+          "key": "animal-well",
+          "nominee_name": "Animal Well",
+          "nominee_type": "game",
+          "game_title": "Animal Well",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "1000xresist",
+          "nominee_name": "1000xResist",
+          "nominee_type": "game",
+          "game_title": "1000xRESIST",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "lorelei-and-the-laser-eyes",
+          "nominee_name": "Lorelei and the Laser Eyes",
+          "nominee_type": "game",
+          "game_title": "Lorelei and the Laser Eyes",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "riven",
+          "nominee_name": "Riven",
+          "nominee_type": "game",
+          "game_title": "Riven",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "thank-goodness-you-re-here",
+          "nominee_name": "Thank Goodness You're Here!",
+          "nominee_type": "game",
+          "game_title": "Thank Goodness You're Here!",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 60
+    },
+    {
+      "key": "outstanding-achievement-in-game-design",
+      "name": "Outstanding Achievement in Game Design",
+      "entries": [
+        {
+          "key": "astro-bot",
+          "nominee_name": "Astro Bot",
+          "nominee_type": "game",
+          "game_title": "Astro Bot",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "animal-well",
+          "nominee_name": "Animal Well",
+          "nominee_type": "game",
+          "game_title": "Animal Well",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "balatro",
+          "nominee_name": "Balatro",
+          "nominee_type": "game",
+          "game_title": "Balatro",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "helldivers-2",
+          "nominee_name": "Helldivers 2",
+          "nominee_type": "game",
+          "game_title": "Helldivers 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "ufo-50",
+          "nominee_name": "UFO 50",
+          "nominee_type": "game",
+          "game_title": "UFO 50",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 70
+    },
+    {
+      "key": "outstanding-achievement-in-animation",
+      "name": "Outstanding Achievement in Animation",
+      "entries": [
+        {
+          "key": "astro-bot",
+          "nominee_name": "Astro Bot",
+          "nominee_type": "game",
+          "game_title": "Astro Bot",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "call-of-duty-black-ops-6",
+          "nominee_name": "Call of Duty: Black Ops 6",
+          "nominee_type": "game",
+          "game_title": "Call of Duty: Black Ops 6",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "final-fantasy-vii-rebirth",
+          "nominee_name": "Final Fantasy VII Rebirth",
+          "nominee_type": "game",
+          "game_title": "Final Fantasy VII Rebirth",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "neva",
+          "nominee_name": "Neva",
+          "nominee_type": "game",
+          "game_title": "Neva",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "warhammer-40-000-space-marine-2",
+          "nominee_name": "Warhammer 40,000: Space Marine 2",
+          "nominee_type": "game",
+          "game_title": "Warhammer 40,000: Space Marine 2",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 80
+    },
+    {
+      "key": "outstanding-achievement-in-art-direction",
+      "name": "Outstanding Achievement in Art Direction",
+      "entries": [
+        {
+          "key": "black-myth-wukong",
+          "nominee_name": "Black Myth: Wukong",
+          "nominee_type": "game",
+          "game_title": "Black Myth: Wukong",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "indiana-jones-and-the-great-circle",
+          "nominee_name": "Indiana Jones and the Great Circle",
+          "nominee_type": "game",
+          "game_title": "Indiana Jones and the Great Circle",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "lego-horizon-adventures",
+          "nominee_name": "Lego Horizon Adventures",
+          "nominee_type": "game",
+          "game_title": "Lego Horizon Adventures",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "the-plucky-squire",
+          "nominee_name": "The Plucky Squire",
+          "nominee_type": "game",
+          "game_title": "The Plucky Squire",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "senua-s-saga-hellblade-ii",
+          "nominee_name": "Senua's Saga: Hellblade II",
+          "nominee_type": "game",
+          "game_title": "Senua's Saga: Hellblade II",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 90
+    },
+    {
+      "key": "outstanding-achievement-in-character",
+      "name": "Outstanding Achievement in Character",
+      "entries": [
+        {
+          "key": "dr-henry-indiana-jones",
+          "nominee_name": "Dr. Henry \"Indiana\" Jones",
+          "nominee_type": "person",
+          "game_title": "Indiana Jones and the Great Circle",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "watcher",
+          "nominee_name": "Watcher",
+          "nominee_type": "person",
+          "game_title": "1000xRESIST",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "yuffie-kisaragi",
+          "nominee_name": "Yuffie Kisaragi",
+          "nominee_type": "person",
+          "game_title": "Final Fantasy VII Rebirth",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "indika",
+          "nominee_name": "Indika",
+          "nominee_type": "person",
+          "game_title": "Indika",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "senua",
+          "nominee_name": "Senua",
+          "nominee_type": "person",
+          "game_title": "Senua's Saga: Hellblade II",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 100
+    },
+    {
+      "key": "outstanding-achievement-in-original-music-composition",
+      "name": "Outstanding Achievement in Original Music Composition",
+      "entries": [
+        {
+          "key": "helldivers-2",
+          "nominee_name": "Helldivers 2",
+          "nominee_type": "game",
+          "game_title": "Helldivers 2",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "astro-bot",
+          "nominee_name": "Astro Bot",
+          "nominee_type": "game",
+          "game_title": "Astro Bot",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "monument-valley-3",
+          "nominee_name": "Monument Valley 3",
+          "nominee_type": "game",
+          "game_title": "Monument Valley 3",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "senua-s-saga-hellblade-ii",
+          "nominee_name": "Senua's Saga: Hellblade II",
+          "nominee_type": "game",
+          "game_title": "Senua's Saga: Hellblade II",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "star-wars-outlaws",
+          "nominee_name": "Star Wars Outlaws",
+          "nominee_type": "game",
+          "game_title": "Star Wars Outlaws",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 110
+    },
+    {
+      "key": "outstanding-achievement-in-audio-design",
+      "name": "Outstanding Achievement in Audio Design",
+      "entries": [
+        {
+          "key": "helldivers-2",
+          "nominee_name": "Helldivers 2",
+          "nominee_type": "game",
+          "game_title": "Helldivers 2",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "frostpunk-2",
+          "nominee_name": "Frostpunk 2",
+          "nominee_type": "game",
+          "game_title": "Frostpunk 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "monument-valley-3",
+          "nominee_name": "Monument Valley 3",
+          "nominee_type": "game",
+          "game_title": "Monument Valley 3",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "senua-s-saga-hellblade-ii",
+          "nominee_name": "Senua's Saga: Hellblade II",
+          "nominee_type": "game",
+          "game_title": "Senua's Saga: Hellblade II",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "still-wakes-the-deep",
+          "nominee_name": "Still Wakes the Deep",
+          "nominee_type": "game",
+          "game_title": "Still Wakes the Deep",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 120
+    },
+    {
+      "key": "outstanding-achievement-in-story",
+      "name": "Outstanding Achievement in Story",
+      "entries": [
+        {
+          "key": "indiana-jones-and-the-great-circle",
+          "nominee_name": "Indiana Jones and the Great Circle",
+          "nominee_type": "game",
+          "game_title": "Indiana Jones and the Great Circle",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "1000xresist",
+          "nominee_name": "1000xResist",
+          "nominee_type": "game",
+          "game_title": "1000xRESIST",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "metaphor-refantazio",
+          "nominee_name": "Metaphor: ReFantazio",
+          "nominee_type": "game",
+          "game_title": "Metaphor: ReFantazio",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "still-wakes-the-deep",
+          "nominee_name": "Still Wakes the Deep",
+          "nominee_type": "game",
+          "game_title": "Still Wakes the Deep",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "thank-goodness-you-re-here",
+          "nominee_name": "Thank Goodness You're Here!",
+          "nominee_type": "game",
+          "game_title": "Thank Goodness You're Here!",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 130
+    },
+    {
+      "key": "outstanding-technical-achievement",
+      "name": "Outstanding Technical Achievement",
+      "entries": [
+        {
+          "key": "astro-bot",
+          "nominee_name": "Astro Bot",
+          "nominee_type": "game",
+          "game_title": "Astro Bot",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "batman-arkham-shadow",
+          "nominee_name": "Batman: Arkham Shadow",
+          "nominee_type": "game",
+          "game_title": "Batman: Arkham Shadow",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "indiana-jones-and-the-great-circle",
+          "nominee_name": "Indiana Jones and the Great Circle",
+          "nominee_type": "game",
+          "game_title": "Indiana Jones and the Great Circle",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "senua-s-saga-hellblade-ii",
+          "nominee_name": "Senua's Saga: Hellblade II",
+          "nominee_type": "game",
+          "game_title": "Senua's Saga: Hellblade II",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "warhammer-40-000-space-marine-2",
+          "nominee_name": "Warhammer 40,000: Space Marine 2",
+          "nominee_type": "game",
+          "game_title": "Warhammer 40,000: Space Marine 2",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 140
+    },
+    {
+      "key": "action-game-of-the-year",
+      "name": "Action Game of the Year",
+      "entries": [
+        {
+          "key": "helldivers-2",
+          "nominee_name": "Helldivers 2",
+          "nominee_type": "game",
+          "game_title": "Helldivers 2",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "batman-arkham-shadow",
+          "nominee_name": "Batman: Arkham Shadow",
+          "nominee_type": "game",
+          "game_title": "Batman: Arkham Shadow",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "black-myth-wukong",
+          "nominee_name": "Black Myth: Wukong",
+          "nominee_type": "game",
+          "game_title": "Black Myth: Wukong",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "call-of-duty-black-ops-6",
+          "nominee_name": "Call of Duty: Black Ops 6",
+          "nominee_type": "game",
+          "game_title": "Call of Duty: Black Ops 6",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "stellar-blade",
+          "nominee_name": "Stellar Blade",
+          "nominee_type": "game",
+          "game_title": "Stellar Blade",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 150
+    },
+    {
+      "key": "adventure-game-of-the-year",
+      "name": "Adventure Game of the Year",
+      "entries": [
+        {
+          "key": "indiana-jones-and-the-great-circle",
+          "nominee_name": "Indiana Jones and the Great Circle",
+          "nominee_type": "game",
+          "game_title": "Indiana Jones and the Great Circle",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "1000xresist",
+          "nominee_name": "1000xResist",
+          "nominee_type": "game",
+          "game_title": "1000xRESIST",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "animal-well",
+          "nominee_name": "Animal Well",
+          "nominee_type": "game",
+          "game_title": "Animal Well",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "the-legend-of-zelda-echoes-of-wisdom",
+          "nominee_name": "The Legend of Zelda: Echoes of Wisdom",
+          "nominee_type": "game",
+          "game_title": "The Legend of Zelda: Echoes of Wisdom",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "prince-of-persia-the-lost-crown",
+          "nominee_name": "Prince of Persia: The Lost Crown",
+          "nominee_type": "game",
+          "game_title": "Prince of Persia: The Lost Crown",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 160
+    },
+    {
+      "key": "family-game-of-the-year",
+      "name": "Family Game of the Year",
+      "entries": [
+        {
+          "key": "astro-bot",
+          "nominee_name": "Astro Bot",
+          "nominee_type": "game",
+          "game_title": "Astro Bot",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "cat-quest-iii",
+          "nominee_name": "Cat Quest III",
+          "nominee_type": "game",
+          "game_title": "Cat Quest III",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "little-kitty-big-city",
+          "nominee_name": "Little Kitty, Big City",
+          "nominee_type": "game",
+          "game_title": "Little Kitty, Big City",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "the-plucky-squire",
+          "nominee_name": "The Plucky Squire",
+          "nominee_type": "game",
+          "game_title": "The Plucky Squire",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "super-mario-party-jamboree",
+          "nominee_name": "Super Mario Party Jamboree",
+          "nominee_type": "game",
+          "game_title": "Super Mario Party Jamboree",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 170
+    },
+    {
+      "key": "fighting-game-of-the-year",
+      "name": "Fighting Game of the Year",
+      "entries": [
+        {
+          "key": "tekken-8",
+          "nominee_name": "Tekken 8",
+          "nominee_type": "game",
+          "game_title": "Tekken 8",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "blazing-strike",
+          "nominee_name": "Blazing Strike",
+          "nominee_type": "game",
+          "game_title": "Blazing Strike",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "dragon-ball-sparking-zero",
+          "nominee_name": "Dragon Ball: Sparking! Zero",
+          "nominee_type": "game",
+          "game_title": "Dragon Ball: Sparking! Zero",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "mortal-kombat-1-khaos-reigns",
+          "nominee_name": "Mortal Kombat 1: Khaos Reigns",
+          "nominee_type": "game",
+          "game_title": "Mortal Kombat 1: Khaos Reigns",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "underdogs",
+          "nominee_name": "Underdogs",
+          "nominee_type": "game",
+          "game_title": "Underdogs",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 180
+    },
+    {
+      "key": "racing-game-of-the-year",
+      "name": "Racing Game of the Year",
+      "entries": [
+        {
+          "key": "f1-24",
+          "nominee_name": "F1 24",
+          "nominee_type": "game",
+          "game_title": "F1 24",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "motogp-24",
+          "nominee_name": "MotoGP 24",
+          "nominee_type": "game",
+          "game_title": "MotoGP 24",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "night-runners-prologue",
+          "nominee_name": "Night-Runners Prologue",
+          "nominee_type": "game",
+          "game_title": "Night-Runners Prologue",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 190
+    },
+    {
+      "key": "role-playing-game-of-the-year",
+      "name": "Role-Playing Game of the Year",
+      "entries": [
+        {
+          "key": "metaphor-refantazio",
+          "nominee_name": "Metaphor: ReFantazio",
+          "nominee_type": "game",
+          "game_title": "Metaphor: ReFantazio",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "dragon-age-the-veilguard",
+          "nominee_name": "Dragon Age: The Veilguard",
+          "nominee_type": "game",
+          "game_title": "Dragon Age: The Veilguard",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "elden-ring-shadow-of-the-erdtree",
+          "nominee_name": "Elden Ring Shadow of the Erdtree",
+          "nominee_type": "game",
+          "game_title": "Elden Ring Shadow of the Erdtree",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "final-fantasy-vii-rebirth",
+          "nominee_name": "Final Fantasy VII Rebirth",
+          "nominee_type": "game",
+          "game_title": "Final Fantasy VII Rebirth",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "like-a-dragon-infinite-wealth",
+          "nominee_name": "Like a Dragon: Infinite Wealth",
+          "nominee_type": "game",
+          "game_title": "Like a Dragon: Infinite Wealth",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 200
+    },
+    {
+      "key": "sports-game-of-the-year",
+      "name": "Sports Game of the Year",
+      "entries": [
+        {
+          "key": "mlb-the-show-24",
+          "nominee_name": "MLB The Show 24",
+          "nominee_type": "game",
+          "game_title": "MLB The Show 24",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "ea-sports-college-football-25",
+          "nominee_name": "EA Sports College Football 25",
+          "nominee_type": "game",
+          "game_title": "EA Sports College Football 25",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "ea-sports-fc-25",
+          "nominee_name": "EA Sports FC 25",
+          "nominee_type": "game",
+          "game_title": "EA Sports FC 25",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "nba-2k25",
+          "nominee_name": "NBA 2K25",
+          "nominee_type": "game",
+          "game_title": "NBA 2K25",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 210
+    },
+    {
+      "key": "strategy-simulation-game-of-the-year",
+      "name": "Strategy/Simulation Game of the Year",
+      "entries": [
+        {
+          "key": "balatro",
+          "nominee_name": "Balatro",
+          "nominee_type": "game",
+          "game_title": "Balatro",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "caves-of-qud",
+          "nominee_name": "Caves of Qud",
+          "nominee_type": "game",
+          "game_title": "Caves of Qud",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "frostpunk-2",
+          "nominee_name": "Frostpunk 2",
+          "nominee_type": "game",
+          "game_title": "Frostpunk 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "satisfactory",
+          "nominee_name": "Satisfactory",
+          "nominee_type": "game",
+          "game_title": "Satisfactory",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "tactical-breach-wizards",
+          "nominee_name": "Tactical Breach Wizards",
+          "nominee_type": "game",
+          "game_title": "Tactical Breach Wizards",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 220
+    },
+    {
+      "key": "hall-of-fame",
+      "name": "Hall of Fame",
+      "entries": [
+        {
+          "key": "ted-price",
+          "nominee_name": "Ted Price",
+          "nominee_type": "person",
+          "game_title": null,
+          "status": "winner",
+          "image_url": null
+        }
+      ],
+      "honorary": true,
+      "display_order": 230
+    },
+    {
+      "key": "lifetime-achievement",
+      "name": "Lifetime Achievement",
+      "entries": [
+        {
+          "key": "don-james",
+          "nominee_name": "Don James",
+          "nominee_type": "person",
+          "game_title": null,
+          "status": "winner",
+          "image_url": null
+        }
+      ],
+      "honorary": true,
+      "display_order": 240
+    }
+  ]
+}

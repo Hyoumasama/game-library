@@ -1,0 +1,483 @@
+{
+  "organization": "gdca",
+  "year": 2024,
+  "ceremony_name": "25th Game Developers Choice Awards",
+  "ceremony_date": "2025-03-19",
+  "status": "incomplete",
+  "source_url": "https://en.wikipedia.org/wiki/25th_Game_Developers_Choice_Awards",
+  "data_notes": "Winners and nominees transcribed from the linked edition record. Independent source review is pending.",
+  "categories": [
+    {
+      "key": "game-of-the-year",
+      "name": "Game of the Year",
+      "entries": [
+        {
+          "key": "balatro",
+          "nominee_name": "Balatro",
+          "nominee_type": "game",
+          "game_title": "Balatro",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "astro-bot",
+          "nominee_name": "Astro Bot",
+          "nominee_type": "game",
+          "game_title": "Astro Bot",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "black-myth-wukong",
+          "nominee_name": "Black Myth: Wukong",
+          "nominee_type": "game",
+          "game_title": "Black Myth: Wukong",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "final-fantasy-vii-rebirth",
+          "nominee_name": "Final Fantasy VII Rebirth",
+          "nominee_type": "game",
+          "game_title": "Final Fantasy VII Rebirth",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "helldivers-2",
+          "nominee_name": "Helldivers 2",
+          "nominee_type": "game",
+          "game_title": "Helldivers 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "metaphor-refantazio",
+          "nominee_name": "Metaphor: ReFantazio",
+          "nominee_type": "game",
+          "game_title": "Metaphor: ReFantazio",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 0
+    },
+    {
+      "key": "best-audio",
+      "name": "Best Audio",
+      "entries": [
+        {
+          "key": "astro-bot",
+          "nominee_name": "Astro Bot",
+          "nominee_type": "game",
+          "game_title": "Astro Bot",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "animal-well",
+          "nominee_name": "Animal Well",
+          "nominee_type": "game",
+          "game_title": "Animal Well",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "black-myth-wukong",
+          "nominee_name": "Black Myth: Wukong",
+          "nominee_type": "game",
+          "game_title": "Black Myth: Wukong",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "final-fantasy-vii-rebirth",
+          "nominee_name": "Final Fantasy VII Rebirth",
+          "nominee_type": "game",
+          "game_title": "Final Fantasy VII Rebirth",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "senua-s-saga-hellblade-ii",
+          "nominee_name": "Senua's Saga: Hellblade II",
+          "nominee_type": "game",
+          "game_title": "Senua's Saga: Hellblade II",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 10
+    },
+    {
+      "key": "best-debut",
+      "name": "Best Debut",
+      "entries": [
+        {
+          "key": "balatro",
+          "nominee_name": "Balatro",
+          "nominee_type": "game",
+          "game_title": "Balatro",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "1000xresist",
+          "nominee_name": "1000xResist",
+          "nominee_type": "game",
+          "game_title": "1000xRESIST",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "animal-well",
+          "nominee_name": "Animal Well",
+          "nominee_type": "game",
+          "game_title": "Animal Well",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "pacific-drive",
+          "nominee_name": "Pacific Drive",
+          "nominee_type": "game",
+          "game_title": "Pacific Drive",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "tiny-glade",
+          "nominee_name": "Tiny Glade",
+          "nominee_type": "game",
+          "game_title": "Tiny Glade",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 20
+    },
+    {
+      "key": "best-design",
+      "name": "Best Design",
+      "entries": [
+        {
+          "key": "balatro",
+          "nominee_name": "Balatro",
+          "nominee_type": "game",
+          "game_title": "Balatro",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "animal-well",
+          "nominee_name": "Animal Well",
+          "nominee_type": "game",
+          "game_title": "Animal Well",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "astro-bot",
+          "nominee_name": "Astro Bot",
+          "nominee_type": "game",
+          "game_title": "Astro Bot",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "black-myth-wukong",
+          "nominee_name": "Black Myth: Wukong",
+          "nominee_type": "game",
+          "game_title": "Black Myth: Wukong",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "lorelei-and-the-laser-eyes",
+          "nominee_name": "Lorelei and the Laser Eyes",
+          "nominee_type": "game",
+          "game_title": "Lorelei and the Laser Eyes",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 30
+    },
+    {
+      "key": "innovation-award",
+      "name": "Innovation Award",
+      "entries": [
+        {
+          "key": "balatro",
+          "nominee_name": "Balatro",
+          "nominee_type": "game",
+          "game_title": "Balatro",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "animal-well",
+          "nominee_name": "Animal Well",
+          "nominee_type": "game",
+          "game_title": "Animal Well",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "astro-bot",
+          "nominee_name": "Astro Bot",
+          "nominee_type": "game",
+          "game_title": "Astro Bot",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "black-myth-wukong",
+          "nominee_name": "Black Myth: Wukong",
+          "nominee_type": "game",
+          "game_title": "Black Myth: Wukong",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "ufo-50",
+          "nominee_name": "UFO 50",
+          "nominee_type": "game",
+          "game_title": "UFO 50",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 40
+    },
+    {
+      "key": "best-narrative",
+      "name": "Best Narrative",
+      "entries": [
+        {
+          "key": "metaphor-refantazio",
+          "nominee_name": "Metaphor: ReFantazio",
+          "nominee_type": "game",
+          "game_title": "Metaphor: ReFantazio",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "1000xresist",
+          "nominee_name": "1000xResist",
+          "nominee_type": "game",
+          "game_title": "1000xRESIST",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "black-myth-wukong",
+          "nominee_name": "Black Myth: Wukong",
+          "nominee_type": "game",
+          "game_title": "Black Myth: Wukong",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "like-a-dragon-infinite-wealth",
+          "nominee_name": "Like a Dragon: Infinite Wealth",
+          "nominee_type": "game",
+          "game_title": "Like a Dragon: Infinite Wealth",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "mouthwashing",
+          "nominee_name": "Mouthwashing",
+          "nominee_type": "game",
+          "game_title": "Mouthwashing",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 50
+    },
+    {
+      "key": "best-technology",
+      "name": "Best Technology",
+      "entries": [
+        {
+          "key": "astro-bot",
+          "nominee_name": "Astro Bot",
+          "nominee_type": "game",
+          "game_title": "Astro Bot",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "black-myth-wukong",
+          "nominee_name": "Black Myth: Wukong",
+          "nominee_type": "game",
+          "game_title": "Black Myth: Wukong",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "helldivers-2",
+          "nominee_name": "Helldivers 2",
+          "nominee_type": "game",
+          "game_title": "Helldivers 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "senua-s-saga-hellblade-ii",
+          "nominee_name": "Senua's Saga: Hellblade II",
+          "nominee_type": "game",
+          "game_title": "Senua's Saga: Hellblade II",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "tiny-glade",
+          "nominee_name": "Tiny Glade",
+          "nominee_type": "game",
+          "game_title": "Tiny Glade",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 60
+    },
+    {
+      "key": "best-visual-art",
+      "name": "Best Visual Art",
+      "entries": [
+        {
+          "key": "black-myth-wukong",
+          "nominee_name": "Black Myth: Wukong",
+          "nominee_type": "game",
+          "game_title": "Black Myth: Wukong",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "animal-well",
+          "nominee_name": "Animal Well",
+          "nominee_type": "game",
+          "game_title": "Animal Well",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "astro-bot",
+          "nominee_name": "Astro Bot",
+          "nominee_type": "game",
+          "game_title": "Astro Bot",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "metaphor-refantazio",
+          "nominee_name": "Metaphor: ReFantazio",
+          "nominee_type": "game",
+          "game_title": "Metaphor: ReFantazio",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "neva",
+          "nominee_name": "Neva",
+          "nominee_type": "game",
+          "game_title": "Neva",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 70
+    },
+    {
+      "key": "social-impact",
+      "name": "Social Impact",
+      "entries": [
+        {
+          "key": "life-is-strange-double-exposure",
+          "nominee_name": "Life is Strange: Double Exposure",
+          "nominee_type": "game",
+          "game_title": "Life is Strange: Double Exposure",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "1000xresist",
+          "nominee_name": "1000xResist",
+          "nominee_type": "game",
+          "game_title": "1000xRESIST",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "astro-bot",
+          "nominee_name": "Astro Bot",
+          "nominee_type": "game",
+          "game_title": "Astro Bot",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "frostpunk-2",
+          "nominee_name": "Frostpunk 2",
+          "nominee_type": "game",
+          "game_title": "Frostpunk 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "neva",
+          "nominee_name": "Neva",
+          "nominee_type": "game",
+          "game_title": "Neva",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 80
+    },
+    {
+      "key": "lifetime-achievement-award",
+      "name": "Lifetime Achievement Award",
+      "entries": [
+        {
+          "key": "sam-lake",
+          "nominee_name": "Sam Lake",
+          "nominee_type": "person",
+          "game_title": null,
+          "status": "winner",
+          "image_url": null
+        }
+      ],
+      "honorary": true,
+      "display_order": 90
+    },
+    {
+      "key": "pioneer-award",
+      "name": "Pioneer Award",
+      "entries": [
+        {
+          "key": "lucas-pope",
+          "nominee_name": "Lucas Pope",
+          "nominee_type": "person",
+          "game_title": null,
+          "status": "winner",
+          "image_url": null
+        }
+      ],
+      "honorary": true,
+      "display_order": 100
+    }
+  ]
+}

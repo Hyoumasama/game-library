@@ -1,0 +1,979 @@
+{
+  "organization": "bafta",
+  "year": 2024,
+  "ceremony_name": "21st BAFTA Games Awards",
+  "ceremony_date": "2025-04-08",
+  "status": "incomplete",
+  "source_url": "https://en.wikipedia.org/wiki/21st_British_Academy_Games_Awards",
+  "data_notes": "Winners and nominees transcribed from the linked edition record. Independent source review is pending.",
+  "categories": [
+    {
+      "key": "best-game",
+      "name": "Best Game",
+      "entries": [
+        {
+          "key": "astro-bot",
+          "nominee_name": "Astro Bot",
+          "nominee_type": "game",
+          "game_title": "Astro Bot",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "balatro",
+          "nominee_name": "Balatro",
+          "nominee_type": "game",
+          "game_title": "Balatro",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "black-myth-wukong",
+          "nominee_name": "Black Myth: Wukong",
+          "nominee_type": "game",
+          "game_title": "Black Myth: Wukong",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "helldivers-2",
+          "nominee_name": "Helldivers 2",
+          "nominee_type": "game",
+          "game_title": "Helldivers 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "the-legend-of-zelda-echoes-of-wisdom",
+          "nominee_name": "The Legend of Zelda: Echoes of Wisdom",
+          "nominee_type": "game",
+          "game_title": "The Legend of Zelda: Echoes of Wisdom",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "thank-goodness-you-re-here",
+          "nominee_name": "Thank Goodness You're Here!",
+          "nominee_type": "game",
+          "game_title": "Thank Goodness You're Here!",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 0
+    },
+    {
+      "key": "animation",
+      "name": "Animation",
+      "entries": [
+        {
+          "key": "astro-bot",
+          "nominee_name": "Astro Bot",
+          "nominee_type": "game",
+          "game_title": "Astro Bot",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "call-of-duty-black-ops-6",
+          "nominee_name": "Call of Duty: Black Ops 6",
+          "nominee_type": "game",
+          "game_title": "Call of Duty: Black Ops 6",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "lego-horizon-adventures",
+          "nominee_name": "Lego Horizon Adventures",
+          "nominee_type": "game",
+          "game_title": "Lego Horizon Adventures",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "senua-s-saga-hellblade-ii",
+          "nominee_name": "Senua's Saga: Hellblade II",
+          "nominee_type": "game",
+          "game_title": "Senua's Saga: Hellblade II",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "thank-goodness-you-re-here",
+          "nominee_name": "Thank Goodness You're Here!",
+          "nominee_type": "game",
+          "game_title": "Thank Goodness You're Here!",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "warhammer-40-000-space-marine-2",
+          "nominee_name": "Warhammer 40,000: Space Marine 2",
+          "nominee_type": "game",
+          "game_title": "Warhammer 40,000: Space Marine 2",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 10
+    },
+    {
+      "key": "artistic-achievement",
+      "name": "Artistic Achievement",
+      "entries": [
+        {
+          "key": "neva",
+          "nominee_name": "Neva",
+          "nominee_type": "game",
+          "game_title": "Neva",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "astro-bot",
+          "nominee_name": "Astro Bot",
+          "nominee_type": "game",
+          "game_title": "Astro Bot",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "black-myth-wukong",
+          "nominee_name": "Black Myth: Wukong",
+          "nominee_type": "game",
+          "game_title": "Black Myth: Wukong",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "harold-halibut",
+          "nominee_name": "Harold Halibut",
+          "nominee_type": "game",
+          "game_title": "Harold Halibut",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "senua-s-saga-hellblade-ii",
+          "nominee_name": "Senua's Saga: Hellblade II",
+          "nominee_type": "game",
+          "game_title": "Senua's Saga: Hellblade II",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "still-wakes-the-deep",
+          "nominee_name": "Still Wakes the Deep",
+          "nominee_type": "game",
+          "game_title": "Still Wakes the Deep",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 20
+    },
+    {
+      "key": "audio-achievement",
+      "name": "Audio Achievement",
+      "entries": [
+        {
+          "key": "astro-bot",
+          "nominee_name": "Astro Bot",
+          "nominee_type": "game",
+          "game_title": "Astro Bot",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "animal-well",
+          "nominee_name": "Animal Well",
+          "nominee_type": "game",
+          "game_title": "Animal Well",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "helldivers-2",
+          "nominee_name": "Helldivers 2",
+          "nominee_type": "game",
+          "game_title": "Helldivers 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "senua-s-saga-hellblade-ii",
+          "nominee_name": "Senua's Saga: Hellblade II",
+          "nominee_type": "game",
+          "game_title": "Senua's Saga: Hellblade II",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "star-wars-outlaws",
+          "nominee_name": "Star Wars Outlaws",
+          "nominee_type": "game",
+          "game_title": "Star Wars Outlaws",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "still-wakes-the-deep",
+          "nominee_name": "Still Wakes the Deep",
+          "nominee_type": "game",
+          "game_title": "Still Wakes the Deep",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 30
+    },
+    {
+      "key": "british-game",
+      "name": "British Game",
+      "entries": [
+        {
+          "key": "thank-goodness-you-re-here",
+          "nominee_name": "Thank Goodness You're Here!",
+          "nominee_type": "game",
+          "game_title": "Thank Goodness You're Here!",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "a-highland-song",
+          "nominee_name": "A Highland Song",
+          "nominee_type": "game",
+          "game_title": "A Highland Song",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "lego-horizon-adventures",
+          "nominee_name": "Lego Horizon Adventures",
+          "nominee_type": "game",
+          "game_title": "Lego Horizon Adventures",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "paper-trail",
+          "nominee_name": "Paper Trail",
+          "nominee_type": "game",
+          "game_title": "Paper Trail",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "senua-s-saga-hellblade-ii",
+          "nominee_name": "Senua's Saga: Hellblade II",
+          "nominee_type": "game",
+          "game_title": "Senua's Saga: Hellblade II",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "still-wakes-the-deep",
+          "nominee_name": "Still Wakes the Deep",
+          "nominee_type": "game",
+          "game_title": "Still Wakes the Deep",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 40
+    },
+    {
+      "key": "debut-game",
+      "name": "Debut Game",
+      "entries": [
+        {
+          "key": "balatro",
+          "nominee_name": "Balatro",
+          "nominee_type": "game",
+          "game_title": "Balatro",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "animal-well",
+          "nominee_name": "Animal Well",
+          "nominee_type": "game",
+          "game_title": "Animal Well",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "pacific-drive",
+          "nominee_name": "Pacific Drive",
+          "nominee_type": "game",
+          "game_title": "Pacific Drive",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "the-plucky-squire",
+          "nominee_name": "The Plucky Squire",
+          "nominee_type": "game",
+          "game_title": "The Plucky Squire",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "tales-of-kenzera-zau",
+          "nominee_name": "Tales of Kenzera: Zau",
+          "nominee_type": "game",
+          "game_title": "Tales of Kenzera: Zau",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "thank-goodness-you-re-here",
+          "nominee_name": "Thank Goodness You're Here!",
+          "nominee_type": "game",
+          "game_title": "Thank Goodness You're Here!",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 50
+    },
+    {
+      "key": "evolving-game",
+      "name": "Evolving Game",
+      "entries": [
+        {
+          "key": "vampire-survivors",
+          "nominee_name": "Vampire Survivors",
+          "nominee_type": "game",
+          "game_title": "Vampire Survivors",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "diablo-iv",
+          "nominee_name": "Diablo IV",
+          "nominee_type": "game",
+          "game_title": "Diablo IV",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "final-fantasy-xiv",
+          "nominee_name": "Final Fantasy XIV",
+          "nominee_type": "game",
+          "game_title": "Final Fantasy XIV",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "no-man-s-sky",
+          "nominee_name": "No Man's Sky",
+          "nominee_type": "game",
+          "game_title": "No Man's Sky",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "sea-of-thieves",
+          "nominee_name": "Sea of Thieves",
+          "nominee_type": "game",
+          "game_title": "Sea of Thieves",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "world-of-warcraft",
+          "nominee_name": "World of Warcraft",
+          "nominee_type": "game",
+          "game_title": "World of Warcraft",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 60
+    },
+    {
+      "key": "family",
+      "name": "Family",
+      "entries": [
+        {
+          "key": "astro-bot",
+          "nominee_name": "Astro Bot",
+          "nominee_type": "game",
+          "game_title": "Astro Bot",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "cat-quest-iii",
+          "nominee_name": "Cat Quest III",
+          "nominee_type": "game",
+          "game_title": "Cat Quest III",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "lego-horizon-adventures",
+          "nominee_name": "Lego Horizon Adventures",
+          "nominee_type": "game",
+          "game_title": "Lego Horizon Adventures",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "little-kitty-big-city",
+          "nominee_name": "Little Kitty, Big City",
+          "nominee_type": "game",
+          "game_title": "Little Kitty, Big City",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "the-plucky-squire",
+          "nominee_name": "The Plucky Squire",
+          "nominee_type": "game",
+          "game_title": "The Plucky Squire",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "super-mario-party-jamboree",
+          "nominee_name": "Super Mario Party Jamboree",
+          "nominee_type": "game",
+          "game_title": "Super Mario Party Jamboree",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 70
+    },
+    {
+      "key": "game-beyond-entertainment",
+      "name": "Game Beyond Entertainment",
+      "entries": [
+        {
+          "key": "tales-of-kenzera-zau",
+          "nominee_name": "Tales of Kenzera: Zau",
+          "nominee_type": "game",
+          "game_title": "Tales of Kenzera: Zau",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "botany-manor",
+          "nominee_name": "Botany Manor",
+          "nominee_type": "game",
+          "game_title": "Botany Manor",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "kind-words-2",
+          "nominee_name": "Kind Words 2",
+          "nominee_type": "game",
+          "game_title": "Kind Words 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "senua-s-saga-hellblade-ii",
+          "nominee_name": "Senua's Saga: Hellblade II",
+          "nominee_type": "game",
+          "game_title": "Senua's Saga: Hellblade II",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "tetris-forever",
+          "nominee_name": "Tetris Forever",
+          "nominee_type": "game",
+          "game_title": "Tetris Forever",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "vampire-therapist",
+          "nominee_name": "Vampire Therapist",
+          "nominee_type": "game",
+          "game_title": "Vampire Therapist",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 80
+    },
+    {
+      "key": "game-design",
+      "name": "Game Design",
+      "entries": [
+        {
+          "key": "astro-bot",
+          "nominee_name": "Astro Bot",
+          "nominee_type": "game",
+          "game_title": "Astro Bot",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "animal-well",
+          "nominee_name": "Animal Well",
+          "nominee_type": "game",
+          "game_title": "Animal Well",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "balatro",
+          "nominee_name": "Balatro",
+          "nominee_type": "game",
+          "game_title": "Balatro",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "helldivers-2",
+          "nominee_name": "Helldivers 2",
+          "nominee_type": "game",
+          "game_title": "Helldivers 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "the-legend-of-zelda-echoes-of-wisdom",
+          "nominee_name": "The Legend of Zelda: Echoes of Wisdom",
+          "nominee_type": "game",
+          "game_title": "The Legend of Zelda: Echoes of Wisdom",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "tactical-breach-wizards",
+          "nominee_name": "Tactical Breach Wizards",
+          "nominee_type": "game",
+          "game_title": "Tactical Breach Wizards",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 90
+    },
+    {
+      "key": "multiplayer",
+      "name": "Multiplayer",
+      "entries": [
+        {
+          "key": "helldivers-2",
+          "nominee_name": "Helldivers 2",
+          "nominee_type": "game",
+          "game_title": "Helldivers 2",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "call-of-duty-black-ops-6",
+          "nominee_name": "Call of Duty: Black Ops 6",
+          "nominee_type": "game",
+          "game_title": "Call of Duty: Black Ops 6",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "lego-horizon-adventures",
+          "nominee_name": "Lego Horizon Adventures",
+          "nominee_type": "game",
+          "game_title": "Lego Horizon Adventures",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "super-mario-party-jamboree",
+          "nominee_name": "Super Mario Party Jamboree",
+          "nominee_type": "game",
+          "game_title": "Super Mario Party Jamboree",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "tekken-8",
+          "nominee_name": "Tekken 8",
+          "nominee_type": "game",
+          "game_title": "Tekken 8",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "warhammer-40-000-space-marine-2",
+          "nominee_name": "Warhammer 40,000: Space Marine 2",
+          "nominee_type": "game",
+          "game_title": "Warhammer 40,000: Space Marine 2",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 100
+    },
+    {
+      "key": "music",
+      "name": "Music",
+      "entries": [
+        {
+          "key": "helldivers-2",
+          "nominee_name": "Helldivers 2",
+          "nominee_type": "game",
+          "game_title": "Helldivers 2",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "astro-bot",
+          "nominee_name": "Astro Bot",
+          "nominee_type": "game",
+          "game_title": "Astro Bot",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "black-myth-wukong",
+          "nominee_name": "Black Myth: Wukong",
+          "nominee_type": "game",
+          "game_title": "Black Myth: Wukong",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "final-fantasy-vii-rebirth",
+          "nominee_name": "Final Fantasy VII Rebirth",
+          "nominee_type": "game",
+          "game_title": "Final Fantasy VII Rebirth",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "senua-s-saga-hellblade-ii",
+          "nominee_name": "Senua's Saga: Hellblade II",
+          "nominee_type": "game",
+          "game_title": "Senua's Saga: Hellblade II",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "star-wars-outlaws",
+          "nominee_name": "Star Wars Outlaws",
+          "nominee_type": "game",
+          "game_title": "Star Wars Outlaws",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 110
+    },
+    {
+      "key": "narrative",
+      "name": "Narrative",
+      "entries": [
+        {
+          "key": "metaphor-refantazio",
+          "nominee_name": "Metaphor: ReFantazio",
+          "nominee_type": "game",
+          "game_title": "Metaphor: ReFantazio",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "black-myth-wukong",
+          "nominee_name": "Black Myth: Wukong",
+          "nominee_type": "game",
+          "game_title": "Black Myth: Wukong",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "dragon-age-the-veilguard",
+          "nominee_name": "Dragon Age: The Veilguard",
+          "nominee_type": "game",
+          "game_title": "Dragon Age: The Veilguard",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "final-fantasy-vii-rebirth",
+          "nominee_name": "Final Fantasy VII Rebirth",
+          "nominee_type": "game",
+          "game_title": "Final Fantasy VII Rebirth",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "senua-s-saga-hellblade-ii",
+          "nominee_name": "Senua's Saga: Hellblade II",
+          "nominee_type": "game",
+          "game_title": "Senua's Saga: Hellblade II",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "still-wakes-the-deep",
+          "nominee_name": "Still Wakes the Deep",
+          "nominee_type": "game",
+          "game_title": "Still Wakes the Deep",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 120
+    },
+    {
+      "key": "new-intellectual-property",
+      "name": "New Intellectual Property",
+      "entries": [
+        {
+          "key": "still-wakes-the-deep",
+          "nominee_name": "Still Wakes the Deep",
+          "nominee_type": "game",
+          "game_title": "Still Wakes the Deep",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "animal-well",
+          "nominee_name": "Animal Well",
+          "nominee_type": "game",
+          "game_title": "Animal Well",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "balatro",
+          "nominee_name": "Balatro",
+          "nominee_type": "game",
+          "game_title": "Balatro",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "black-myth-wukong",
+          "nominee_name": "Black Myth: Wukong",
+          "nominee_type": "game",
+          "game_title": "Black Myth: Wukong",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "metaphor-refantazio",
+          "nominee_name": "Metaphor: ReFantazio",
+          "nominee_type": "game",
+          "game_title": "Metaphor: ReFantazio",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "thank-goodness-you-re-here",
+          "nominee_name": "Thank Goodness You're Here!",
+          "nominee_type": "game",
+          "game_title": "Thank Goodness You're Here!",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 130
+    },
+    {
+      "key": "performer-in-a-leading-role",
+      "name": "Performer in a Leading Role",
+      "entries": [
+        {
+          "key": "alec-newman",
+          "nominee_name": "Alec Newman",
+          "nominee_type": "person",
+          "game_title": "Still Wakes the Deep",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "humberly-gonza-lez",
+          "nominee_name": "Humberly González",
+          "nominee_type": "person",
+          "game_title": "Star Wars Outlaws",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "isabella-inchbald",
+          "nominee_name": "Isabella Inchbald",
+          "nominee_type": "person",
+          "game_title": "Indika",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "luke-roberts",
+          "nominee_name": "Luke Roberts",
+          "nominee_type": "person",
+          "game_title": "Silent Hill 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "melina-juergens",
+          "nominee_name": "Melina Juergens",
+          "nominee_type": "person",
+          "game_title": "Senua's Saga: Hellblade II",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "y-lan-noel",
+          "nominee_name": "Y'lan Noel",
+          "nominee_type": "person",
+          "game_title": "Call of Duty: Black Ops 6",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 140
+    },
+    {
+      "key": "performer-in-a-supporting-role",
+      "name": "Performer in a Supporting Role",
+      "entries": [
+        {
+          "key": "karen-dunbar",
+          "nominee_name": "Karen Dunbar",
+          "nominee_type": "person",
+          "game_title": "Still Wakes the Deep",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "abbi-greenland-helen-goalen",
+          "nominee_name": "Abbi Greenland & Helen Goalen",
+          "nominee_type": "person",
+          "game_title": "Senua's Saga: Hellblade II",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "aldi-s-amah-hamilton",
+          "nominee_name": "Aldís Amah Hamilton",
+          "nominee_type": "person",
+          "game_title": "Senua's Saga: Hellblade II",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "jon-blyth",
+          "nominee_name": "Jon Blyth",
+          "nominee_type": "person",
+          "game_title": "Thank Goodness You're Here!",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "matt-berry",
+          "nominee_name": "Matt Berry",
+          "nominee_type": "person",
+          "game_title": "Thank Goodness You're Here!",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "michael-abubakar",
+          "nominee_name": "Michael Abubakar",
+          "nominee_type": "person",
+          "game_title": "Still Wakes the Deep",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 150
+    },
+    {
+      "key": "technical-achievement",
+      "name": "Technical Achievement",
+      "entries": [
+        {
+          "key": "senua-s-saga-hellblade-ii",
+          "nominee_name": "Senua's Saga: Hellblade II",
+          "nominee_type": "game",
+          "game_title": "Senua's Saga: Hellblade II",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "astro-bot",
+          "nominee_name": "Astro Bot",
+          "nominee_type": "game",
+          "game_title": "Astro Bot",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "black-myth-wukong",
+          "nominee_name": "Black Myth: Wukong",
+          "nominee_type": "game",
+          "game_title": "Black Myth: Wukong",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "call-of-duty-black-ops-6",
+          "nominee_name": "Call of Duty: Black Ops 6",
+          "nominee_type": "game",
+          "game_title": "Call of Duty: Black Ops 6",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "tiny-glade",
+          "nominee_name": "Tiny Glade",
+          "nominee_type": "game",
+          "game_title": "Tiny Glade",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "warhammer-40-000-space-marine-2",
+          "nominee_name": "Warhammer 40,000: Space Marine 2",
+          "nominee_type": "game",
+          "game_title": "Warhammer 40,000: Space Marine 2",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 160
+    },
+    {
+      "key": "bafta-fellowship",
+      "name": "BAFTA Fellowship",
+      "entries": [
+        {
+          "key": "yoko-shimomura",
+          "nominee_name": "Yoko Shimomura",
+          "nominee_type": "person",
+          "game_title": null,
+          "status": "winner",
+          "image_url": null
+        }
+      ],
+      "honorary": true,
+      "display_order": 170
+    }
+  ]
+}

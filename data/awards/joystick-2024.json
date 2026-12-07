@@ -1,0 +1,395 @@
+{
+  "organization": "joystick",
+  "year": 2024,
+  "ceremony_name": "42nd Golden Joystick Awards",
+  "ceremony_date": "2024-11-21",
+  "status": "incomplete",
+  "source_url": "https://www.gamesradar.com/games/here-are-all-the-golden-joystick-awards-2024-winners/",
+  "data_notes": "All winners are listed. The organizer’s complete nominee lists have not been imported.",
+  "categories": [
+    {
+      "key": "best-audio-design",
+      "name": "Best Audio Design",
+      "entries": [
+        {
+          "key": "astro-bot",
+          "nominee_name": "Astro Bot",
+          "nominee_type": "game",
+          "game_title": "Astro Bot",
+          "status": "winner",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 0
+    },
+    {
+      "key": "best-soundtrack",
+      "name": "Best Soundtrack",
+      "entries": [
+        {
+          "key": "final-fantasy-7-rebirth",
+          "nominee_name": "Final Fantasy 7: Rebirth",
+          "nominee_type": "game",
+          "game_title": "Final Fantasy VII Rebirth",
+          "status": "winner",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 10
+    },
+    {
+      "key": "best-storytelling",
+      "name": "Best Storytelling",
+      "entries": [
+        {
+          "key": "final-fantasy-7-rebirth",
+          "nominee_name": "Final Fantasy 7: Rebirth",
+          "nominee_type": "game",
+          "game_title": "Final Fantasy VII Rebirth",
+          "status": "winner",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 20
+    },
+    {
+      "key": "best-multiplayer-game",
+      "name": "Best Multiplayer Game",
+      "entries": [
+        {
+          "key": "helldivers-2",
+          "nominee_name": "Helldivers 2",
+          "nominee_type": "game",
+          "game_title": "Helldivers 2",
+          "status": "winner",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 30
+    },
+    {
+      "key": "best-visual-design",
+      "name": "Best Visual Design",
+      "entries": [
+        {
+          "key": "black-myth-wukong",
+          "nominee_name": "Black Myth: Wukong",
+          "nominee_type": "game",
+          "game_title": "Black Myth: Wukong",
+          "status": "winner",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 40
+    },
+    {
+      "key": "best-indie-game",
+      "name": "Best Indie Game",
+      "entries": [
+        {
+          "key": "balatro",
+          "nominee_name": "Balatro",
+          "nominee_type": "game",
+          "game_title": "Balatro",
+          "status": "winner",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 50
+    },
+    {
+      "key": "best-indie-game-self-published",
+      "name": "Best Indie Game (Self-published)",
+      "entries": [
+        {
+          "key": "another-crab-s-treasure",
+          "nominee_name": "Another Crab's Treasure",
+          "nominee_type": "game",
+          "game_title": "Another Crab's Treasure",
+          "status": "winner",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 60
+    },
+    {
+      "key": "studio-of-the-year",
+      "name": "Studio of the Year",
+      "entries": [
+        {
+          "key": "team-asobi",
+          "nominee_name": "Team Asobi",
+          "nominee_type": "team",
+          "game_title": null,
+          "status": "winner",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 70
+    },
+    {
+      "key": "best-lead-performer",
+      "name": "Best Lead Performer",
+      "entries": [
+        {
+          "key": "cody-christian",
+          "nominee_name": "Cody Christian",
+          "nominee_type": "person",
+          "game_title": "Final Fantasy VII Rebirth",
+          "status": "winner",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 80
+    },
+    {
+      "key": "best-supporting-performer",
+      "name": "Best Supporting Performer",
+      "entries": [
+        {
+          "key": "briana-white",
+          "nominee_name": "Briana White",
+          "nominee_type": "person",
+          "game_title": "Final Fantasy VII Rebirth",
+          "status": "winner",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 90
+    },
+    {
+      "key": "breakthrough-award-critics-choice",
+      "name": "Breakthrough Award (Critics’ Choice)",
+      "entries": [
+        {
+          "key": "balatro",
+          "nominee_name": "Balatro",
+          "nominee_type": "game",
+          "game_title": "Balatro",
+          "status": "winner",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 100
+    },
+    {
+      "key": "still-playing-award-console-pc",
+      "name": "Still Playing Award (Console & PC)",
+      "entries": [
+        {
+          "key": "minecraft",
+          "nominee_name": "Minecraft",
+          "nominee_type": "game",
+          "game_title": "Minecraft",
+          "status": "winner",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 110
+    },
+    {
+      "key": "still-playing-award-mobile",
+      "name": "Still Playing Award (Mobile)",
+      "entries": [
+        {
+          "key": "honkai-star-rail",
+          "nominee_name": "Honkai: Star Rail",
+          "nominee_type": "game",
+          "game_title": "Honkai: Star Rail",
+          "status": "winner",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 120
+    },
+    {
+      "key": "pc-game-of-the-year",
+      "name": "PC Game of the Year",
+      "entries": [
+        {
+          "key": "satisfactory",
+          "nominee_name": "Satisfactory",
+          "nominee_type": "game",
+          "game_title": "Satisfactory",
+          "status": "winner",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 130
+    },
+    {
+      "key": "console-game-of-the-year",
+      "name": "Console Game of the Year",
+      "entries": [
+        {
+          "key": "helldivers-2",
+          "nominee_name": "Helldivers 2",
+          "nominee_type": "game",
+          "game_title": "Helldivers 2",
+          "status": "winner",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 140
+    },
+    {
+      "key": "most-wanted-game",
+      "name": "Most Wanted Game",
+      "entries": [
+        {
+          "key": "gta-6",
+          "nominee_name": "GTA 6",
+          "nominee_type": "game",
+          "game_title": "Grand Theft Auto VI",
+          "status": "winner",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 150
+    },
+    {
+      "key": "critics-choice-award",
+      "name": "Critics' Choice Award",
+      "entries": [
+        {
+          "key": "helldivers-2",
+          "nominee_name": "Helldivers 2",
+          "nominee_type": "game",
+          "game_title": "Helldivers 2",
+          "status": "winner",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 160
+    },
+    {
+      "key": "best-game-expansion",
+      "name": "Best Game Expansion",
+      "entries": [
+        {
+          "key": "elden-ring-shadow-of-the-erdtree",
+          "nominee_name": "Elden Ring: Shadow of the Erdtree",
+          "nominee_type": "game",
+          "game_title": "Elden Ring: Shadow of the Erdtree",
+          "status": "winner",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 170
+    },
+    {
+      "key": "best-gaming-hardware",
+      "name": "Best Gaming Hardware",
+      "entries": [
+        {
+          "key": "steam-deck-oled",
+          "nominee_name": "Steam Deck OLED",
+          "nominee_type": "other",
+          "game_title": null,
+          "status": "winner",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 180
+    },
+    {
+      "key": "best-early-access-game",
+      "name": "Best Early Access Game",
+      "entries": [
+        {
+          "key": "lethal-company",
+          "nominee_name": "Lethal Company",
+          "nominee_type": "game",
+          "game_title": "Lethal Company",
+          "status": "winner",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 190
+    },
+    {
+      "key": "best-game-trailer",
+      "name": "Best Game Trailer",
+      "entries": [
+        {
+          "key": "helldivers-2",
+          "nominee_name": "Helldivers 2",
+          "nominee_type": "other",
+          "game_title": null,
+          "status": "winner",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 200
+    },
+    {
+      "key": "streamers-choice-award",
+      "name": "Streamers' Choice Award",
+      "entries": [
+        {
+          "key": "chained-together",
+          "nominee_name": "Chained Together",
+          "nominee_type": "game",
+          "game_title": "Chained Together",
+          "status": "winner",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 210
+    },
+    {
+      "key": "best-game-adaptation",
+      "name": "Best Game Adaptation",
+      "entries": [
+        {
+          "key": "fallout",
+          "nominee_name": "Fallout",
+          "nominee_type": "adaptation",
+          "game_title": null,
+          "status": "winner",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 220
+    },
+    {
+      "key": "ultimate-game-of-the-year",
+      "name": "Ultimate Game of the Year",
+      "entries": [
+        {
+          "key": "black-myth-wukong",
+          "nominee_name": "Black Myth Wukong",
+          "nominee_type": "game",
+          "game_title": "Black Myth: Wukong",
+          "status": "winner",
+          "image_url": null
+        }
+      ],
+      "honorary": false,
+      "display_order": 230
+    }
+  ]
+}

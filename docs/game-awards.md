@@ -4,6 +4,14 @@ Branch: `feature/game-awards`. No merge, deployment, or production database writ
 
 The GOTY showcase supports ceremony years, category anchors, search, winners, and an optional ownership filter. Published awards appear in Game Details, shared game card badges, and the all-time Stats section. Unowned and unlinked nominees appear normally by default. The signed-admin matching queue is at `/goty/review`.
 
+## Multi-show comparison
+
+The year picker uses award seasons across imported programs. Each event retains its ceremony date. The first comparison season is 2024, with D.I.C.E., Game Developers Choice, BAFTA, and Golden Joystick added alongside The Game Awards. The four new edition records are provisional. Their 78 categories include 24 Golden Joystick winners whose nominee lists are still pending. The source URL and coverage note are stored per edition.
+
+The 2024 data and edition-aware matching are installed by `supabase/migrations/20261207160108_multi_show_awards.sql` after the original awards migrations. Historical editions of the added programs can be imported using the same event format, including seasons before The Game Awards began. Older The Game Awards imports remain governed by their existing publication proofs.
+
+Comparison groups preserve each program’s original category name. The live database matcher recognizes a narrow set of purchase-edition suffixes when a verified library identity link points to the base game. It preserves manual and blocked links and leaves remakes, remasters, expansions, and collections as separate identities. The historical CLI dry runs still use the exact matcher so their original verification reports remain reproducible.
+
 ## Verified history
 
 All twelve ceremonies from 2014 through 2025 are verified and published in the checked-in JSON and unapplied seed: **355 categories, 1,773 nomination/recipient entries, and 365 winners/recipient groups**. Winners count as nominations; honorary awards can have multiple recipient groups.
@@ -39,7 +47,7 @@ node scripts/awards/generate-seed.mjs supabase/migrations/20261008172122_seed_ga
 
 The generator rejects published data changed after verification. `awards:fetch` refuses to overwrite verified history; new research must be staged separately. Applied migrations must receive a subsequent correction migration or an event import, rather than editing already applied history. Direct SQL migration application bypasses application cache invalidation; use the authenticated import route when refreshing an already running app.
 
-Automatic library matching preserves edition, remake, DLC, collection, numeral, and accent distinctions. Duplicate copies resolve only with one fully verified canonical identity and matching title/IGDB identity. An owned copy is preferred; all compatible copies receive the same award through `library_game_ids`. Uncertain entries remain null. Ownership is never inferred from remake or edition relationships.
+Automatic library matching preserves edition, remake, DLC, collection, numeral, and accent distinctions. Duplicate copies resolve only with one fully verified canonical identity and matching title/IGDB identity. An owned copy is preferred; all compatible copies receive the same award through `library_game_ids`. Uncertain entries remain null. This describes the original verified archive matcher. The comparison migration extends the live matcher to recognize verified purchase editions.
 
 ## Validation
 
