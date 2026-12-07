@@ -4,7 +4,7 @@ Admins can open **More → Refresh Metadata** in the Games navigation on desktop
 
 Choose one or more sources, a library scope, a release window, and an update mode. Preview reads the complete library in stable pages and freezes the matching game IDs for the run. Upcoming and unknown release dates can be included separately from the past release window. “Owned” means a nonempty status other than Wishlist.
 
-- Game Metadata refreshes release date, summary, genres, developer, publisher, IGDB slug, cover, hero and screenshots using the saved IGDB ID. Unlinked games are reported as skipped; the job does not guess an IGDB match. Adult genre markers and existing Steam screenshots for Adult games are preserved.
+- Game Metadata refreshes release date, summary, genres, developer, publisher, and IGDB slug using the saved IGDB ID. Unlinked games are reported as skipped; the job does not guess an IGDB match. Both update modes preserve cover art, hero images, screenshots, and Adult genre markers.
 - HLTB uses the saved HLTB ID when available, otherwise the existing title/year matcher. Locked times are excluded and the lock is checked again when saving.
 - Metacritic uses the existing title/year lookup with Steam fallback, storing its score in the library’s existing `score` field. Source links appear in results; there is no new URL column.
 

@@ -8,7 +8,7 @@ export type RefreshOptions = {
   mode: "missing" | "all";
 };
 export type RefreshGame = Record<string, unknown> & { id: number; title: string | null };
-export const METADATA_FIELDS = ["release", "summary", "genres", "developer", "publisher", "cover_url", "hero_url", "screenshots", "igdb_slug"];
+export const METADATA_FIELDS = ["release", "summary", "genres", "developer", "publisher", "igdb_slug"];
 export const HLTB_FIELDS = ["hltb_main", "hltb_main_extra", "hltb_completionist"];
 
 export function parseRefreshOptions(input: unknown): RefreshOptions {
