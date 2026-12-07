@@ -2,6 +2,8 @@ import "server-only";
 import { unstable_cache } from "next/cache";
 import { mapDbGameToUiGame } from "@/lib/gameMappers";
 import { withAwardBadges } from "@/lib/server/awards";
+import { getCompanyGroup, getCompanyGroups, type CompanyRole } from "@/lib/companyCredits";
+import { getCompanyGameIds, getDirectoryCompany } from "@/lib/server/companyDirectory";
 import { slugify } from "@/lib/gameHelpers";
 import type { DbGame, UiGame } from "@/lib/gameTypes";
 import { supabase } from "@/lib/supabase";
@@ -14,6 +16,7 @@ export type BrowsingEntityPageData = {
   kind: BrowsingEntityKind;
   name: string;
   games: UiGame[];
+  groups?: { slug: string; name: string }[];
 };
 
 const BATCH_SIZE = 200;
@@ -136,87 +139,53 @@ async function fetchFranchisePageData(
   return { kind: "franchise", name: franchise.name, games };
 }
 
-// games.developer/games.publisher are free-text strings (no separate
-// entity/id table - see docs/PROJECT_DOCUMENTATION.md's Data Model and the
-// Add/Edit Game forms, which are single plain-text inputs). There's no
-// reliable delimiter to split a value into multiple companies: several
-// real values already contain commas as part of one legal name (e.g.
-// "Thekla, Inc", "Nicalis, Inc."), which a naive split would break into
-// fake sub-entities. So each stored string is treated as one entity, linked
-// as a single page, matching what the game detail page already displays as
-// one field. The slug is derived from that whole string (lib/gameHelpers'
-// slugify - same helper scripts/import-games.js uses for game slugs), with
-// trim/case/whitespace normalization so minor formatting differences still
-// resolve to the same page instead of silently fragmenting into lookalike
-// entities.
-function normalizeCompanyName(value: string) {
-  return value.trim().toLowerCase().replace(/\s+/g, " ");
-}
-
-async function resolveCompanyVariants(
-  column: "developer" | "publisher",
-  slug: string
-): Promise<string[]> {
-  // Page through every games row - otherwise companies whose games all fall
-  // past Supabase's first 1000 rows resolve to no variants (404).
-  const { data, error } = await fetchAllRows((from, to) =>
-    supabase
-      .from("games")
-      .select(column)
-      .not(column, "is", null)
-      .order("id")
-      .range(from, to)
-  );
-
-  if (error) throw new Error(error.message);
-
-  const variants = new Set<string>();
-
-  for (const row of data as Record<string, string | null>[]) {
-    const raw = row[column];
-    if (!raw || !normalizeCompanyName(raw)) continue;
-    if (slugify(raw) === slug) variants.add(raw);
-  }
-
-  return [...variants];
-}
-
 async function fetchCompanyPageData(
-  kind: "developer" | "publisher",
+  kind: CompanyRole,
   slug: string
 ): Promise<BrowsingEntityPageData | null> {
-  const variants = await resolveCompanyVariants(kind, slug);
+  const group = getCompanyGroup(slug);
+  const company = group ? null : await getDirectoryCompany(slug);
+  if (group || company) {
+    const companies = company ? [company] : await Promise.all(group!.companies.map(getDirectoryCompany));
+    const ids = await getCompanyGameIds(kind, companies.flatMap(item => item ? [item.id] : []));
+    if (!ids.length) return null;
+    return {
+      kind,
+      name: group?.name ?? company!.name,
+      games: await fetchGamesByIds(ids),
+      groups: company ? getCompanyGroups(company.slug).map(({ slug, name }) => ({ slug, name })) : [],
+    };
+  }
 
-  if (variants.length === 0) return null;
-
+  // Preserve bookmarks to legacy combined credit pages.
   const { data, error } = await fetchAllRows((from, to) =>
     supabase
       .from("games")
-      .select(CARD_COLUMNS)
-      .in(kind, variants)
+      .select(`id,${kind}`)
+      .not(kind, "is", null)
       .order("id")
       .range(from, to)
   );
 
   if (error) throw new Error(error.message);
 
-  const games = sortByTitle(
-    (await withAwardBadges((data || []) as DbGame[])).map(mapDbGameToUiGame)
-  );
-
-  // Variants normally collapse to a single exact string (confirmed against
-  // the live library data). When case/whitespace variants do exist, show
-  // whichever raw spelling the most games actually use.
+  const gameIds: number[] = [];
   const nameCounts = new Map<string, number>();
-  for (const game of games) {
-    const raw = kind === "developer" ? game.developer : game.publisher;
-    if (raw) nameCounts.set(raw, (nameCounts.get(raw) || 0) + 1);
+  for (const row of (data || []) as { id: number; developer?: string; publisher?: string }[]) {
+    const raw = row[kind];
+    const name = slugify(raw) === slug ? raw : null;
+    if (!name) continue;
+    gameIds.push(row.id);
+    nameCounts.set(name, (nameCounts.get(name) ?? 0) + 1);
   }
-  const name =
-    [...nameCounts.entries()].sort((first, second) => second[1] - first[1])[0]?.[0] ||
-    variants[0];
 
-  return { kind, name, games };
+  const name = [...nameCounts.entries()].sort((first, second) => second[1] - first[1])[0]?.[0];
+  if (!name) return null;
+  return {
+    kind,
+    name,
+    games: await fetchGamesByIds(gameIds),
+  };
 }
 
 // Mirrors getHomeGames (lib/server/homeGames.ts): unstable_cache keeps
@@ -233,12 +202,12 @@ export const getFranchisePageData = unstable_cache(
 
 export const getDeveloperPageData = unstable_cache(
   (slug: string) => fetchCompanyPageData("developer", slug),
-  ["developer-page"],
+  ["developer-page", "company-directory"],
   { tags: [CACHE_TAGS.browsingEntities], revalidate: 300 }
 );
 
 export const getPublisherPageData = unstable_cache(
   (slug: string) => fetchCompanyPageData("publisher", slug),
-  ["publisher-page"],
+  ["publisher-page", "company-directory"],
   { tags: [CACHE_TAGS.browsingEntities], revalidate: 300 }
 );

@@ -1,3 +1,4 @@
+import { validateIgdbCompanyCredits } from "@/lib/companyCredits";
 import { slugify } from "@/lib/gameHelpers";
 import { normalizeGenres } from "@/lib/genres";
 
@@ -88,7 +89,11 @@ export function buildGamePayload(body: AdminGameBody) {
 
   const genres = normalizeGenres(body.genres);
 
+  const developerIgdbCredits = validateIgdbCompanyCredits(body.developerIgdbCredits, body.developer);
+  const publisherIgdbCredits = validateIgdbCompanyCredits(body.publisherIgdbCredits, body.publisher);
   return {
+    ...(body.developerIgdbCredits === undefined ? {} : { developer_igdb_credits: developerIgdbCredits }),
+    ...(body.publisherIgdbCredits === undefined ? {} : { publisher_igdb_credits: publisherIgdbCredits }),
     title,
     slug: slugify(title),
     release: nullableText(body.release),

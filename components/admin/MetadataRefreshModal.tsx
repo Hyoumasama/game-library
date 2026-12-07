@@ -7,7 +7,7 @@ import type { RefreshResult } from "@/lib/server/metadataRefresh";
 
 const labels: Record<RefreshType, string> = { metadata: "Game Metadata", hltb: "HLTB", metacritic: "Metacritic" };
 const descriptions: Record<RefreshType, string> = {
-  metadata: "Release date, summary, genres, and studios from the linked IGDB game. Images are preserved.",
+  metadata: "Refreshes details from the linked IGDB game and fills missing company credits. Images are preserved.",
   hltb: "Main Story, Main + Extra and Completionist times. Locked times are preserved.",
   metacritic: "Critic score. The source link appears in the results.",
 };

@@ -41,6 +41,8 @@ type OwnedGame = {
 };
 
 type SearchResult = {
+  developerIgdbCredits?: import("@/lib/companyCredits").IgdbCompanyCredit[];
+  publisherIgdbCredits?: import("@/lib/companyCredits").IgdbCompanyCredit[];
   source?: "igdb" | "steam";
   igdbId: number | null;
   igdbSlug?: string | null;
@@ -361,6 +363,8 @@ summary,
 genres: parseGenreText(genre),
 developer,
 publisher,
+developerIgdbCredits: selectedGame?.developerIgdbCredits,
+publisherIgdbCredits: selectedGame?.publisherIgdbCredits,
 screenshots,
 bronze,
 silver,
@@ -901,17 +905,19 @@ placeholder="Steam Vertical Cover URL"
   />
 </div>
 
-<input
+<textarea
+  aria-label="Developers (one per line)"
   value={developer}
   onChange={(e) => setDeveloper(e.target.value)}
-  placeholder="Developer"
+  placeholder="Developers (one per line)"
   className="rounded-xl border border-zinc-700 bg-black px-4 py-3"
 />
 
-<input
+<textarea
+  aria-label="Publishers (one per line)"
   value={publisher}
   onChange={(e) => setPublisher(e.target.value)}
-  placeholder="Publisher"
+  placeholder="Publishers (one per line)"
   className="rounded-xl border border-zinc-700 bg-black px-4 py-3"
 />
 

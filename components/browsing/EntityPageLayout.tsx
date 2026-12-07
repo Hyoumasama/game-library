@@ -6,6 +6,7 @@
 // introduce a new visual pattern. Filters/Sort are All Games' own
 // (components/games/GameFilters.tsx), applied client-side to this entity's
 // already-fetched (and server-cached) game list instead of refetching.
+import Link from "next/link";
 import { useMemo } from "react";
 import AppNav from "@/components/AppNav";
 import {
@@ -96,6 +97,12 @@ export default function EntityPageLayout({
               : "games"}{" "}
             in your library
           </p>
+
+          {data.groups?.map(group => (
+            <Link key={group.slug} href={`/${data.kind}/${group.slug}`} className="mt-3 inline-block text-sm text-cyan-300 hover:underline">
+              View {group.name}
+            </Link>
+          ))}
 
           <ActiveFilterChips state={filterState} />
         </section>

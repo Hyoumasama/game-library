@@ -1,3 +1,5 @@
+import { type CompanyRole } from "@/lib/companyCredits";
+import { getGameCompanyCredits, type DirectoryCredit } from "@/lib/server/companyDirectory";
 import { getIconBadgeWidth } from "@/lib/gameIcons";
 import AppNav from "@/components/AppNav";
 import GameAwards from "@/components/awards/GameAwards";
@@ -10,7 +12,6 @@ import {
   getDaysBetween,
   getIcon,
   getYearFromDate,
-  slugify,
 } from "@/lib/gameHelpers";
 import { getRankFromDatabase } from "@/lib/server/gameRanking";
 import Image from "next/image";
@@ -28,6 +29,23 @@ import GameSteamNews, { GameSteamNewsSkeleton } from "@/components/games/GameSte
 import { Suspense } from "react";
 import { unstable_cache } from "next/cache";
 import { CACHE_TAGS } from "@/lib/server/cacheTags";
+
+function CompanyLinks({ role, credits }: {
+  role: CompanyRole;
+  credits: DirectoryCredit[];
+}) {
+  if (credits.length === 0) return "-";
+  return credits.map((credit, index) => (
+    <span key={`${credit.slug ?? ""}:${index}`}>
+      {index > 0 && ", "}
+      {credit.slug ? (
+        <Link href={`/${role}/${credit.slug}`} className="hover:text-cyan-300 hover:underline">
+          {credit.creditedName}
+        </Link>
+      ) : credit.creditedName}
+    </span>
+  ));
+}
 
 async function fetchGamePageData(numericId: number) {
   // The game row and its identity link don't depend on each other, so
@@ -47,7 +65,7 @@ async function fetchGamePageData(numericId: number) {
   // other once we have gameRow/canonicalGameId, so run them together too
   // (getRelatedEntries reuses canonicalGameId instead of re-fetching the
   // identity link itself).
-  const [franchiseRef, relatedEntries, scoreRank, completedRank] = await Promise.all([
+  const [franchiseRef, relatedEntries, scoreRank, completedRank, companyCredits] = await Promise.all([
     canonicalGameId ? getFranchiseRef(canonicalGameId) : Promise.resolve(null),
     getRelatedEntries(numericId, canonicalGameId),
     getRankFromDatabase({
@@ -65,16 +83,17 @@ async function fetchGamePageData(numericId: number) {
           status: "Completed",
         })
       : Promise.resolve(undefined),
+    getGameCompanyCredits(numericId),
   ]);
 
-  return { gameRow, franchiseRef, relatedEntries, scoreRank, completedRank };
+  return { gameRow, franchiseRef, relatedEntries, scoreRank, completedRank, companyCredits };
 }
 
 // Two rounds of queries (the ranks scan every game) ran on every visit.
 // Everything here changes only through the admin game routes, which
 // already revalidate these tags, so the page data is cached per game; the
 // 5-minute revalidate is a safety net for other writers.
-const getGamePageData = unstable_cache(fetchGamePageData, ["game-page", "v1"], {
+const getGamePageData = unstable_cache(fetchGamePageData, ["game-page", "company-directory"], {
   tags: [CACHE_TAGS.homeGames, CACHE_TAGS.browsingEntities],
   revalidate: 300,
 });
@@ -102,13 +121,7 @@ const completedYear = getYearFromDate(gameRow["Completion Last Played"]);
 const status = gameRow.Status?.trim();
 
 const game = { ...gameRow, franchise: franchiseRef?.name ?? null };
-// Whole stored developer/publisher string is treated as one entity for
-// /developer and /publisher (see lib/server/browsingEntities.ts) - the
-// data has no reliable delimiter to split multi-company credits into
-// separate links (some legal names already contain a comma, e.g.
-// "Thekla, Inc"), so each field links out as a single page.
-const developerSlug = game.developer ? slugify(game.developer) : null;
-const publisherSlug = game.publisher ? slugify(game.publisher) : null;
+const { developer: developerCredits, publisher: publisherCredits } = pageData.companyCredits;
 
 const coverImage = game.cover_url || undefined;
 const steamVerticalCover = game.steam_vertical_cover || undefined;
@@ -274,16 +287,7 @@ const displayPrice =
       Developers:
       <span className="text-zinc-200">
         {" "}
-        {game.developer && developerSlug ? (
-          <Link
-            href={`/developer/${developerSlug}`}
-            className="hover:text-cyan-300 hover:underline"
-          >
-            {game.developer}
-          </Link>
-        ) : (
-          "-"
-        )}
+        <CompanyLinks role="developer" credits={developerCredits} />
       </span>
     </p>
 
@@ -291,16 +295,7 @@ const displayPrice =
       Publishers:
       <span className="text-zinc-200">
         {" "}
-        {game.publisher && publisherSlug ? (
-          <Link
-            href={`/publisher/${publisherSlug}`}
-            className="hover:text-cyan-300 hover:underline"
-          >
-            {game.publisher}
-          </Link>
-        ) : (
-          "-"
-        )}
+        <CompanyLinks role="publisher" credits={publisherCredits} />
       </span>
     </p>
 
@@ -487,23 +482,19 @@ const displayPrice =
 ) : null}
 
   <div className="mt-3 flex flex-wrap gap-x-6 gap-y-1 text-sm text-zinc-400">
-    {game.developer && developerSlug && (
+    {developerCredits.length > 0 && (
       <p>
         Developers:{" "}
         <span className="text-zinc-200">
-          <Link href={`/developer/${developerSlug}`} className="hover:text-cyan-300 hover:underline">
-            {game.developer}
-          </Link>
+          <CompanyLinks role="developer" credits={developerCredits} />
         </span>
       </p>
     )}
-    {game.publisher && publisherSlug && (
+    {publisherCredits.length > 0 && (
       <p>
         Publishers:{" "}
         <span className="text-zinc-200">
-          <Link href={`/publisher/${publisherSlug}`} className="hover:text-cyan-300 hover:underline">
-            {game.publisher}
-          </Link>
+          <CompanyLinks role="publisher" credits={publisherCredits} />
         </span>
       </p>
     )}

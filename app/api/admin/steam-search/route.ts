@@ -1,3 +1,4 @@
+import { formatCompanyCredits } from "@/lib/companyCredits";
 import { isSteamAdultContent, withAdultGenre } from "@/lib/adultContent";
 
 function formatSteamDate(dateText: string) {
@@ -103,8 +104,8 @@ function mapSteamResult(
         .filter((genre): genre is string => !!genre) || [],
       isSteamAdultContent(data?.content_descriptors?.ids)
     ),
-    developer: data?.developers?.join(", ") || "",
-    publisher: data?.publishers?.join(", ") || "",
+    developer: formatCompanyCredits(data?.developers ?? []),
+    publisher: formatCompanyCredits(data?.publishers ?? []),
     screenshots:
       data?.screenshots
         ?.map((screenshot) => screenshot.path_full)

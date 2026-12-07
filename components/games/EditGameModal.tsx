@@ -34,6 +34,8 @@ function calculateRewardCompletion(earnedAwards: string, totalAwards: string) {
 }
 
 type SearchResult = {
+  developerIgdbCredits?: import("@/lib/companyCredits").IgdbCompanyCredit[];
+  publisherIgdbCredits?: import("@/lib/companyCredits").IgdbCompanyCredit[];
   source?: "igdb" | "steam";
   igdbId: number | null;
   igdbSlug?: string | null;
@@ -137,6 +139,7 @@ export default function EditGameModal({
   const [steamVerticalCoverOptions, setSteamVerticalCoverOptions] = useState<string[]>([]);
   const [summary, setSummary] = useState(game.summary || "");
   const [genre, setGenre] = useState(formatGenres(game.genres));
+  const [selectedCompanySource, setSelectedCompanySource] = useState<SearchResult | null>(null);
   const [developer, setDeveloper] = useState(game.developer || "");
   const [publisher, setPublisher] = useState(game.publisher || "");
   const [screenshots, setScreenshots] = useState(game.screenshots || "");
@@ -200,6 +203,7 @@ const [dateStarted, setDateStarted] = useState(
 
     setSummary(savedGame.summary || "");
     setGenre(formatGenres(savedGame.genres));
+    setSelectedCompanySource(null);
     setDeveloper(savedGame.developer || "");
     setPublisher(savedGame.publisher || "");
     setScreenshots(savedGame.screenshots || "");
@@ -343,6 +347,7 @@ setCompletionPercentage(String(achievements.completion_percentage || ""));
 }, [query, searchSource, open, searchGames]);
 
   async function selectGame(selected: SearchResult) {
+    setSelectedCompanySource(selected);
     setTitle(selected.title);
     setRelease(selected.releaseDate || "");
 
@@ -471,6 +476,8 @@ setCompletionPercentage(String(achievements.completion_percentage || ""));
         genres: parseGenreText(genre),
         developer,
         publisher,
+        developerIgdbCredits: selectedCompanySource ? (selectedCompanySource.developerIgdbCredits ?? []) : undefined,
+        publisherIgdbCredits: selectedCompanySource ? (selectedCompanySource.publisherIgdbCredits ?? []) : undefined,
         screenshots,
                 bronze,
         silver,
@@ -974,17 +981,19 @@ onChange={(e) => {
                 />
               </div>
 
-              <input
+              <textarea
+                aria-label="Developers (one per line)"
                 value={developer}
                 onChange={(e) => setDeveloper(e.target.value)}
-                placeholder="Developer"
+                placeholder="Developers (one per line)"
                 className="rounded-xl border border-zinc-700 bg-black px-4 py-3"
               />
 
-              <input
+              <textarea
+                aria-label="Publishers (one per line)"
                 value={publisher}
                 onChange={(e) => setPublisher(e.target.value)}
-                placeholder="Publisher"
+                placeholder="Publishers (one per line)"
                 className="rounded-xl border border-zinc-700 bg-black px-4 py-3"
               />
 

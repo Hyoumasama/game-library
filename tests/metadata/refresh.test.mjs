@@ -46,7 +46,7 @@ test("source failures are reported and HLTB rate limits halt the run", async () 
   assert.equal(result.results[0].status, "failed");
   assert.equal(state.calls.includes("metacritic"), false);
 });
-test("IGDB metadata updates use the stored ID and preserve missing source values, Adult genre markers, and images", async () => {
+test("IGDB metadata updates use the stored ID and preserve saved credits, missing source values, Adult genre markers, and images", async () => {
   const originalFetch = globalThis.fetch;
   process.env.IGDB_CLIENT_ID = "test-client";
   process.env.IGDB_CLIENT_SECRET = "test-secret";
@@ -55,19 +55,24 @@ test("IGDB metadata updates use the stored ID and preserve missing source values
     if (String(url).includes("oauth2/token")) return Response.json({ access_token: "fixture", expires_in: 3600 });
     assert.equal(String(url), "https://api.igdb.com/v4/games");
     assert.match(init.body, /where id = 42/);
-    return Response.json([{ id: 42, slug: "test-game", genres: [{ name: "Role-playing (RPG)" }], cover: { image_id: "igdb-cover" }, artworks: [{ image_id: "igdb-hero" }], screenshots: [{ image_id: "igdb-shot" }], involved_companies: [{ developer: true, company: { name: "Studio" } }] }]);
+    return Response.json([{ id: 42, slug: "test-game", genres: [{ name: "Role-playing (RPG)" }], cover: { image_id: "igdb-cover" }, artworks: [{ image_id: "igdb-hero" }], screenshots: [{ image_id: "igdb-shot" }], involved_companies: [
+      { developer: true, company: { name: "Studio, Inc." } },
+      { developer: true, company: { name: "Co-developer" } },
+      { publisher: true, company: { name: "Source publisher" } },
+    ] }]);
   };
   try {
     for (const mode of ["all", "missing"]) {
       const originalImages = mode === "all" ? images : { cover_url: null, hero_url: null, screenshots: null };
       state.games[0] = {
         id: 1, title: "Game", igdb_id: 42, genres: ["Adult"],
-        summary: "Keep this summary", ...originalImages,
+        summary: "Keep this summary", publisher: "Manual publisher", ...originalImages,
       };
       const result = await refreshMetadataGame(structuredClone(state.games[0]), { ...options, types: ["metadata"], mode });
       assert.equal(result.results[0].status, "updated");
       assert.equal(state.games[0].summary, "Keep this summary");
-      assert.equal(state.games[0].developer, "Studio");
+      assert.equal(state.games[0].developer, "Studio, Inc.\nCo-developer");
+      assert.equal(state.games[0].publisher, "Manual publisher");
       for (const [field, value] of Object.entries(originalImages)) {
         assert.equal(state.games[0][field], value);
       }

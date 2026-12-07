@@ -1,3 +1,4 @@
+import { formatCompanyCredits, readIgdbCompanyCredits, type IgdbInvolvedCompany } from "@/lib/companyCredits";
 import {
   IGDB_EROTIC_THEME,
   withAdultGenre,
@@ -13,11 +14,6 @@ import { fetchSteamScreenshots } from "@/lib/server/steamScreenshots";
 type IgdbImage = { image_id?: string };
 type IgdbGenre = { name?: string };
 type IgdbTheme = { name?: string };
-type IgdbCompany = {
-  developer?: boolean;
-  publisher?: boolean;
-  company?: { name?: string };
-};
 type IgdbWebsite = { url?: string };
 type IgdbGame = {
   id?: number;
@@ -31,7 +27,7 @@ type IgdbGame = {
   summary?: string;
   genres?: IgdbGenre[];
   themes?: IgdbTheme[];
-  involved_companies?: IgdbCompany[];
+  involved_companies?: IgdbInvolvedCompany[];
   websites?: IgdbWebsite[];
 };
 
@@ -142,6 +138,7 @@ const igdbGameFields = `
   themes.name,
   artworks.image_id,
   screenshots.image_id,
+  involved_companies.company.id,
   involved_companies.company.name,
   involved_companies.developer,
   involved_companies.publisher,
@@ -300,12 +297,12 @@ screenshots: isAdultGame(game)
   : igdbScreenshots(game),
 
 developer:
-  game.involved_companies?.find((company) => company.developer)?.company?.name ||
-  null,
+  formatCompanyCredits(game.involved_companies?.filter(credit => credit.developer).map(credit => credit.company?.name) ?? []) || null,
 
 publisher:
-  game.involved_companies?.find((company) => company.publisher)?.company?.name ||
-  null,
+  formatCompanyCredits(game.involved_companies?.filter(credit => credit.publisher).map(credit => credit.company?.name) ?? []) || null,
+developerIgdbCredits: readIgdbCompanyCredits(game.involved_companies ?? [], "developer"),
+publisherIgdbCredits: readIgdbCompanyCredits(game.involved_companies ?? [], "publisher"),
   }));
 
     return Response.json({ results });
