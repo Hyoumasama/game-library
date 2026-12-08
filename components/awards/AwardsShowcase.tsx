@@ -69,7 +69,7 @@ export default function AwardsShowcase({ events, event, entries }: { events: Awa
 
   return <div aria-busy={pending} className={pending ? "opacity-60" : ""}>
     <header className="my-6 flex flex-wrap items-center justify-between gap-4 rounded-3xl border border-amber-200/20 bg-zinc-900 px-6 py-7 md:px-9">
-      <h1 className="text-4xl font-black tracking-tight md:text-5xl">GOTY <span className="text-amber-200">{event.year}</span></h1>
+      <h1 className="text-4xl font-black tracking-tight md:text-5xl">Awards <span className="text-amber-200">{event.year}</span></h1>
       <label className="text-sm text-zinc-300">Award year
         <select value={event.year} onChange={e => startTransition(() => router.push(`/goty?year=${e.target.value}`))}
           className="ml-2 rounded-xl border border-white/15 bg-zinc-950 px-4 py-2 text-white">
