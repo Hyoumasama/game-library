@@ -11,7 +11,7 @@ try {
     page.on('pageerror',e=>errors.push(e.message));
     const response=await page.goto(`${base}/goty?year=2025`,{waitUntil:"networkidle",timeout:60000});
     assert.equal(response.status(),200);
-    await page.getByRole('heading',{name:'GOTY 2025'}).waitFor();
+    await page.getByRole('heading',{name:'Awards 2025'}).waitFor();
     assert.equal(await page.getByRole('heading',{name:'Game of the Year',exact:true}).count(),1);
     const notice=page.getByText('Historical data under review.',{exact:false});
     const incomplete=await notice.count()>0;
@@ -51,7 +51,7 @@ try {
     await page.getByRole('textbox',{name:'Search nominees and categories'}).fill('unlikely-no-match');
     assert.equal(await page.getByText('No entries match these filters.').count(),1);
     await page.getByRole('combobox',{name:'Ceremony year',exact:true}).selectOption('2014');
-    await page.getByRole('heading',{name:'GOTY 2014'}).waitFor();
+    await page.getByRole('heading',{name:'Awards 2014'}).waitFor();
     assert.equal(new URL(page.url()).searchParams.get('year'),'2014');
     assert.ok(await page.locator('section[id] h3').count()>0,'Year switching resets filters');
     await page.getByRole('combobox',{name:'Jump to category'}).selectOption('best-narrative');
