@@ -1,0 +1,237 @@
+{
+  "organization": "pcgamer",
+  "year": 2024,
+  "ceremony_name": "PC Gamer’s Game of the Year Awards 2024",
+  "ceremony_date": null,
+  "status": "published",
+  "verified": true,
+  "source_url": "https://www.pcgamer.com/games/game-of-the-year-awards-2024/",
+  "verification_notes": "Award names and winners transcribed from the official PC Gamer edition and its linked award articles. Staff picks and general editorial shortlists are excluded.",
+  "data_notes": "PC Gamer publishes editorial winners. The 2022 edition also names its Game of the Year runner-up.",
+  "categories": [
+    {
+      "key": "best-ongoing-game",
+      "name": "Best Ongoing Game",
+      "display_order": 0,
+      "source_url": "https://www.pcgamer.com/uk/games/sim/best-ongoing-game-2024-stardew-valley/",
+      "entries": [
+        {
+          "key": "stardew-valley",
+          "nominee_name": "Stardew Valley",
+          "nominee_type": "game",
+          "game_title": "Stardew Valley",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "creative-achievement",
+      "name": "Creative Achievement",
+      "display_order": 10,
+      "source_url": "https://www.pcgamer.com/uk/games/action/creative-achievement-2024-ufo-50/",
+      "entries": [
+        {
+          "key": "ufo-50",
+          "nominee_name": "UFO 50",
+          "nominee_type": "game",
+          "game_title": "UFO 50",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-survival",
+      "name": "Best Survival",
+      "display_order": 20,
+      "source_url": "https://www.pcgamer.com/uk/games/survival-crafting/best-survival-game-2024-pacific-drive/",
+      "entries": [
+        {
+          "key": "pacific-drive",
+          "nominee_name": "Pacific Drive",
+          "nominee_type": "game",
+          "game_title": "Pacific Drive",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-tactics",
+      "name": "Best Tactics",
+      "display_order": 30,
+      "source_url": "https://www.pcgamer.com/uk/games/strategy/best-tactics-2024-tactical-breach-wizards/",
+      "entries": [
+        {
+          "key": "tactical-breach-wizards",
+          "nominee_name": "Tactical Breach Wizards",
+          "nominee_type": "game",
+          "game_title": "Tactical Breach Wizards",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-roguelike",
+      "name": "Best Roguelike",
+      "display_order": 40,
+      "source_url": "https://www.pcgamer.com/uk/games/roguelike/best-roguelike-2024-caves-of-qud/",
+      "entries": [
+        {
+          "key": "caves-of-qud",
+          "nominee_name": "Caves of Qud",
+          "nominee_type": "game",
+          "game_title": "Caves of Qud",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-comedy",
+      "name": "Best Comedy",
+      "display_order": 50,
+      "source_url": "https://www.pcgamer.com/uk/games/adventure/best-comedy-2024-thank-goodness-youre-here/",
+      "entries": [
+        {
+          "key": "thank-goodness-youre-here",
+          "nominee_name": "Thank Goodness You're Here!",
+          "nominee_type": "game",
+          "game_title": "Thank Goodness You're Here!",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-fps",
+      "name": "Best FPS",
+      "display_order": 60,
+      "source_url": "https://www.pcgamer.com/uk/games/fps/best-fps-2024-straftat/",
+      "entries": [
+        {
+          "key": "straftat",
+          "nominee_name": "STRAFTAT",
+          "nominee_type": "game",
+          "game_title": "STRAFTAT",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "spirit-of-the-pc",
+      "name": "Spirit of the PC",
+      "display_order": 70,
+      "source_url": "https://www.pcgamer.com/uk/games/fps/spirit-of-the-pc-2024-stalker-2/",
+      "entries": [
+        {
+          "key": "stalker-2-heart-of-chornobyl",
+          "nominee_name": "Stalker 2: Heart of Chornobyl",
+          "nominee_type": "game",
+          "game_title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-city-builder",
+      "name": "Best City Builder",
+      "display_order": 80,
+      "source_url": "https://www.pcgamer.com/uk/games/city-builder/best-city-builder-2024-manor-lords/",
+      "entries": [
+        {
+          "key": "manor-lords",
+          "nominee_name": "Manor Lords",
+          "nominee_type": "game",
+          "game_title": "Manor Lords",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-sandbox",
+      "name": "Best Sandbox",
+      "display_order": 90,
+      "source_url": "https://www.pcgamer.com/uk/games/sim/best-sandbox-2024-satisfactory/",
+      "entries": [
+        {
+          "key": "satisfactory",
+          "nominee_name": "Satisfactory",
+          "nominee_type": "game",
+          "game_title": "Satisfactory",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-rpg",
+      "name": "Best RPG",
+      "display_order": 100,
+      "source_url": "https://www.pcgamer.com/uk/games/rpg/best-rpg-2024-metaphor-refantazio/",
+      "entries": [
+        {
+          "key": "metaphor-refantazio",
+          "nominee_name": "Metaphor: ReFantazio",
+          "nominee_type": "game",
+          "game_title": "Metaphor: ReFantazio",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-expansion",
+      "name": "Best Expansion",
+      "display_order": 110,
+      "source_url": "https://www.pcgamer.com/uk/games/rpg/best-expansion-2024-elden-ring-shadow-of-the-erdtree/",
+      "entries": [
+        {
+          "key": "elden-ring-shadow-of-the-erdtree",
+          "nominee_name": "Elden Ring: Shadow of the Erdtree",
+          "nominee_type": "game",
+          "game_title": "Elden Ring: Shadow of the Erdtree",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-multiplayer",
+      "name": "Best Multiplayer",
+      "display_order": 120,
+      "source_url": "https://www.pcgamer.com/uk/games/action/best-multiplayer-2024-helldivers-2/",
+      "entries": [
+        {
+          "key": "helldivers-2",
+          "nominee_name": "Helldivers 2",
+          "nominee_type": "game",
+          "game_title": "Helldivers 2",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "game-of-the-year",
+      "name": "Game of the Year",
+      "display_order": 130,
+      "source_url": "https://www.pcgamer.com/uk/games/roguelike/game-of-the-year-2024-balatro/",
+      "entries": [
+        {
+          "key": "balatro",
+          "nominee_name": "Balatro",
+          "nominee_type": "game",
+          "game_title": "Balatro",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    }
+  ]
+}

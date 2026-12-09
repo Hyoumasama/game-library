@@ -1,0 +1,575 @@
+{
+  "organization": "steam",
+  "year": 2016,
+  "ceremony_name": "The 2016 Steam Awards",
+  "ceremony_date": null,
+  "status": "incomplete",
+  "source_url": "https://en.wikipedia.org/wiki/The_Steam_Awards#2016",
+  "data_notes": "Historical winners and finalists transcribed from the cited archive. Valve’s legacy ballot is unavailable in the current Steam Awards interface.",
+  "categories": [
+    {
+      "key": "villain-most-in-need-of-a-hug",
+      "name": "The 'Villain Most In Need Of A Hug' Award",
+      "display_order": 0,
+      "entries": [
+        {
+          "key": "portal-2",
+          "nominee_name": "Portal 2",
+          "nominee_type": "game",
+          "game_title": "Portal 2",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "borderlands-2",
+          "nominee_name": "Borderlands 2",
+          "nominee_type": "game",
+          "game_title": "Borderlands 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "dead-by-daylight",
+          "nominee_name": "Dead by Daylight",
+          "nominee_type": "game",
+          "game_title": "Dead by Daylight",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "far-cry-3",
+          "nominee_name": "Far Cry 3",
+          "nominee_type": "game",
+          "game_title": "Far Cry 3",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "far-cry-4",
+          "nominee_name": "Far Cry 4",
+          "nominee_type": "game",
+          "game_title": "Far Cry 4",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "i-thought-this-game-was-cool-before-it-won-an-award",
+      "name": "The 'I Thought This Game Was Cool Before It Won An Award' Award",
+      "display_order": 10,
+      "entries": [
+        {
+          "key": "euro-truck-simulator-2",
+          "nominee_name": "Euro Truck Simulator 2",
+          "nominee_type": "game",
+          "game_title": "Euro Truck Simulator 2",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "paladins",
+          "nominee_name": "Paladins",
+          "nominee_type": "game",
+          "game_title": "Paladins",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "starbound",
+          "nominee_name": "Starbound",
+          "nominee_type": "game",
+          "game_title": "Starbound",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "stardew-valley",
+          "nominee_name": "Stardew Valley",
+          "nominee_type": "game",
+          "game_title": "Stardew Valley",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "unturned",
+          "nominee_name": "Unturned",
+          "nominee_type": "game",
+          "game_title": "Unturned",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "test-of-time",
+      "name": "The 'Test of Time' Award",
+      "display_order": 20,
+      "entries": [
+        {
+          "key": "the-elder-scrolls-v-skyrim",
+          "nominee_name": "The Elder Scrolls V: Skyrim",
+          "nominee_type": "game",
+          "game_title": "The Elder Scrolls V: Skyrim",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "age-of-empires-ii-hd",
+          "nominee_name": "Age of Empires II HD",
+          "nominee_type": "game",
+          "game_title": "Age of Empires II HD",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "sid-meiers-civilization-v",
+          "nominee_name": "Sid Meier's Civilization V",
+          "nominee_type": "game",
+          "game_title": "Sid Meier's Civilization V",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "team-fortress-2",
+          "nominee_name": "Team Fortress 2",
+          "nominee_type": "game",
+          "game_title": "Team Fortress 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "terraria",
+          "nominee_name": "Terraria",
+          "nominee_type": "game",
+          "game_title": "Terraria",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "just-5-more-minutes",
+      "name": "The 'Just 5 More Minutes' Award",
+      "display_order": 30,
+      "entries": [
+        {
+          "key": "counter-strike-global-offensive",
+          "nominee_name": "Counter-Strike: Global Offensive",
+          "nominee_type": "game",
+          "game_title": "Counter-Strike: Global Offensive",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "fallout-4",
+          "nominee_name": "Fallout 4",
+          "nominee_type": "game",
+          "game_title": "Fallout 4",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "rocket-league",
+          "nominee_name": "Rocket League",
+          "nominee_type": "game",
+          "game_title": "Rocket League",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "sid-meiers-civilization-vi",
+          "nominee_name": "Sid Meier's Civilization VI",
+          "nominee_type": "game",
+          "game_title": "Sid Meier's Civilization VI",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "terraria",
+          "nominee_name": "Terraria",
+          "nominee_type": "game",
+          "game_title": "Terraria",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "whoooaaaaaaa-dude",
+      "name": "The 'Whoooaaaaaaa, dude!' Award",
+      "display_order": 40,
+      "entries": [
+        {
+          "key": "grand-theft-auto-v",
+          "nominee_name": "Grand Theft Auto V",
+          "nominee_type": "game",
+          "game_title": "Grand Theft Auto V",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "bioshock-infinite",
+          "nominee_name": "BioShock Infinite",
+          "nominee_type": "game",
+          "game_title": "BioShock Infinite",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "doom",
+          "nominee_name": "Doom",
+          "nominee_type": "game",
+          "game_title": "Doom",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "metal-gear-solid-v-the-phantom-pain",
+          "nominee_name": "Metal Gear Solid V: The Phantom Pain",
+          "nominee_type": "game",
+          "game_title": "Metal Gear Solid V: The Phantom Pain",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "the-witcher-3-wild-hunt",
+          "nominee_name": "The Witcher 3: Wild Hunt",
+          "nominee_type": "game",
+          "game_title": "The Witcher 3: Wild Hunt",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "game-within-a-game-award",
+      "name": "The 'Game Within A Game Award' Award",
+      "display_order": 50,
+      "entries": [
+        {
+          "key": "grand-theft-auto-v",
+          "nominee_name": "Grand Theft Auto V",
+          "nominee_type": "game",
+          "game_title": "Grand Theft Auto V",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "garrys-mod",
+          "nominee_name": "Garry’s Mod",
+          "nominee_type": "game",
+          "game_title": "Garry’s Mod",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "the-stanley-parable",
+          "nominee_name": "The Stanley Parable",
+          "nominee_type": "game",
+          "game_title": "The Stanley Parable",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "tabletop-simulator",
+          "nominee_name": "Tabletop Simulator",
+          "nominee_type": "game",
+          "game_title": "Tabletop Simulator",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "the-witcher-3-wild-hunt",
+          "nominee_name": "The Witcher 3: Wild Hunt",
+          "nominee_type": "game",
+          "game_title": "The Witcher 3: Wild Hunt",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "im-not-crying-theres-something-in-my-eye",
+      "name": "The 'I'm Not Crying, There's Something In My Eye' Award",
+      "display_order": 60,
+      "entries": [
+        {
+          "key": "the-walking-dead",
+          "nominee_name": "The Walking Dead",
+          "nominee_type": "game",
+          "game_title": "The Walking Dead",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "life-is-strange",
+          "nominee_name": "Life Is Strange",
+          "nominee_type": "game",
+          "game_title": "Life Is Strange",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "this-war-of-mine",
+          "nominee_name": "This War of Mine",
+          "nominee_type": "game",
+          "game_title": "This War of Mine",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "to-the-moon",
+          "nominee_name": "To the Moon",
+          "nominee_type": "game",
+          "game_title": "To the Moon",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "undertale",
+          "nominee_name": "Undertale",
+          "nominee_type": "game",
+          "game_title": "Undertale",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-use-of-a-farm-animal",
+      "name": "The 'Best Use Of A Farm Animal' Award",
+      "display_order": 70,
+      "entries": [
+        {
+          "key": "goat-simulator",
+          "nominee_name": "Goat Simulator",
+          "nominee_type": "game",
+          "game_title": "Goat Simulator",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "ark-survival-evolved",
+          "nominee_name": "ARK: Survival Evolved",
+          "nominee_type": "game",
+          "game_title": "ARK: Survival Evolved",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "blood-and-bacon",
+          "nominee_name": "Blood and Bacon",
+          "nominee_type": "game",
+          "game_title": "Blood and Bacon",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "farming-simulator-17",
+          "nominee_name": "Farming Simulator 17",
+          "nominee_type": "game",
+          "game_title": "Farming Simulator 17",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "stardew-valley",
+          "nominee_name": "Stardew Valley",
+          "nominee_type": "game",
+          "game_title": "Stardew Valley",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "boom-boom",
+      "name": "The 'Boom Boom' Award(community created)",
+      "display_order": 80,
+      "entries": [
+        {
+          "key": "doom",
+          "nominee_name": "Doom",
+          "nominee_type": "game",
+          "game_title": "Doom",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "broforce",
+          "nominee_name": "BroForce",
+          "nominee_type": "game",
+          "game_title": "BroForce",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "just-cause-3",
+          "nominee_name": "Just Cause 3",
+          "nominee_type": "game",
+          "game_title": "Just Cause 3",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "keep-talking-and-nobody-explodes",
+          "nominee_name": "Keep Talking and Nobody Explodes",
+          "nominee_type": "game",
+          "game_title": "Keep Talking and Nobody Explodes",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "kerbal-space-program",
+          "nominee_name": "Kerbal Space Program",
+          "nominee_type": "game",
+          "game_title": "Kerbal Space Program",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "love-hate-relationship",
+      "name": "The 'Love/Hate Relationship' Award(community created)",
+      "display_order": 90,
+      "entries": [
+        {
+          "key": "dark-souls-iii",
+          "nominee_name": "Dark Souls III",
+          "nominee_type": "game",
+          "game_title": "Dark Souls III",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "darkest-dungeon",
+          "nominee_name": "Darkest Dungeon",
+          "nominee_type": "game",
+          "game_title": "Darkest Dungeon",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "dota-2",
+          "nominee_name": "Dota 2",
+          "nominee_type": "game",
+          "game_title": "Dota 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "geometry-dash",
+          "nominee_name": "Geometry Dash",
+          "nominee_type": "game",
+          "game_title": "Geometry Dash",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "super-meat-boy",
+          "nominee_name": "Super Meat Boy",
+          "nominee_type": "game",
+          "game_title": "Super Meat Boy",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "sit-back-and-relax",
+      "name": "The 'Sit Back and Relax' Award(community created)",
+      "display_order": 100,
+      "entries": [
+        {
+          "key": "euro-truck-simulator-2",
+          "nominee_name": "Euro Truck Simulator 2",
+          "nominee_type": "game",
+          "game_title": "Euro Truck Simulator 2",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "abzu",
+          "nominee_name": "Abzu",
+          "nominee_type": "game",
+          "game_title": "Abzu",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "cities-skylines",
+          "nominee_name": "Cities Skylines",
+          "nominee_type": "game",
+          "game_title": "Cities Skylines",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "mini-metro",
+          "nominee_name": "Mini Metro",
+          "nominee_type": "game",
+          "game_title": "Mini Metro",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "viridi",
+          "nominee_name": "Viridi",
+          "nominee_type": "game",
+          "game_title": "Viridi",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "better-with-friends",
+      "name": "The 'Better With Friends' Award(community created)",
+      "display_order": 110,
+      "entries": [
+        {
+          "key": "left-4-dead-2",
+          "nominee_name": "Left 4 Dead 2",
+          "nominee_type": "game",
+          "game_title": "Left 4 Dead 2",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "dont-starve-together",
+          "nominee_name": "Don't Starve Together",
+          "nominee_type": "game",
+          "game_title": "Don't Starve Together",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "gang-beasts",
+          "nominee_name": "Gang Beasts",
+          "nominee_type": "game",
+          "game_title": "Gang Beasts",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "golf-with-your-friends",
+          "nominee_name": "Golf with Your Friends",
+          "nominee_type": "game",
+          "game_title": "Golf with Your Friends",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "magicka",
+          "nominee_name": "Magicka",
+          "nominee_type": "game",
+          "game_title": "Magicka",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    }
+  ]
+}

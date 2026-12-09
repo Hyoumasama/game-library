@@ -1,0 +1,237 @@
+{
+  "organization": "pcgamer",
+  "year": 2018,
+  "ceremony_name": "PC Gamer’s Game of the Year Awards 2018",
+  "ceremony_date": null,
+  "status": "published",
+  "verified": true,
+  "source_url": "https://www.pcgamer.com/uk/game-of-the-year-awards-2018/",
+  "verification_notes": "Award names and winners transcribed from the official PC Gamer edition and its linked award articles. Staff picks and general editorial shortlists are excluded.",
+  "data_notes": "PC Gamer publishes editorial winners. The 2022 edition also names its Game of the Year runner-up.",
+  "categories": [
+    {
+      "key": "game-of-the-year",
+      "name": "Game of the Year",
+      "display_order": 0,
+      "source_url": "https://www.pcgamer.com/uk/ultimate-game-of-the-year-2018-into-the-breach/",
+      "entries": [
+        {
+          "key": "into-the-breach",
+          "nominee_name": "Into the Breach",
+          "nominee_type": "game",
+          "game_title": "Into the Breach",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-puzzle-game",
+      "name": "Best Puzzle Game",
+      "display_order": 10,
+      "source_url": "https://www.pcgamer.com/uk/best-puzzle-game-2018-return-of-the-obra-dinn/",
+      "entries": [
+        {
+          "key": "return-of-the-obra-dinn",
+          "nominee_name": "Return of the Obra Dinn",
+          "nominee_type": "game",
+          "game_title": "Return of the Obra Dinn",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-rpg",
+      "name": "Best RPG",
+      "display_order": 20,
+      "source_url": "https://www.pcgamer.com/uk/best-rpg-2018-pillars-of-eternity-2-deadfire/",
+      "entries": [
+        {
+          "key": "pillars-of-eternity-2-deadfire",
+          "nominee_name": "Pillars of Eternity 2: Deadfire",
+          "nominee_type": "game",
+          "game_title": "Pillars of Eternity II: Deadfire",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-roguelike",
+      "name": "Best Roguelike",
+      "display_order": 30,
+      "source_url": "https://www.pcgamer.com/uk/best-roguelike-2018-dead-cells/",
+      "entries": [
+        {
+          "key": "dead-cells",
+          "nominee_name": "Dead Cells",
+          "nominee_type": "game",
+          "game_title": "Dead Cells",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-ongoing-game",
+      "name": "Best Ongoing Game",
+      "display_order": 40,
+      "source_url": "https://www.pcgamer.com/uk/best-ongoing-game-2018-fortnite/",
+      "entries": [
+        {
+          "key": "fortnite",
+          "nominee_name": "Fortnite",
+          "nominee_type": "game",
+          "game_title": "Fortnite",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-racing-game",
+      "name": "Best Racing Game",
+      "display_order": 50,
+      "source_url": "https://www.pcgamer.com/uk/racing-award-2018/",
+      "entries": [
+        {
+          "key": "forza-horizon-4",
+          "nominee_name": "Forza Horizon 4",
+          "nominee_type": "game",
+          "game_title": "Forza Horizon 4",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-co-op-game",
+      "name": "Best Co-op Game",
+      "display_order": 60,
+      "source_url": "https://www.pcgamer.com/uk/co-op-award-2018-vermintide-2/",
+      "entries": [
+        {
+          "key": "warhammer-vermintide-2",
+          "nominee_name": "Warhammer: Vermintide 2",
+          "nominee_type": "game",
+          "game_title": "Warhammer: Vermintide 2",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-open-world-game",
+      "name": "Best Open World Game",
+      "display_order": 70,
+      "source_url": "https://www.pcgamer.com/uk/open-world-game-2018-award-assassins-creed-odyssey/",
+      "entries": [
+        {
+          "key": "assassins-creed-odyssey",
+          "nominee_name": "Assassin's Creed Odyssey",
+          "nominee_type": "game",
+          "game_title": "Assassin's Creed Odyssey",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-action-game",
+      "name": "Best Action Game",
+      "display_order": 80,
+      "source_url": "https://www.pcgamer.com/uk/action-game-award-2018-monster-hunter-world/",
+      "entries": [
+        {
+          "key": "monster-hunter-world",
+          "nominee_name": "Monster Hunter: World",
+          "nominee_type": "game",
+          "game_title": "Monster Hunter: World",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-setting",
+      "name": "Best Setting",
+      "display_order": 90,
+      "source_url": "https://www.pcgamer.com/uk/best-setting-2018-yakuza-0/",
+      "entries": [
+        {
+          "key": "yakuza-0",
+          "nominee_name": "Yakuza 0",
+          "nominee_type": "game",
+          "game_title": "Yakuza 0",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-survival-game",
+      "name": "Best Survival Game",
+      "display_order": 100,
+      "source_url": "https://www.pcgamer.com/uk/survival-game-award-2018-subnautica/",
+      "entries": [
+        {
+          "key": "subnautica",
+          "nominee_name": "Subnautica",
+          "nominee_type": "game",
+          "game_title": "Subnautica",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-sim",
+      "name": "Best Sim",
+      "display_order": 110,
+      "source_url": "https://www.pcgamer.com/uk/sim-award-2018-frostpunk/",
+      "entries": [
+        {
+          "key": "frostpunk",
+          "nominee_name": "Frostpunk",
+          "nominee_type": "game",
+          "game_title": "Frostpunk",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-stealth-game",
+      "name": "Best Stealth Game",
+      "display_order": 120,
+      "source_url": "https://www.pcgamer.com/uk/best-stealth-game-hitman-2/",
+      "entries": [
+        {
+          "key": "hitman-2",
+          "nominee_name": "Hitman 2",
+          "nominee_type": "game",
+          "game_title": "Hitman 2",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-story",
+      "name": "Best Story",
+      "display_order": 130,
+      "source_url": "https://www.pcgamer.com/uk/best-story-2018-the-red-strings-club/",
+      "entries": [
+        {
+          "key": "the-red-strings-club",
+          "nominee_name": "The Red Strings Club",
+          "nominee_type": "game",
+          "game_title": "The Red Strings Club",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    }
+  ]
+}

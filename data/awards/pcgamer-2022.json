@@ -1,0 +1,229 @@
+{
+  "organization": "pcgamer",
+  "year": 2022,
+  "ceremony_name": "PC Gamer’s Game of the Year Awards 2022",
+  "ceremony_date": null,
+  "status": "published",
+  "verified": true,
+  "source_url": "https://www.pcgamer.com/uk/game-of-the-year-awards-2022/",
+  "verification_notes": "Award names and winners transcribed from the official PC Gamer edition and its linked award articles. Staff picks and general editorial shortlists are excluded.",
+  "data_notes": "PC Gamer publishes editorial winners. The 2022 edition also names its Game of the Year runner-up.",
+  "categories": [
+    {
+      "key": "best-ongoing-game",
+      "name": "Best Ongoing Game",
+      "display_order": 0,
+      "source_url": "https://www.pcgamer.com/uk/best-ongoing-game-2022-guild-wars-2/",
+      "entries": [
+        {
+          "key": "guild-wars-2",
+          "nominee_name": "Guild Wars 2",
+          "nominee_type": "game",
+          "game_title": "Guild Wars 2",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-strategy",
+      "name": "Best Strategy",
+      "display_order": 10,
+      "source_url": "https://www.pcgamer.com/uk/best-strategy-game-2022-total-war-warhammer-3/",
+      "entries": [
+        {
+          "key": "total-war-warhammer-3",
+          "nominee_name": "Total War: Warhammer 3",
+          "nominee_type": "game",
+          "game_title": "Total War: Warhammer III",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-early-access",
+      "name": "Best Early Access",
+      "display_order": 20,
+      "source_url": "https://www.pcgamer.com/uk/best-early-access-2022-disney-dreamlight-valley/",
+      "entries": [
+        {
+          "key": "disney-dreamlight-valley",
+          "nominee_name": "Disney Dreamlight Valley",
+          "nominee_type": "game",
+          "game_title": "Disney Dreamlight Valley",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-roguelike",
+      "name": "Best Roguelike",
+      "display_order": 30,
+      "source_url": "https://www.pcgamer.com/uk/best-roguelike-2022-vampire-survivors/",
+      "entries": [
+        {
+          "key": "vampire-survivors",
+          "nominee_name": "Vampire Survivors",
+          "nominee_type": "game",
+          "game_title": "Vampire Survivors",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-puzzle-game",
+      "name": "Best Puzzle Game",
+      "display_order": 40,
+      "source_url": "https://www.pcgamer.com/uk/best-puzzle-game-2022-strange-horticulture/",
+      "entries": [
+        {
+          "key": "strange-horticulture",
+          "nominee_name": "Strange Horticulture",
+          "nominee_type": "game",
+          "game_title": "Strange Horticulture",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-sandbox",
+      "name": "Best Sandbox",
+      "display_order": 50,
+      "source_url": "https://www.pcgamer.com/uk/best-sandbox-2022-teardown/",
+      "entries": [
+        {
+          "key": "teardown",
+          "nominee_name": "Teardown",
+          "nominee_type": "game",
+          "game_title": "Teardown",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-rpg",
+      "name": "Best RPG",
+      "display_order": 60,
+      "source_url": "https://www.pcgamer.com/uk/best-rpg-2022-persona-5-royal/",
+      "entries": [
+        {
+          "key": "persona-5-royal",
+          "nominee_name": "Persona 5 Royal",
+          "nominee_type": "game",
+          "game_title": "Persona 5 Royal",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-design",
+      "name": "Best Design",
+      "display_order": 70,
+      "source_url": "https://www.pcgamer.com/uk/best-design-2022-card-shark/",
+      "entries": [
+        {
+          "key": "card-shark",
+          "nominee_name": "Card Shark",
+          "nominee_type": "game",
+          "game_title": "Card Shark",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-co-op",
+      "name": "Best Co-op",
+      "display_order": 80,
+      "source_url": "https://www.pcgamer.com/best-co-op-2022-monster-hunter-rise/",
+      "entries": [
+        {
+          "key": "monster-hunter-rise",
+          "nominee_name": "Monster Hunter Rise",
+          "nominee_type": "game",
+          "game_title": "Monster Hunter Rise",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-platformer",
+      "name": "Best Platformer",
+      "display_order": 90,
+      "source_url": "https://www.pcgamer.com/uk/best-platformer-2022-neon-white/",
+      "entries": [
+        {
+          "key": "neon-white",
+          "nominee_name": "Neon White",
+          "nominee_type": "game",
+          "game_title": "Neon White",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-story",
+      "name": "Best Story",
+      "display_order": 100,
+      "source_url": "https://www.pcgamer.com/uk/best-story-2022-the-case-of-the-golden-idol/",
+      "entries": [
+        {
+          "key": "the-case-of-the-golden-idol",
+          "nominee_name": "The Case of the Golden Idol",
+          "nominee_type": "game",
+          "game_title": "The Case of the Golden Idol",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-comedy",
+      "name": "Best Comedy",
+      "display_order": 110,
+      "source_url": "https://www.pcgamer.com/uk/best-comedy-2022-trombone-champ/",
+      "entries": [
+        {
+          "key": "trombone-champ",
+          "nominee_name": "Trombone Champ",
+          "nominee_type": "game",
+          "game_title": "Trombone Champ",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "game-of-the-year",
+      "name": "Game of the Year",
+      "display_order": 130,
+      "source_url": "https://www.pcgamer.com/uk/game-of-the-year-2022-elden-ring/",
+      "entries": [
+        {
+          "key": "elden-ring",
+          "nominee_name": "Elden Ring",
+          "nominee_type": "game",
+          "game_title": "Elden Ring",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "marvels-midnight-suns",
+          "nominee_name": "Marvel's Midnight Suns",
+          "nominee_type": "game",
+          "game_title": "Marvel's Midnight Suns",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    }
+  ]
+}

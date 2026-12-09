@@ -109,25 +109,25 @@ export default function AwardsShowcase({ events, event, entries }: { events: Awa
       const selected = withNominees.find(column => column.edition.award_organization === nomineeShows[category.key]) ?? withNominees[0];
       return <section key={category.key} id={category.key} className="scroll-mt-6 border-t border-white/10 pt-6" aria-label={category.name}>
         <h2 className="mb-5 border-l-4 border-amber-300 pl-3 text-2xl font-bold">{category.name}</h2>
-        <div className="flex snap-x gap-4 overflow-x-auto pb-3 lg:grid lg:[grid-template-columns:repeat(var(--show-count),minmax(0,1fr))]"
+        <div className="flex snap-x gap-4 overflow-x-auto pb-3 xl:grid xl:[grid-template-columns:repeat(var(--show-count),minmax(0,1fr))]"
           style={{ "--show-count": category.columns.length } as React.CSSProperties}>
           {category.columns.map(({ edition, winners, nominees }) => {
             const show = awardShows[edition.award_organization] ?? edition.ceremony_name;
             const exactName = (winners[0] ?? nominees[0]).category_name;
-            return <div key={edition.id} className={`w-[78%] max-w-xs shrink-0 snap-start sm:w-[42%] lg:w-auto ${category.columns.length === 1 ? "lg:max-w-md" : "lg:max-w-none"}`}>
+            return <div key={edition.id} className={`w-[78%] max-w-xs shrink-0 snap-start sm:w-[42%] xl:w-auto ${category.columns.length === 1 ? "xl:max-w-md" : "xl:max-w-none"}`}>
               <div className="mb-2 md:min-h-20">
                 <a className="text-sm font-bold hover:underline" href={edition.source_url}>{show}</a>
                 <p className="text-xs text-zinc-400">{exactName}{edition.ceremony_date ? ` · ${edition.ceremony_date.slice(0, 4)} ceremony` : ""}</p>
               </div>
               <div className="space-y-2">{winners.map(entry => <EntryCard key={entry.id} entry={entry} featured/>)}</div>
-              {nominees.length > 0 && <div className="mt-4 hidden lg:block">
+              {nominees.length > 0 && <div className="mt-4 hidden xl:block">
                 <h3 className="mb-2 text-sm font-semibold">Nominees</h3>
                 <div className="grid grid-cols-2 gap-2">{nominees.map(entry => <EntryCard key={entry.id} entry={entry}/>)}</div>
               </div>}
             </div>;
           })}
         </div>
-        {selected && <div className="mt-4 lg:hidden">
+        {selected && <div className="mt-4 xl:hidden">
           <label className="flex items-center justify-between gap-2 text-sm font-semibold">Nominees
             <select value={selected.edition.award_organization} onChange={e => setNomineeShows(previous => ({ ...previous, [category.key]: e.target.value }))}
               className="rounded-xl border border-zinc-800 bg-zinc-950 px-3 py-2 text-sm">

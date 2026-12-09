@@ -1,0 +1,43 @@
+{
+  "organization": "pcgamer",
+  "year": 2012,
+  "ceremony_name": "PC Gamer’s Game of the Year Awards 2012",
+  "ceremony_date": null,
+  "status": "incomplete",
+  "source_url": "https://www.pcgamer.com/tag/game-of-the-year-2012/",
+  "data_notes": "The surviving PC Gamer archive index lists the simulation and MMO awards. This edition is partial.",
+  "categories": [
+    {
+      "key": "the-sim-of-the-year",
+      "name": "The Sim of the Year",
+      "display_order": 0,
+      "source_url": "https://www.pcgamer.com/the-sim-of-the-year-2012-euro-truck-simulator-2/",
+      "entries": [
+        {
+          "key": "euro-truck-simulator-2",
+          "nominee_name": "Euro Truck Simulator 2",
+          "nominee_type": "game",
+          "game_title": "Euro Truck Simulator 2",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "the-mmo-of-the-year",
+      "name": "The MMO of the Year",
+      "display_order": 10,
+      "source_url": "https://www.pcgamer.com/the-mmo-of-the-year-2012-guild-wars-2/",
+      "entries": [
+        {
+          "key": "guild-wars-2",
+          "nominee_name": "Guild Wars 2",
+          "nominee_type": "game",
+          "game_title": "Guild Wars 2",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    }
+  ]
+}

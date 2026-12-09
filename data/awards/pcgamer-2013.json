@@ -1,0 +1,157 @@
+{
+  "organization": "pcgamer",
+  "year": 2013,
+  "ceremony_name": "PC Gamer’s Game of the Year Awards 2013",
+  "ceremony_date": null,
+  "status": "published",
+  "verified": true,
+  "source_url": "https://www.pcgamer.com/uk/pc-gamer-game-of-the-year-awards-2013/",
+  "verification_notes": "Award names and winners transcribed from the official PC Gamer edition and its linked award articles. Staff picks and general editorial shortlists are excluded.",
+  "data_notes": "PC Gamer publishes editorial winners. The 2022 edition also names its Game of the Year runner-up.",
+  "categories": [
+    {
+      "key": "mod-of-the-year",
+      "name": "Mod of the year",
+      "display_order": 0,
+      "source_url": "https://www.pcgamer.com/uk/mod-of-the-year-the-dark-mod/",
+      "entries": [
+        {
+          "key": "the-dark-mod",
+          "nominee_name": "The Dark Mod",
+          "nominee_type": "game",
+          "game_title": "The Dark Mod",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-simulation",
+      "name": "Best Simulation",
+      "display_order": 10,
+      "source_url": "https://www.pcgamer.com/uk/simulation-of-the-year-arma-3/",
+      "entries": [
+        {
+          "key": "arma-3",
+          "nominee_name": "Arma 3",
+          "nominee_type": "game",
+          "game_title": "Arma 3",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "most-original",
+      "name": "Most Original",
+      "display_order": 20,
+      "source_url": "https://www.pcgamer.com/uk/most-original-game-of-the-year-card-hunter/",
+      "entries": [
+        {
+          "key": "card-hunter",
+          "nominee_name": "Card Hunter",
+          "nominee_type": "game",
+          "game_title": "Card Hunter",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-narrative",
+      "name": "Best Narrative",
+      "display_order": 30,
+      "source_url": "https://www.pcgamer.com/uk/best-narrative-game-of-the-year-gone-home/",
+      "entries": [
+        {
+          "key": "gone-home",
+          "nominee_name": "Gone Home",
+          "nominee_type": "game",
+          "game_title": "Gone Home",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "esport-of-the-year",
+      "name": "Esport of the Year",
+      "display_order": 40,
+      "source_url": "https://www.pcgamer.com/uk/e-sport-of-the-year-dota-2/",
+      "entries": [
+        {
+          "key": "dota-2",
+          "nominee_name": "Dota 2",
+          "nominee_type": "game",
+          "game_title": "Dota 2",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "event-of-the-year",
+      "name": "Event of the Year",
+      "display_order": 50,
+      "source_url": "https://www.pcgamer.com/uk/event-of-the-year-bioshock-infinite/",
+      "entries": [
+        {
+          "key": "bioshock-infinite",
+          "nominee_name": "BioShock Infinite",
+          "nominee_type": "event",
+          "game_title": null,
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-singleplayer",
+      "name": "Best Singleplayer",
+      "display_order": 60,
+      "source_url": "https://www.pcgamer.com/uk/best-singleplayer-xcom-enemy-within/",
+      "entries": [
+        {
+          "key": "xcom-enemy-within",
+          "nominee_name": "XCOM: Enemy Within",
+          "nominee_type": "game",
+          "game_title": "XCOM: Enemy Within",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-multiplayer",
+      "name": "Best Multiplayer",
+      "display_order": 70,
+      "source_url": "https://www.pcgamer.com/uk/multiplayer-game-of-the-year-rising-storm/",
+      "entries": [
+        {
+          "key": "rising-storm",
+          "nominee_name": "Rising Storm",
+          "nominee_type": "game",
+          "game_title": "Rising Storm",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "game-of-the-year",
+      "name": "Game of the Year",
+      "display_order": 80,
+      "source_url": "https://www.pcgamer.com/uk/game-of-the-year-2013-spelunky/",
+      "entries": [
+        {
+          "key": "spelunky",
+          "nominee_name": "Spelunky",
+          "nominee_type": "game",
+          "game_title": "Spelunky",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    }
+  ]
+}

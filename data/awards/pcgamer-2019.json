@@ -1,0 +1,221 @@
+{
+  "organization": "pcgamer",
+  "year": 2019,
+  "ceremony_name": "PC Gamer’s Game of the Year Awards 2019",
+  "ceremony_date": null,
+  "status": "published",
+  "verified": true,
+  "source_url": "https://www.pcgamer.com/uk/game-of-the-year-awards-2019/",
+  "verification_notes": "Award names and winners transcribed from the official PC Gamer edition and its linked award articles. Staff picks and general editorial shortlists are excluded.",
+  "data_notes": "PC Gamer publishes editorial winners. The 2022 edition also names its Game of the Year runner-up.",
+  "categories": [
+    {
+      "key": "best-ongoing-game",
+      "name": "Best Ongoing Game",
+      "display_order": 0,
+      "source_url": "https://www.pcgamer.com/uk/best-ongoing-game-2019-sea-of-thieves/",
+      "entries": [
+        {
+          "key": "sea-of-thieves",
+          "nominee_name": "Sea of Thieves",
+          "nominee_type": "game",
+          "game_title": "Sea of Thieves",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-remake",
+      "name": "Best Remake",
+      "display_order": 10,
+      "source_url": "https://www.pcgamer.com/uk/best-remake-2019-resident-evil-2/",
+      "entries": [
+        {
+          "key": "resident-evil-2",
+          "nominee_name": "Resident Evil 2",
+          "nominee_type": "game",
+          "game_title": "Resident Evil 2",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-character",
+      "name": "Best Character",
+      "display_order": 20,
+      "source_url": "https://www.pcgamer.com/uk/best-character-2019-untitled-goose-game/",
+      "entries": [
+        {
+          "key": "untitled-goose-game",
+          "nominee_name": "Untitled Goose Game",
+          "nominee_type": "game",
+          "game_title": "Untitled Goose Game",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-action-game",
+      "name": "Best Action Game",
+      "display_order": 30,
+      "source_url": "https://www.pcgamer.com/uk/best-action-game-2019-sekiro-shadows-die-twice/",
+      "entries": [
+        {
+          "key": "sekiro-shadows-die-twice",
+          "nominee_name": "Sekiro: Shadows Die Twice",
+          "nominee_type": "game",
+          "game_title": "Sekiro: Shadows Die Twice",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-setting",
+      "name": "Best Setting",
+      "display_order": 40,
+      "source_url": "https://www.pcgamer.com/uk/best-setting-2019-control/",
+      "entries": [
+        {
+          "key": "control",
+          "nominee_name": "Control",
+          "nominee_type": "game",
+          "game_title": "Control",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-expansion",
+      "name": "Best Expansion",
+      "display_order": 50,
+      "source_url": "https://www.pcgamer.com/uk/best-expansion-2019-final-fantasy-14-shadowbringers/",
+      "entries": [
+        {
+          "key": "final-fantasy-14-shadowbringers",
+          "nominee_name": "Final Fantasy 14: Shadowbringers",
+          "nominee_type": "game",
+          "game_title": "Final Fantasy XIV: Shadowbringers",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-comedy-game",
+      "name": "Best Comedy Game",
+      "display_order": 60,
+      "source_url": "https://www.pcgamer.com/uk/best-comedy-game-2019-what-the-golf/",
+      "entries": [
+        {
+          "key": "what-the-golf",
+          "nominee_name": "What the Golf?",
+          "nominee_type": "game",
+          "game_title": "What the Golf?",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-strategy-game",
+      "name": "Best Strategy Game",
+      "display_order": 70,
+      "source_url": "https://www.pcgamer.com/uk/best-strategy-game-2019-total-war-three-kingdoms/",
+      "entries": [
+        {
+          "key": "total-war-three-kingdoms",
+          "nominee_name": "Total War: Three Kingdoms",
+          "nominee_type": "game",
+          "game_title": "Total War: Three Kingdoms",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-design",
+      "name": "Best Design",
+      "display_order": 80,
+      "source_url": "https://www.pcgamer.com/uk/best-design-2019-slay-the-spire/",
+      "entries": [
+        {
+          "key": "slay-the-spire",
+          "nominee_name": "Slay the Spire",
+          "nominee_type": "game",
+          "game_title": "Slay the Spire",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-open-world-game",
+      "name": "Best Open World Game",
+      "display_order": 90,
+      "source_url": "https://www.pcgamer.com/uk/best-open-world-game-2019-red-dead-redemption-2/",
+      "entries": [
+        {
+          "key": "red-dead-redemption-2",
+          "nominee_name": "Red Dead Redemption 2",
+          "nominee_type": "game",
+          "game_title": "Red Dead Redemption 2",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-fps",
+      "name": "Best FPS",
+      "display_order": 100,
+      "source_url": "https://www.pcgamer.com/uk/best-fps-2019-apex-legends/",
+      "entries": [
+        {
+          "key": "apex-legends",
+          "nominee_name": "Apex Legends",
+          "nominee_type": "game",
+          "game_title": "Apex Legends",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-adventure-game",
+      "name": "Best Adventure Game",
+      "display_order": 110,
+      "source_url": "https://www.pcgamer.com/uk/best-adventure-2019-outer-wilds/",
+      "entries": [
+        {
+          "key": "outer-wilds",
+          "nominee_name": "Outer Wilds",
+          "nominee_type": "game",
+          "game_title": "Outer Wilds",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "game-of-the-year",
+      "name": "Game of the Year",
+      "display_order": 120,
+      "source_url": "https://www.pcgamer.com/uk/game-of-the-year-2019-disco-elysium/",
+      "entries": [
+        {
+          "key": "disco-elysium",
+          "nominee_name": "Disco Elysium",
+          "nominee_type": "game",
+          "game_title": "Disco Elysium",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    }
+  ]
+}

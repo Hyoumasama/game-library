@@ -1,0 +1,427 @@
+{
+  "organization": "steam",
+  "year": 2018,
+  "ceremony_name": "The 2018 Steam Awards",
+  "ceremony_date": null,
+  "status": "incomplete",
+  "source_url": "https://en.wikipedia.org/wiki/The_Steam_Awards#2018",
+  "data_notes": "Historical winners and finalists transcribed from the cited archive. Valve’s legacy ballot is unavailable in the current Steam Awards interface.",
+  "categories": [
+    {
+      "key": "game-of-the-year",
+      "name": "The \"Game of the Year\" Award",
+      "display_order": 0,
+      "entries": [
+        {
+          "key": "playerunknowns-battlegrounds",
+          "nominee_name": "PlayerUnknown's Battlegrounds",
+          "nominee_type": "game",
+          "game_title": "PlayerUnknown's Battlegrounds",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "assassins-creed-odyssey",
+          "nominee_name": "Assassin's Creed Odyssey",
+          "nominee_type": "game",
+          "game_title": "Assassin's Creed Odyssey",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "hitman-2",
+          "nominee_name": "Hitman 2",
+          "nominee_type": "game",
+          "game_title": "Hitman 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "kingdom-come-deliverance",
+          "nominee_name": "Kingdom Come: Deliverance",
+          "nominee_type": "game",
+          "game_title": "Kingdom Come: Deliverance",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "monster-hunter-world",
+          "nominee_name": "Monster Hunter: World",
+          "nominee_type": "game",
+          "game_title": "Monster Hunter: World",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "vr-game-of-the-year",
+      "name": "The \"VR Game of the Year\" Award",
+      "display_order": 10,
+      "entries": [
+        {
+          "key": "the-elder-scrolls-v-skyrim-vr",
+          "nominee_name": "The Elder Scrolls V: Skyrim VR",
+          "nominee_type": "game",
+          "game_title": "The Elder Scrolls V: Skyrim VR",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "beat-saber",
+          "nominee_name": "Beat Saber",
+          "nominee_type": "game",
+          "game_title": "Beat Saber",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "fallout-4-vr",
+          "nominee_name": "Fallout 4 VR",
+          "nominee_type": "game",
+          "game_title": "Fallout 4 VR",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "superhot-vr",
+          "nominee_name": "Superhot VR",
+          "nominee_type": "game",
+          "game_title": "Superhot VR",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "vrchat",
+          "nominee_name": "VRChat",
+          "nominee_type": "game",
+          "game_title": "VRChat",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "labor-of-love",
+      "name": "The \"Labor of Love\" Award",
+      "display_order": 20,
+      "entries": [
+        {
+          "key": "grand-theft-auto-v",
+          "nominee_name": "Grand Theft Auto V",
+          "nominee_type": "game",
+          "game_title": "Grand Theft Auto V",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "dota-2",
+          "nominee_name": "Dota 2",
+          "nominee_type": "game",
+          "game_title": "Dota 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "no-mans-sky",
+          "nominee_name": "No Man's Sky",
+          "nominee_type": "game",
+          "game_title": "No Man's Sky",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "path-of-exile",
+          "nominee_name": "Path of Exile",
+          "nominee_type": "game",
+          "game_title": "Path of Exile",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "stardew-valley",
+          "nominee_name": "Stardew Valley",
+          "nominee_type": "game",
+          "game_title": "Stardew Valley",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-developer",
+      "name": "The \"Best Developer\" Award",
+      "display_order": 30,
+      "entries": [
+        {
+          "key": "cd-projekt-red",
+          "nominee_name": "CD Projekt Red",
+          "nominee_type": "team",
+          "game_title": null,
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "bandai-namco-entertainment",
+          "nominee_name": "Bandai Namco Entertainment",
+          "nominee_type": "team",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "bethesda",
+          "nominee_name": "Bethesda",
+          "nominee_type": "team",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "capcom",
+          "nominee_name": "Capcom",
+          "nominee_type": "team",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "digital-extremes",
+          "nominee_name": "Digital Extremes",
+          "nominee_type": "team",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "klei",
+          "nominee_name": "Klei",
+          "nominee_type": "team",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "paradox-interactive",
+          "nominee_name": "Paradox Interactive",
+          "nominee_type": "team",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "rockstar-games",
+          "nominee_name": "Rockstar Games",
+          "nominee_type": "team",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "square-enix",
+          "nominee_name": "Square Enix",
+          "nominee_type": "team",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "ubisoft",
+          "nominee_name": "Ubisoft",
+          "nominee_type": "team",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-environment",
+      "name": "The \"Best Environment\" Award",
+      "display_order": 40,
+      "entries": [
+        {
+          "key": "the-witcher-3-wild-hunt",
+          "nominee_name": "The Witcher 3: Wild Hunt",
+          "nominee_type": "game",
+          "game_title": "The Witcher 3: Wild Hunt",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "dark-souls-iii",
+          "nominee_name": "Dark Souls III",
+          "nominee_type": "game",
+          "game_title": "Dark Souls III",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "far-cry-5",
+          "nominee_name": "Far Cry 5",
+          "nominee_type": "game",
+          "game_title": "Far Cry 5",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "shadow-of-the-tomb-raider",
+          "nominee_name": "Shadow of the Tomb Raider",
+          "nominee_type": "game",
+          "game_title": "Shadow of the Tomb Raider",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "subnautica",
+          "nominee_name": "Subnautica",
+          "nominee_type": "game",
+          "game_title": "Subnautica",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "better-with-friends",
+      "name": "The \"Better With Friends\" Award",
+      "display_order": 50,
+      "entries": [
+        {
+          "key": "tom-clancys-rainbow-six-siege",
+          "nominee_name": "Tom Clancy's Rainbow Six Siege",
+          "nominee_type": "game",
+          "game_title": "Tom Clancy's Rainbow Six Siege",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "counter-strike-global-offensive",
+          "nominee_name": "Counter-Strike: Global Offensive",
+          "nominee_type": "game",
+          "game_title": "Counter-Strike: Global Offensive",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "dead-by-daylight",
+          "nominee_name": "Dead by Daylight",
+          "nominee_type": "game",
+          "game_title": "Dead by Daylight",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "overcooked-2",
+          "nominee_name": "Overcooked! 2",
+          "nominee_type": "game",
+          "game_title": "Overcooked! 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "payday-2",
+          "nominee_name": "Payday 2",
+          "nominee_type": "game",
+          "game_title": "Payday 2",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-alternate-history",
+      "name": "The \"Best Alternate History\" Award",
+      "display_order": 60,
+      "entries": [
+        {
+          "key": "assassins-creed-odyssey",
+          "nominee_name": "Assassin's Creed Odyssey",
+          "nominee_type": "game",
+          "game_title": "Assassin's Creed Odyssey",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "civilization-vi",
+          "nominee_name": "Civilization VI",
+          "nominee_type": "game",
+          "game_title": "Civilization VI",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "fallout-4",
+          "nominee_name": "Fallout 4",
+          "nominee_type": "game",
+          "game_title": "Fallout 4",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "hearts-of-iron-iv",
+          "nominee_name": "Hearts of Iron IV",
+          "nominee_type": "game",
+          "game_title": "Hearts of Iron IV",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "wolfenstein-ii-the-new-colossus",
+          "nominee_name": "Wolfenstein II: The New Colossus",
+          "nominee_type": "game",
+          "game_title": "Wolfenstein II: The New Colossus",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "most-fun-with-a-machine",
+      "name": "The \"Most Fun with a Machine\" Award",
+      "display_order": 70,
+      "entries": [
+        {
+          "key": "rocket-league",
+          "nominee_name": "Rocket League",
+          "nominee_type": "game",
+          "game_title": "Rocket League",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "euro-truck-simulator-2",
+          "nominee_name": "Euro Truck Simulator 2",
+          "nominee_type": "game",
+          "game_title": "Euro Truck Simulator 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "factorio",
+          "nominee_name": "Factorio",
+          "nominee_type": "game",
+          "game_title": "Factorio",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "nier-automata",
+          "nominee_name": "Nier: Automata",
+          "nominee_type": "game",
+          "game_title": "Nier: Automata",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "space-engineers",
+          "nominee_name": "Space Engineers",
+          "nominee_type": "game",
+          "game_title": "Space Engineers",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    }
+  ]
+}

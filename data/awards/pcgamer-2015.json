@@ -1,0 +1,189 @@
+{
+  "organization": "pcgamer",
+  "year": 2015,
+  "ceremony_name": "PC Gamer’s Game of the Year Awards 2015",
+  "ceremony_date": null,
+  "status": "published",
+  "verified": true,
+  "source_url": "https://www.pcgamer.com/uk/pc-gamer-game-of-the-year-awards-2015/",
+  "verification_notes": "Award names and winners transcribed from the official PC Gamer edition and its linked award articles. Staff picks and general editorial shortlists are excluded.",
+  "data_notes": "PC Gamer publishes editorial winners. The 2022 edition also names its Game of the Year runner-up.",
+  "categories": [
+    {
+      "key": "game-of-the-year",
+      "name": "Game of the Year 2015",
+      "display_order": 0,
+      "source_url": "https://www.pcgamer.com/uk/game-of-the-year-2015-metal-gear-solid-v-the-phantom-pain/",
+      "entries": [
+        {
+          "key": "metal-gear-solid-v",
+          "nominee_name": "Metal Gear Solid V",
+          "nominee_type": "game",
+          "game_title": "Metal Gear Solid V: The Phantom Pain",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-singleplayer",
+      "name": "Best Singleplayer",
+      "display_order": 10,
+      "source_url": "https://www.pcgamer.com/uk/best-singleplayer-2015-the-witcher-3-wild-hunt/",
+      "entries": [
+        {
+          "key": "the-witcher-3-wild-hunt",
+          "nominee_name": "The Witcher 3: Wild Hunt",
+          "nominee_type": "game",
+          "game_title": "The Witcher 3: Wild Hunt",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-multiplayer",
+      "name": "Best Multiplayer",
+      "display_order": 20,
+      "source_url": "https://www.pcgamer.com/uk/best-multiplayer-2015-rocket-league/",
+      "entries": [
+        {
+          "key": "rocket-league",
+          "nominee_name": "Rocket League",
+          "nominee_type": "game",
+          "game_title": "Rocket League",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-design",
+      "name": "Best Design",
+      "display_order": 30,
+      "source_url": "https://www.pcgamer.com/uk/best-design-2015-invisible-inc/",
+      "entries": [
+        {
+          "key": "invisible-inc",
+          "nominee_name": "Invisible Inc.",
+          "nominee_type": "game",
+          "game_title": "Invisible Inc.",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-simulation",
+      "name": "Best Simulation",
+      "display_order": 40,
+      "source_url": "https://www.pcgamer.com/uk/best-simulation-2015-kerbal-space-program/",
+      "entries": [
+        {
+          "key": "kerbal-space-program",
+          "nominee_name": "Kerbal Space Program",
+          "nominee_type": "game",
+          "game_title": "Kerbal Space Program",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-writing",
+      "name": "Best Writing",
+      "display_order": 50,
+      "source_url": "https://www.pcgamer.com/uk/best-writing-2015-80-days/",
+      "entries": [
+        {
+          "key": "80-days",
+          "nominee_name": "80 Days",
+          "nominee_type": "game",
+          "game_title": "80 Days",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "most-original",
+      "name": "Most Original",
+      "display_order": 60,
+      "source_url": "https://www.pcgamer.com/uk/most-original-2015-her-story/",
+      "entries": [
+        {
+          "key": "her-story",
+          "nominee_name": "Her Story",
+          "nominee_type": "game",
+          "game_title": "Her Story",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-setting",
+      "name": "Best Setting",
+      "display_order": 70,
+      "source_url": "https://www.pcgamer.com/uk/best-setting-2015-fallout-4/",
+      "entries": [
+        {
+          "key": "fallout-4",
+          "nominee_name": "Fallout 4",
+          "nominee_type": "game",
+          "game_title": "Fallout 4",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "spirit-of-the-pc",
+      "name": "Spirit of the PC",
+      "display_order": 80,
+      "source_url": "https://www.pcgamer.com/uk/spirit-of-the-pc-award-2015-pillars-of-eternity/",
+      "entries": [
+        {
+          "key": "pillars-of-eternity",
+          "nominee_name": "Pillars of Eternity",
+          "nominee_type": "game",
+          "game_title": "Pillars of Eternity",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "community-champion",
+      "name": "Community Champion",
+      "display_order": 90,
+      "source_url": "https://www.pcgamer.com/uk/community-champion-2015-cities-skylines/",
+      "entries": [
+        {
+          "key": "cities-skylines",
+          "nominee_name": "Cities: Skylines",
+          "nominee_type": "game",
+          "game_title": "Cities: Skylines",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "the-2015-game-of-2013-award",
+      "name": "The 2015 Game of 2013 Award",
+      "display_order": 100,
+      "source_url": "https://www.pcgamer.com/uk/the-2015-game-of-2013-award-grand-theft-auto-5/",
+      "entries": [
+        {
+          "key": "grand-theft-auto-5",
+          "nominee_name": "Grand Theft Auto 5",
+          "nominee_type": "game",
+          "game_title": "Grand Theft Auto V",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    }
+  ]
+}

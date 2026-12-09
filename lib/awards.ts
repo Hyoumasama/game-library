@@ -4,10 +4,12 @@ export const awardShows: Record<string, string> = {
   gdca: "Game Developers Choice",
   bafta: "BAFTA",
   joystick: "Golden Joystick",
+  pcgamer: "PC Gamer",
+  steam: "Steam Awards",
 };
 
 export const firstAwardSeason: Record<string, number> = {
-  tga: 2014, dice: 1997, gdca: 2000, bafta: 2003, joystick: 1983,
+  tga: 2014, dice: 1997, gdca: 2000, bafta: 2003, joystick: 1983, steam: 2016,
 };
 
 const equivalents: Record<string, Record<string, string>> = {
@@ -36,12 +38,25 @@ const equivalents: Record<string, Record<string, string>> = {
     "game-beyond-entertainment": "games-for-impact",
     "audio-achievement": "best-audio-design", family: "best-family-game", multiplayer: "best-multiplayer-game",
   },
+  pcgamer: {
+    "best-rpg": "best-rpg", "best-multiplayer": "best-multiplayer-game",
+    "best-ongoing-game": "best-ongoing-game", "ongoing-game-award": "best-ongoing-game",
+    "best-expansion": "best-game-expansion", "best-story": "best-narrative", "best-writing": "best-narrative",
+    "best-action": "best-action-game", "best-fighting-game": "best-fighting-game", "best-vr-game": "best-vr-ar-game",
+    "best-strategy": "best-sim-strategy-game", "best-strategy-game": "best-sim-strategy-game",
+  },
+  steam: {
+    "vr-game-of-the-year": "best-vr-ar-game", "labor-of-love": "best-ongoing-game",
+    "outstanding-visual-style": "best-art-direction", "best-soundtrack": "best-score-and-music",
+    "outstanding-story-rich-game": "best-narrative", "outstanding-story-rich": "best-narrative", "better-with-friends": "best-multiplayer-game",
+  },
   joystick: {
     "ultimate-game-of-the-year": "game-of-the-year", "best-storytelling": "best-narrative",
     "best-visual-design": "best-art-direction", "most-wanted-game": "most-anticipated-game",
     "best-soundtrack": "best-score-and-music", "still-playing-award-console-pc": "best-ongoing-game",
     "best-lead-performer": "performer-in-a-leading-role", "best-supporting-performer": "performer-in-a-supporting-role",
     "best-indie-game": "best-independent-game", "best-game-adaptation": "best-adaptation",
+    "best-game-expansion": "best-game-expansion",
   },
 };
 

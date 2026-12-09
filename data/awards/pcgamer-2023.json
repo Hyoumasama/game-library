@@ -1,0 +1,221 @@
+{
+  "organization": "pcgamer",
+  "year": 2023,
+  "ceremony_name": "PC Gamer’s Game of the Year Awards 2023",
+  "ceremony_date": null,
+  "status": "published",
+  "verified": true,
+  "source_url": "https://www.pcgamer.com/uk/game-of-the-year-awards-2023/",
+  "verification_notes": "Award names and winners transcribed from the official PC Gamer edition and its linked award articles. Staff picks and general editorial shortlists are excluded.",
+  "data_notes": "PC Gamer publishes editorial winners. The 2022 edition also names its Game of the Year runner-up.",
+  "categories": [
+    {
+      "key": "best-ongoing-game",
+      "name": "Best Ongoing Game",
+      "display_order": 0,
+      "source_url": "https://www.pcgamer.com/uk/best-ongoing-game-2023-warhammer-40000-darktide/",
+      "entries": [
+        {
+          "key": "warhammer-40-000-darktide",
+          "nominee_name": "Warhammer 40,000: Darktide",
+          "nominee_type": "game",
+          "game_title": "Warhammer 40,000: Darktide",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-stealth",
+      "name": "Best Stealth",
+      "display_order": 10,
+      "source_url": "https://www.pcgamer.com/uk/best-stealth-2023-shadow-gambit-the-cursed-crew/",
+      "entries": [
+        {
+          "key": "shadow-gambit-the-cursed-crew",
+          "nominee_name": "Shadow Gambit: The Cursed Crew",
+          "nominee_type": "game",
+          "game_title": "Shadow Gambit: The Cursed Crew",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-remake",
+      "name": "Best Remake",
+      "display_order": 20,
+      "source_url": "https://www.pcgamer.com/uk/best-remake-2023-system-shock/",
+      "entries": [
+        {
+          "key": "system-shock",
+          "nominee_name": "System Shock",
+          "nominee_type": "game",
+          "game_title": "System Shock",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-fighting-game",
+      "name": "Best Fighting Game",
+      "display_order": 30,
+      "source_url": "https://www.pcgamer.com/uk/best-fighting-game-2023-street-fighter-6/",
+      "entries": [
+        {
+          "key": "street-fighter-6",
+          "nominee_name": "Street Fighter 6",
+          "nominee_type": "game",
+          "game_title": "Street Fighter 6",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-action",
+      "name": "Best Action",
+      "display_order": 40,
+      "source_url": "https://www.pcgamer.com/uk/best-action-2023-armored-core-6/",
+      "entries": [
+        {
+          "key": "armored-core-6",
+          "nominee_name": "Armored Core 6",
+          "nominee_type": "game",
+          "game_title": "Armored Core 6",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-open-world",
+      "name": "Best Open World",
+      "display_order": 50,
+      "source_url": "https://www.pcgamer.com/uk/best-open-world-2023-tchia/",
+      "entries": [
+        {
+          "key": "tchia",
+          "nominee_name": "Tchia",
+          "nominee_type": "game",
+          "game_title": "Tchia",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-setting",
+      "name": "Best Setting",
+      "display_order": 60,
+      "source_url": "https://www.pcgamer.com/uk/best-setting-2023-dredge/",
+      "entries": [
+        {
+          "key": "dredge",
+          "nominee_name": "Dredge",
+          "nominee_type": "game",
+          "game_title": "Dredge",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-design",
+      "name": "Best Design",
+      "display_order": 70,
+      "source_url": "https://www.pcgamer.com/uk/best-design-2023-dave-the-diver/",
+      "entries": [
+        {
+          "key": "dave-the-diver",
+          "nominee_name": "Dave the Diver",
+          "nominee_type": "game",
+          "game_title": "Dave the Diver",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-shooter",
+      "name": "Best Shooter",
+      "display_order": 80,
+      "source_url": "https://www.pcgamer.com/uk/best-shooter-2023-remnant-2/",
+      "entries": [
+        {
+          "key": "remnant-2",
+          "nominee_name": "Remnant 2",
+          "nominee_type": "game",
+          "game_title": "Remnant 2",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-adventure",
+      "name": "Best Adventure",
+      "display_order": 90,
+      "source_url": "https://www.pcgamer.com/uk/best-adventure-2023-star-wars-jedi-survivor/",
+      "entries": [
+        {
+          "key": "star-wars-jedi-survivor",
+          "nominee_name": "Star Wars Jedi: Survivor",
+          "nominee_type": "game",
+          "game_title": "Star Wars Jedi: Survivor",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-story",
+      "name": "Best Story",
+      "display_order": 100,
+      "source_url": "https://www.pcgamer.com/uk/best-story-2023-alan-wake-2/",
+      "entries": [
+        {
+          "key": "alan-wake-2",
+          "nominee_name": "Alan Wake 2",
+          "nominee_type": "game",
+          "game_title": "Alan Wake 2",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-expansion",
+      "name": "Best Expansion",
+      "display_order": 110,
+      "source_url": "https://www.pcgamer.com/uk/best-expansion-2023-cyberpunk-2077-phantom-liberty/",
+      "entries": [
+        {
+          "key": "cyberpunk-2077-phantom-liberty",
+          "nominee_name": "Cyberpunk 2077 – Phantom Liberty",
+          "nominee_type": "game",
+          "game_title": "Cyberpunk 2077: Phantom Liberty",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "game-of-the-year",
+      "name": "Game of the Year",
+      "display_order": 120,
+      "source_url": "https://www.pcgamer.com/uk/game-of-the-year-2023-baldurs-gate-3/",
+      "entries": [
+        {
+          "key": "baldurs-gate-3",
+          "nominee_name": "Baldur's Gate 3",
+          "nominee_type": "game",
+          "game_title": "Baldur's Gate 3",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    }
+  ]
+}

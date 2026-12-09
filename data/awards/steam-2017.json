@@ -1,0 +1,622 @@
+{
+  "organization": "steam",
+  "year": 2017,
+  "ceremony_name": "The 2017 Steam Awards",
+  "ceremony_date": null,
+  "status": "incomplete",
+  "source_url": "https://en.wikipedia.org/wiki/The_Steam_Awards#2017",
+  "data_notes": "Historical winners and finalists transcribed from the cited archive. Valve’s legacy ballot is unavailable in the current Steam Awards interface.",
+  "categories": [
+    {
+      "key": "choices-matter",
+      "name": "The 'Choices Matter' Award",
+      "display_order": 0,
+      "entries": [
+        {
+          "key": "the-witcher-3-wild-hunt",
+          "nominee_name": "The Witcher 3: Wild Hunt",
+          "nominee_type": "game",
+          "game_title": "The Witcher 3: Wild Hunt",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "dishonored-2",
+          "nominee_name": "Dishonored 2",
+          "nominee_type": "game",
+          "game_title": "Dishonored 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "divinity-original-sin-2",
+          "nominee_name": "Divinity: Original Sin 2",
+          "nominee_type": "game",
+          "game_title": "Divinity: Original Sin 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "life-is-strange-before-the-storm",
+          "nominee_name": "Life Is Strange: Before the Storm",
+          "nominee_type": "game",
+          "game_title": "Life Is Strange: Before the Storm",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "the-walking-dead-a-new-frontier",
+          "nominee_name": "The Walking Dead: A New Frontier",
+          "nominee_type": "game",
+          "game_title": "The Walking Dead: A New Frontier",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "moms-spaghetti",
+      "name": "The 'Mom's Spaghetti' Award",
+      "display_order": 10,
+      "entries": [
+        {
+          "key": "playerunknowns-battlegrounds",
+          "nominee_name": "PlayerUnknown's Battlegrounds",
+          "nominee_type": "game",
+          "game_title": "PlayerUnknown's Battlegrounds",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "alien-isolation",
+          "nominee_name": "Alien: Isolation",
+          "nominee_type": "game",
+          "game_title": "Alien: Isolation",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "the-evil-within-2",
+          "nominee_name": "The Evil Within 2",
+          "nominee_type": "game",
+          "game_title": "The Evil Within 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "outlast-2",
+          "nominee_name": "Outlast 2",
+          "nominee_type": "game",
+          "game_title": "Outlast 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "resident-evil-7-biohazard",
+          "nominee_name": "Resident Evil 7: Biohazard",
+          "nominee_type": "game",
+          "game_title": "Resident Evil 7: Biohazard",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "labor-of-love",
+      "name": "The 'Labor of Love' Award",
+      "display_order": 20,
+      "entries": [
+        {
+          "key": "warframe",
+          "nominee_name": "Warframe",
+          "nominee_type": "game",
+          "game_title": "Warframe",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "crusader-kings-ii",
+          "nominee_name": "Crusader Kings II",
+          "nominee_type": "game",
+          "game_title": "Crusader Kings II",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "path-of-exile",
+          "nominee_name": "Path of Exile",
+          "nominee_type": "game",
+          "game_title": "Path of Exile",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "team-fortress-2",
+          "nominee_name": "Team Fortress 2",
+          "nominee_type": "game",
+          "game_title": "Team Fortress 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "titan-quest",
+          "nominee_name": "Titan Quest",
+          "nominee_type": "game",
+          "game_title": "Titan Quest",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "suspension-of-disbelief",
+      "name": "The 'Suspension of Disbelief' Award",
+      "display_order": 30,
+      "entries": [
+        {
+          "key": "rocket-league",
+          "nominee_name": "Rocket League",
+          "nominee_type": "game",
+          "game_title": "Rocket League",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "goat-simulator",
+          "nominee_name": "Goat Simulator",
+          "nominee_type": "game",
+          "game_title": "Goat Simulator",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "saints-row-iv",
+          "nominee_name": "Saints Row IV",
+          "nominee_type": "game",
+          "game_title": "Saints Row IV",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "south-park-the-fractured-but-whole",
+          "nominee_name": "South Park: The Fractured but Whole",
+          "nominee_type": "game",
+          "game_title": "South Park: The Fractured but Whole",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "wolfenstein-ii-the-new-colossus",
+          "nominee_name": "Wolfenstein II: The New Colossus",
+          "nominee_type": "game",
+          "game_title": "Wolfenstein II: The New Colossus",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "the-world-is-grim-enough-lets-just-all-get-along",
+      "name": "'The World Is Grim Enough Let's Just All Get Along' Award",
+      "display_order": 40,
+      "entries": [
+        {
+          "key": "stardew-valley",
+          "nominee_name": "Stardew Valley",
+          "nominee_type": "game",
+          "game_title": "Stardew Valley",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "abzu",
+          "nominee_name": "Abzû",
+          "nominee_type": "game",
+          "game_title": "Abzû",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "cities-skylines",
+          "nominee_name": "Cities: Skylines",
+          "nominee_type": "game",
+          "game_title": "Cities: Skylines",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "slime-rancher",
+          "nominee_name": "Slime Rancher",
+          "nominee_type": "game",
+          "game_title": "Slime Rancher",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "to-the-moon",
+          "nominee_name": "To the Moon",
+          "nominee_type": "game",
+          "game_title": "To the Moon",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "no-apologies",
+      "name": "The 'No Apologies' Award",
+      "display_order": 50,
+      "entries": [
+        {
+          "key": "the-witcher",
+          "nominee_name": "The Witcher",
+          "nominee_type": "game",
+          "game_title": "The Witcher",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "huniepop",
+          "nominee_name": "HuniePop",
+          "nominee_type": "game",
+          "game_title": "HuniePop",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "gothic-ii",
+          "nominee_name": "Gothic II",
+          "nominee_type": "game",
+          "game_title": "Gothic II",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "mount-blade-warband",
+          "nominee_name": "Mount & Blade: Warband",
+          "nominee_type": "game",
+          "game_title": "Mount & Blade: Warband",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "rust",
+          "nominee_name": "Rust",
+          "nominee_type": "game",
+          "game_title": "Rust",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "defies-description",
+      "name": "The 'Defies Description' Award",
+      "display_order": 60,
+      "entries": [
+        {
+          "key": "garrys-mod",
+          "nominee_name": "Garry's Mod",
+          "nominee_type": "game",
+          "game_title": "Garry's Mod",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "antichamber",
+          "nominee_name": "Antichamber",
+          "nominee_type": "game",
+          "game_title": "Antichamber",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "doki-doki-literature-club",
+          "nominee_name": "Doki Doki Literature Club",
+          "nominee_type": "game",
+          "game_title": "Doki Doki Literature Club",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "pony-island",
+          "nominee_name": "Pony Island",
+          "nominee_type": "game",
+          "game_title": "Pony Island",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "the-stanley-parable",
+          "nominee_name": "The Stanley Parable",
+          "nominee_type": "game",
+          "game_title": "The Stanley Parable",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "cry-havoc-and-let-slip-the-dogs-of-war",
+      "name": "The 'Cry Havoc And Let Slip The Dogs Of War' Award",
+      "display_order": 70,
+      "entries": [
+        {
+          "key": "just-cause-3",
+          "nominee_name": "Just Cause 3",
+          "nominee_type": "game",
+          "game_title": "Just Cause 3",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "broforce",
+          "nominee_name": "Broforce",
+          "nominee_type": "game",
+          "game_title": "Broforce",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "middle-earth-shadow-of-war",
+          "nominee_name": "Middle-earth: Shadow of War",
+          "nominee_type": "game",
+          "game_title": "Middle-earth: Shadow of War",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "red-faction-guerrilla",
+          "nominee_name": "Red Faction: Guerrilla",
+          "nominee_type": "game",
+          "game_title": "Red Faction: Guerrilla",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "total-war-warhammer-ii",
+          "nominee_name": "Total War: Warhammer II",
+          "nominee_type": "game",
+          "game_title": "Total War: Warhammer II",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "haunts-my-dreams",
+      "name": "The 'Haunts My Dreams' Award",
+      "display_order": 80,
+      "entries": [
+        {
+          "key": "counter-strike-global-offensive",
+          "nominee_name": "Counter-Strike: Global Offensive",
+          "nominee_type": "game",
+          "game_title": "Counter-Strike: Global Offensive",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "dark-souls-iii",
+          "nominee_name": "Dark Souls III",
+          "nominee_type": "game",
+          "game_title": "Dark Souls III",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "dota-2",
+          "nominee_name": "Dota 2",
+          "nominee_type": "game",
+          "game_title": "Dota 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "factorio",
+          "nominee_name": "Factorio",
+          "nominee_type": "game",
+          "game_title": "Factorio",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "sid-meiers-civilization-vi",
+          "nominee_name": "Sid Meier's Civilization VI",
+          "nominee_type": "game",
+          "game_title": "Sid Meier's Civilization VI",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "soul-of-vitruvius",
+      "name": "The 'Soul of Vitruvius' Award",
+      "display_order": 90,
+      "entries": [
+        {
+          "key": "rise-of-the-tomb-raider",
+          "nominee_name": "Rise of the Tomb Raider",
+          "nominee_type": "game",
+          "game_title": "Rise of the Tomb Raider",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "bayonetta",
+          "nominee_name": "Bayonetta",
+          "nominee_type": "game",
+          "game_title": "Bayonetta",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "hellblade-senuas-sacrifice",
+          "nominee_name": "Hellblade: Senua's Sacrifice",
+          "nominee_type": "game",
+          "game_title": "Hellblade: Senua's Sacrifice",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "i-am-bread",
+          "nominee_name": "I am Bread",
+          "nominee_type": "game",
+          "game_title": "I am Bread",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "nier-automata",
+          "nominee_name": "Nier: Automata",
+          "nominee_type": "game",
+          "game_title": "Nier: Automata",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "whoooaaaaaaa-dude-2-0",
+      "name": "The 'Whoooaaaaaaa, Dude! 2.0' Award",
+      "display_order": 100,
+      "entries": [
+        {
+          "key": "the-evil-within-2",
+          "nominee_name": "The Evil Within 2",
+          "nominee_type": "game",
+          "game_title": "The Evil Within 2",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "antichamber",
+          "nominee_name": "Antichamber",
+          "nominee_type": "game",
+          "game_title": "Antichamber",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "cpu-invaders",
+          "nominee_name": "CPU Invaders",
+          "nominee_type": "game",
+          "game_title": "CPU Invaders",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "hotline-miami",
+          "nominee_name": "Hotline Miami",
+          "nominee_type": "game",
+          "game_title": "Hotline Miami",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "luna",
+          "nominee_name": "Luna",
+          "nominee_type": "game",
+          "game_title": "Luna",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-soundtrack",
+      "name": "The 'Best Soundtrack' Award(community created)",
+      "display_order": 110,
+      "entries": [
+        {
+          "key": "cuphead",
+          "nominee_name": "Cuphead",
+          "nominee_type": "game",
+          "game_title": "Cuphead",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "crypt-of-the-necrodancer",
+          "nominee_name": "Crypt of the NecroDancer",
+          "nominee_type": "game",
+          "game_title": "Crypt of the NecroDancer",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "nier-automata",
+          "nominee_name": "Nier: Automata",
+          "nominee_type": "game",
+          "game_title": "Nier: Automata",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "transistor",
+          "nominee_name": "Transistor",
+          "nominee_type": "game",
+          "game_title": "Transistor",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "undertale",
+          "nominee_name": "Undertale",
+          "nominee_type": "game",
+          "game_title": "Undertale",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "even-better-than-i-expected",
+      "name": "The 'Even Better Than I Expected' Award",
+      "display_order": 120,
+      "entries": [
+        {
+          "key": "cuphead",
+          "nominee_name": "Cuphead",
+          "nominee_type": "game",
+          "game_title": "Cuphead",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "assassins-creed-origins",
+          "nominee_name": "Assassin's Creed Origins",
+          "nominee_type": "game",
+          "game_title": "Assassin's Creed Origins",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "call-of-duty-wwii",
+          "nominee_name": "Call of Duty: WWII",
+          "nominee_type": "game",
+          "game_title": "Call of Duty: WWII",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "hollow-knight",
+          "nominee_name": "Hollow Knight",
+          "nominee_type": "game",
+          "game_title": "Hollow Knight",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "sonic-mania",
+          "nominee_name": "Sonic Mania",
+          "nominee_type": "game",
+          "game_title": "Sonic Mania",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    }
+  ]
+}

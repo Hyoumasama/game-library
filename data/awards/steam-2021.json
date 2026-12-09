@@ -1,0 +1,481 @@
+{
+  "organization": "steam",
+  "year": 2021,
+  "ceremony_name": "The 2021 Steam Awards",
+  "ceremony_date": null,
+  "status": "incomplete",
+  "source_url": "https://en.wikipedia.org/wiki/The_Steam_Awards#2021",
+  "data_notes": "Historical winners and finalists transcribed from the cited archive. Valve’s legacy ballot is unavailable in the current Steam Awards interface.",
+  "categories": [
+    {
+      "key": "game-of-the-year",
+      "name": "Game of the Year",
+      "display_order": 0,
+      "entries": [
+        {
+          "key": "resident-evil-village",
+          "nominee_name": "Resident Evil Village",
+          "nominee_type": "game",
+          "game_title": "Resident Evil Village",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "cyberpunk-2077",
+          "nominee_name": "Cyberpunk 2077",
+          "nominee_type": "game",
+          "game_title": "Cyberpunk 2077",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "forza-horizon-5",
+          "nominee_name": "Forza Horizon 5",
+          "nominee_type": "game",
+          "game_title": "Forza Horizon 5",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "new-world",
+          "nominee_name": "New World",
+          "nominee_type": "game",
+          "game_title": "New World",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "valheim",
+          "nominee_name": "Valheim",
+          "nominee_type": "game",
+          "game_title": "Valheim",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "vr-game-of-the-year",
+      "name": "VR Game of the Year",
+      "display_order": 10,
+      "entries": [
+        {
+          "key": "cooking-simulator-vr",
+          "nominee_name": "Cooking Simulator VR",
+          "nominee_type": "game",
+          "game_title": "Cooking Simulator VR",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "blair-witch-vr",
+          "nominee_name": "Blair Witch VR",
+          "nominee_type": "game",
+          "game_title": "Blair Witch VR",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "i-expect-you-to-die-2-the-spy-and-the-liar",
+          "nominee_name": "I Expect You to Die 2: The Spy and the Liar",
+          "nominee_type": "game",
+          "game_title": "I Expect You to Die 2: The Spy and the Liar",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "medal-of-honor-above-and-beyond",
+          "nominee_name": "Medal of Honor: Above and Beyond",
+          "nominee_type": "game",
+          "game_title": "Medal of Honor: Above and Beyond",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "sniper-elite-vr",
+          "nominee_name": "Sniper Elite VR",
+          "nominee_type": "game",
+          "game_title": "Sniper Elite VR",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "labor-of-love",
+      "name": "Labor of Love",
+      "display_order": 20,
+      "entries": [
+        {
+          "key": "terraria",
+          "nominee_name": "Terraria",
+          "nominee_type": "game",
+          "game_title": "Terraria",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "apex-legends",
+          "nominee_name": "Apex Legends",
+          "nominee_type": "game",
+          "game_title": "Apex Legends",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "dota-2",
+          "nominee_name": "Dota 2",
+          "nominee_type": "game",
+          "game_title": "Dota 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "no-mans-sky",
+          "nominee_name": "No Man's Sky",
+          "nominee_type": "game",
+          "game_title": "No Man's Sky",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "rust",
+          "nominee_name": "Rust",
+          "nominee_type": "game",
+          "game_title": "Rust",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "better-with-friends",
+      "name": "Better With Friends",
+      "display_order": 30,
+      "entries": [
+        {
+          "key": "it-takes-two",
+          "nominee_name": "It Takes Two",
+          "nominee_type": "game",
+          "game_title": "It Takes Two",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "back-4-blood",
+          "nominee_name": "Back 4 Blood",
+          "nominee_type": "game",
+          "game_title": "Back 4 Blood",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "crab-game",
+          "nominee_name": "Crab Game",
+          "nominee_type": "game",
+          "game_title": "Crab Game",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "halo-infinite",
+          "nominee_name": "Halo Infinite",
+          "nominee_type": "game",
+          "game_title": "Halo Infinite",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "valheim",
+          "nominee_name": "Valheim",
+          "nominee_type": "game",
+          "game_title": "Valheim",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "outstanding-visual-style",
+      "name": "Outstanding Visual Style",
+      "display_order": 40,
+      "entries": [
+        {
+          "key": "forza-horizon-5",
+          "nominee_name": "Forza Horizon 5",
+          "nominee_type": "game",
+          "game_title": "Forza Horizon 5",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "bright-memory-infinite",
+          "nominee_name": "Bright Memory: Infinite",
+          "nominee_type": "game",
+          "game_title": "Bright Memory: Infinite",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "little-nightmares-2",
+          "nominee_name": "Little Nightmares 2",
+          "nominee_type": "game",
+          "game_title": "Little Nightmares 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "psychonauts-2",
+          "nominee_name": "Psychonauts 2",
+          "nominee_type": "game",
+          "game_title": "Psychonauts 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "subnautica-below-zero",
+          "nominee_name": "Subnautica: Below Zero",
+          "nominee_type": "game",
+          "game_title": "Subnautica: Below Zero",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "most-innovative-gameplay",
+      "name": "Most Innovative Gameplay",
+      "display_order": 50,
+      "entries": [
+        {
+          "key": "deathloop",
+          "nominee_name": "Deathloop",
+          "nominee_type": "game",
+          "game_title": "Deathloop",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "12-minutes",
+          "nominee_name": "12 Minutes",
+          "nominee_type": "game",
+          "game_title": "12 Minutes",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "inscryption",
+          "nominee_name": "Inscryption",
+          "nominee_type": "game",
+          "game_title": "Inscryption",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "loop-hero",
+          "nominee_name": "Loop Hero",
+          "nominee_type": "game",
+          "game_title": "Loop Hero",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "moncage",
+          "nominee_name": "Moncage",
+          "nominee_type": "game",
+          "game_title": "Moncage",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-game-you-suck-at",
+      "name": "Best Game You Suck At",
+      "display_order": 60,
+      "entries": [
+        {
+          "key": "nioh-2",
+          "nominee_name": "Nioh 2",
+          "nominee_type": "game",
+          "game_title": "Nioh 2",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "age-of-empires-4",
+          "nominee_name": "Age of Empires 4",
+          "nominee_type": "game",
+          "game_title": "Age of Empires 4",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "battlefield-2042",
+          "nominee_name": "Battlefield 2042",
+          "nominee_type": "game",
+          "game_title": "Battlefield 2042",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "naraka-bladepoint",
+          "nominee_name": "Naraka: Bladepoint",
+          "nominee_type": "game",
+          "game_title": "Naraka: Bladepoint",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "world-war-z-aftermath",
+          "nominee_name": "World War Z: Aftermath",
+          "nominee_type": "game",
+          "game_title": "World War Z: Aftermath",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-soundtrack",
+      "name": "Best Soundtrack",
+      "display_order": 70,
+      "entries": [
+        {
+          "key": "marvels-guardians-of-the-galaxy",
+          "nominee_name": "Marvel's Guardians of the Galaxy",
+          "nominee_type": "game",
+          "game_title": "Marvel's Guardians of the Galaxy",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "demon-slayer-kimetsu-no-yaiba-the-hinokami-chronicles",
+          "nominee_name": "Demon Slayer: Kimetsu no Yaiba – The Hinokami Chronicles",
+          "nominee_type": "game",
+          "game_title": "Demon Slayer: Kimetsu no Yaiba – The Hinokami Chronicles",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "guilty-gear-strive",
+          "nominee_name": "Guilty Gear: Strive",
+          "nominee_type": "game",
+          "game_title": "Guilty Gear: Strive",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "nier-replicant",
+          "nominee_name": "Nier Replicant",
+          "nominee_type": "game",
+          "game_title": "Nier Replicant",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "persona-5-strikers",
+          "nominee_name": "Persona 5 Strikers",
+          "nominee_type": "game",
+          "game_title": "Persona 5 Strikers",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "outstanding-story-rich-game",
+      "name": "Outstanding Story-Rich Game",
+      "display_order": 80,
+      "entries": [
+        {
+          "key": "cyberpunk-2077",
+          "nominee_name": "Cyberpunk 2077",
+          "nominee_type": "game",
+          "game_title": "Cyberpunk 2077",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "days-gone",
+          "nominee_name": "Days Gone",
+          "nominee_type": "game",
+          "game_title": "Days Gone",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "life-is-strange-true-colors",
+          "nominee_name": "Life Is Strange: True Colors",
+          "nominee_type": "game",
+          "game_title": "Life Is Strange: True Colors",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "mass-effect-legendary-edition",
+          "nominee_name": "Mass Effect: Legendary Edition",
+          "nominee_type": "game",
+          "game_title": "Mass Effect: Legendary Edition",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "resident-evil-village",
+          "nominee_name": "Resident Evil Village",
+          "nominee_type": "game",
+          "game_title": "Resident Evil Village",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "sit-back-and-relax",
+      "name": "Sit Back and Relax",
+      "display_order": 90,
+      "entries": [
+        {
+          "key": "farming-simulator-22",
+          "nominee_name": "Farming Simulator 22",
+          "nominee_type": "game",
+          "game_title": "Farming Simulator 22",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "dorfromantik",
+          "nominee_name": "Dorfromantik",
+          "nominee_type": "game",
+          "game_title": "Dorfromantik",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "potion-craft-alchemist-simulator",
+          "nominee_name": "Potion Craft: Alchemist Simulator",
+          "nominee_type": "game",
+          "game_title": "Potion Craft: Alchemist Simulator",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "townscaper",
+          "nominee_name": "Townscaper",
+          "nominee_type": "game",
+          "game_title": "Townscaper",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "unpacking",
+          "nominee_name": "Unpacking",
+          "nominee_type": "game",
+          "game_title": "Unpacking",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    }
+  ]
+}

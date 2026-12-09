@@ -12,6 +12,14 @@ The 2024 data and edition-aware matching are installed by `supabase/migrations/2
 
 Comparison groups preserve each program’s original category name. The live database matcher recognizes a narrow set of purchase-edition suffixes when a verified library identity link points to the base game. It preserves manual and blocked links and leaves remakes, remasters, expansions, and collections as separate identities. The historical CLI dry runs still use the exact matcher so their original verification reports remain reproducible.
 
+## PC Gamer and Steam archives
+
+PC Gamer covers the official editorial awards from 2013 through 2025, plus two surviving awards in its partial 2012 archive. The 2022 Game of the Year runner-up is recorded with that award. Personal picks and general shortlists are outside the category awards.
+
+Steam covers 2016 through 2025. The 2023–2025 ballots come directly from Valve and are published. The 2016–2022 editions use a cited historical archive and remain provisional. The 2016 and 2017 ballots had no overall Game of the Year award.
+
+The 2026 result sets will appear in the year picker once there are published results to import.
+
 ## Verified history
 
 All twelve ceremonies from 2014 through 2025 are verified and published in the checked-in JSON and unapplied seed: **355 categories, 1,773 nomination/recipient entries, and 365 winners/recipient groups**. Winners count as nominations; honorary awards can have multiple recipient groups.

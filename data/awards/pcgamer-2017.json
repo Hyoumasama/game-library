@@ -1,0 +1,237 @@
+{
+  "organization": "pcgamer",
+  "year": 2017,
+  "ceremony_name": "PC Gamer’s Game of the Year Awards 2017",
+  "ceremony_date": null,
+  "status": "published",
+  "verified": true,
+  "source_url": "https://www.pcgamer.com/uk/game-of-the-year-awards-2017/",
+  "verification_notes": "Award names and winners transcribed from the official PC Gamer edition and its linked award articles. Staff picks and general editorial shortlists are excluded.",
+  "data_notes": "PC Gamer publishes editorial winners. The 2022 edition also names its Game of the Year runner-up.",
+  "categories": [
+    {
+      "key": "game-of-the-year",
+      "name": "Game of the Year 2017",
+      "display_order": 0,
+      "source_url": "https://www.pcgamer.com/uk/game-of-the-year-2017-divinity-original-sin-2/",
+      "entries": [
+        {
+          "key": "divinity-original-sin-2",
+          "nominee_name": "Divinity: Original Sin 2",
+          "nominee_type": "game",
+          "game_title": "Divinity: Original Sin 2",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-expansion",
+      "name": "Best Expansion",
+      "display_order": 10,
+      "source_url": "https://www.pcgamer.com/uk/best-expansion-2017-xcom-2-war-of-the-chosen/?utm_content=bufferd8520&utm_medium=social&utm_source=twitter&utm_campaign=buffer-pcgamertw",
+      "entries": [
+        {
+          "key": "xcom-2-war-of-the-chosen",
+          "nominee_name": "XCOM 2: War of the Chosen",
+          "nominee_type": "game",
+          "game_title": "XCOM 2: War of the Chosen",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-strategy-game",
+      "name": "Best Strategy Game",
+      "display_order": 20,
+      "source_url": "https://www.pcgamer.com/uk/best-strategy-game-2017-total-war-warhammer-2/",
+      "entries": [
+        {
+          "key": "total-war-warhammer-2",
+          "nominee_name": "Total War: Warhammer 2",
+          "nominee_type": "game",
+          "game_title": "Total War: Warhammer II",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-platformer",
+      "name": "Best Platformer",
+      "display_order": 30,
+      "source_url": "https://www.pcgamer.com/uk/best-platformer-2017-hollow-knight/",
+      "entries": [
+        {
+          "key": "hollow-knight",
+          "nominee_name": "Hollow Knight",
+          "nominee_type": "game",
+          "game_title": "Hollow Knight",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "breakout-game",
+      "name": "Breakout Game",
+      "display_order": 40,
+      "source_url": "https://www.pcgamer.com/uk/breakout-game-2017-playerunknowns-battlegrounds/",
+      "entries": [
+        {
+          "key": "playerunknowns-battlegrounds",
+          "nominee_name": "PlayerUnknown's Battlegrounds",
+          "nominee_type": "game",
+          "game_title": "PlayerUnknown's Battlegrounds",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-setting",
+      "name": "Best Setting",
+      "display_order": 50,
+      "source_url": "https://www.pcgamer.com/uk/best-setting-2017-tacoma/",
+      "entries": [
+        {
+          "key": "tacoma",
+          "nominee_name": "Tacoma",
+          "nominee_type": "game",
+          "game_title": "Tacoma",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-co-op-game",
+      "name": "Best Co-Op Game",
+      "display_order": 60,
+      "source_url": "https://www.pcgamer.com/uk/the-best-co-op-games/",
+      "entries": [
+        {
+          "key": "destiny-2",
+          "nominee_name": "Destiny 2",
+          "nominee_type": "game",
+          "game_title": "Destiny 2",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-comedy-game",
+      "name": "Best Comedy Game",
+      "display_order": 70,
+      "source_url": "https://www.pcgamer.com/uk/best-comedy-game-2017-west-of-loathing/",
+      "entries": [
+        {
+          "key": "west-of-loathing",
+          "nominee_name": "West of Loathing",
+          "nominee_type": "game",
+          "game_title": "West of Loathing",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-story",
+      "name": "Best Story",
+      "display_order": 80,
+      "source_url": "https://www.pcgamer.com/uk/best-story-2017-what-remains-of-edith-finch/",
+      "entries": [
+        {
+          "key": "what-remains-of-edith-finch",
+          "nominee_name": "What Remains of Edith Finch",
+          "nominee_type": "game",
+          "game_title": "What Remains of Edith Finch",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-action-game",
+      "name": "Best Action Game",
+      "display_order": 90,
+      "source_url": "https://www.pcgamer.com/uk/best-action-game-2017-nier-automata/",
+      "entries": [
+        {
+          "key": "nier-automata",
+          "nominee_name": "Nier: Automata",
+          "nominee_type": "game",
+          "game_title": "Nier: Automata",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-mod",
+      "name": "Best Mod",
+      "display_order": 100,
+      "source_url": "https://www.pcgamer.com/uk/best-mod-2017-sim-settlements-for-fallout-4/",
+      "entries": [
+        {
+          "key": "sim-settlements-for-fallout-4",
+          "nominee_name": "Sim Settlements for Fallout 4",
+          "nominee_type": "game",
+          "game_title": "Sim Settlements for Fallout 4",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "ongoing-game-award",
+      "name": "Ongoing Game Award",
+      "display_order": 110,
+      "source_url": "https://www.pcgamer.com/uk/ongoing-game-award-2017-no-mans-sky/",
+      "entries": [
+        {
+          "key": "no-mans-sky",
+          "nominee_name": "No Man's Sky",
+          "nominee_type": "game",
+          "game_title": "No Man's Sky",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-open-world-game",
+      "name": "Best Open World Game",
+      "display_order": 120,
+      "source_url": "https://www.pcgamer.com/uk/best-open-world-game-2017-assassins-creed-origins/",
+      "entries": [
+        {
+          "key": "assassins-creed-origins",
+          "nominee_name": "Assassin's Creed Origins",
+          "nominee_type": "game",
+          "game_title": "Assassin's Creed Origins",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-visual-novel",
+      "name": "Best Visual Novel",
+      "display_order": 130,
+      "source_url": "https://www.pcgamer.com/uk/best-visual-novel-2017-butterfly-soup/",
+      "entries": [
+        {
+          "key": "butterfly-soup",
+          "nominee_name": "Butterfly Soup",
+          "nominee_type": "game",
+          "game_title": "Butterfly Soup",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    }
+  ]
+}

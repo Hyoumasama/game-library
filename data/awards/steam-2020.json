@@ -1,0 +1,481 @@
+{
+  "organization": "steam",
+  "year": 2020,
+  "ceremony_name": "The 2020 Steam Awards",
+  "ceremony_date": null,
+  "status": "incomplete",
+  "source_url": "https://en.wikipedia.org/wiki/The_Steam_Awards#2020",
+  "data_notes": "Historical winners and finalists transcribed from the cited archive. Valve’s legacy ballot is unavailable in the current Steam Awards interface.",
+  "categories": [
+    {
+      "key": "game-of-the-year",
+      "name": "Game of the Year Award",
+      "display_order": 0,
+      "entries": [
+        {
+          "key": "red-dead-redemption-2",
+          "nominee_name": "Red Dead Redemption 2",
+          "nominee_type": "game",
+          "game_title": "Red Dead Redemption 2",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "death-stranding",
+          "nominee_name": "Death Stranding",
+          "nominee_type": "game",
+          "game_title": "Death Stranding",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "doom-eternal",
+          "nominee_name": "Doom Eternal",
+          "nominee_type": "game",
+          "game_title": "Doom Eternal",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "fall-guys",
+          "nominee_name": "Fall Guys",
+          "nominee_type": "game",
+          "game_title": "Fall Guys",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "hades",
+          "nominee_name": "Hades",
+          "nominee_type": "game",
+          "game_title": "Hades",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "vr-game-of-the-year",
+      "name": "VR Game of the Year",
+      "display_order": 10,
+      "entries": [
+        {
+          "key": "half-life-alyx",
+          "nominee_name": "Half-Life: Alyx",
+          "nominee_type": "game",
+          "game_title": "Half-Life: Alyx",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "phasmophobia",
+          "nominee_name": "Phasmophobia",
+          "nominee_type": "game",
+          "game_title": "Phasmophobia",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "star-wars-squadrons",
+          "nominee_name": "Star Wars: Squadrons",
+          "nominee_type": "game",
+          "game_title": "Star Wars: Squadrons",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "the-room-vr-a-dark-matter",
+          "nominee_name": "The Room VR: A Dark Matter",
+          "nominee_type": "game",
+          "game_title": "The Room VR: A Dark Matter",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "thief-simulator",
+          "nominee_name": "Thief Simulator",
+          "nominee_type": "game",
+          "game_title": "Thief Simulator",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "labor-of-love",
+      "name": "Labor of Love Award",
+      "display_order": 20,
+      "entries": [
+        {
+          "key": "counter-strike-global-offensive",
+          "nominee_name": "Counter-Strike: Global Offensive",
+          "nominee_type": "game",
+          "game_title": "Counter-Strike: Global Offensive",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "among-us",
+          "nominee_name": "Among Us",
+          "nominee_type": "game",
+          "game_title": "Among Us",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "no-mans-sky",
+          "nominee_name": "No Man's Sky",
+          "nominee_type": "game",
+          "game_title": "No Man's Sky",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "terraria",
+          "nominee_name": "Terraria",
+          "nominee_type": "game",
+          "game_title": "Terraria",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "the-witcher-3-wild-hunt",
+          "nominee_name": "The Witcher 3: Wild Hunt",
+          "nominee_type": "game",
+          "game_title": "The Witcher 3: Wild Hunt",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "better-with-friends",
+      "name": "Better With Friends",
+      "display_order": 30,
+      "entries": [
+        {
+          "key": "fall-guys",
+          "nominee_name": "Fall Guys",
+          "nominee_type": "game",
+          "game_title": "Fall Guys",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "borderlands-3",
+          "nominee_name": "Borderlands 3",
+          "nominee_type": "game",
+          "game_title": "Borderlands 3",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "deep-rock-galactic",
+          "nominee_name": "Deep Rock Galactic",
+          "nominee_type": "game",
+          "game_title": "Deep Rock Galactic",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "risk-of-rain-2",
+          "nominee_name": "Risk of Rain 2",
+          "nominee_type": "game",
+          "game_title": "Risk of Rain 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "sea-of-thieves",
+          "nominee_name": "Sea of Thieves",
+          "nominee_type": "game",
+          "game_title": "Sea of Thieves",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "outstanding-visual-style",
+      "name": "Outstanding Visual Style Award",
+      "display_order": 40,
+      "entries": [
+        {
+          "key": "ori-and-the-will-of-the-wisps",
+          "nominee_name": "Ori and the Will of the Wisps",
+          "nominee_type": "game",
+          "game_title": "Ori and the Will of the Wisps",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "battlefield-v",
+          "nominee_name": "Battlefield V",
+          "nominee_type": "game",
+          "game_title": "Battlefield V",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "black-mesa",
+          "nominee_name": "Black Mesa",
+          "nominee_type": "game",
+          "game_title": "Black Mesa",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "marvels-avengers",
+          "nominee_name": "Marvel's Avengers",
+          "nominee_type": "game",
+          "game_title": "Marvel's Avengers",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "there-is-no-game-jam-edition-2015",
+          "nominee_name": "There Is No Game: Jam Edition 2015",
+          "nominee_type": "game",
+          "game_title": "There Is No Game: Jam Edition 2015",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "most-innovative-gameplay",
+      "name": "Most Innovative Gameplay Award",
+      "display_order": 50,
+      "entries": [
+        {
+          "key": "death-stranding",
+          "nominee_name": "Death Stranding",
+          "nominee_type": "game",
+          "game_title": "Death Stranding",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "control",
+          "nominee_name": "Control",
+          "nominee_type": "game",
+          "game_title": "Control",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "noita",
+          "nominee_name": "Noita",
+          "nominee_type": "game",
+          "game_title": "Noita",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "superliminal",
+          "nominee_name": "Superliminal",
+          "nominee_type": "game",
+          "game_title": "Superliminal",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "teardown",
+          "nominee_name": "Teardown",
+          "nominee_type": "game",
+          "game_title": "Teardown",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-game-you-suck-at",
+      "name": "Best Game You Suck At Award",
+      "display_order": 60,
+      "entries": [
+        {
+          "key": "apex-legends",
+          "nominee_name": "Apex Legends",
+          "nominee_type": "game",
+          "game_title": "Apex Legends",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "crusader-kings-iii",
+          "nominee_name": "Crusader Kings III",
+          "nominee_type": "game",
+          "game_title": "Crusader Kings III",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "fifa-21",
+          "nominee_name": "FIFA 21",
+          "nominee_type": "game",
+          "game_title": "FIFA 21",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "gtfo",
+          "nominee_name": "GTFO",
+          "nominee_type": "game",
+          "game_title": "GTFO",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "ghostrunner",
+          "nominee_name": "Ghostrunner",
+          "nominee_type": "game",
+          "game_title": "Ghostrunner",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-soundtrack",
+      "name": "Best Soundtrack Award",
+      "display_order": 70,
+      "entries": [
+        {
+          "key": "doom-eternal",
+          "nominee_name": "Doom Eternal",
+          "nominee_type": "game",
+          "game_title": "Doom Eternal",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "halo-the-master-chief-collection",
+          "nominee_name": "Halo: The Master Chief Collection",
+          "nominee_type": "game",
+          "game_title": "Halo: The Master Chief Collection",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "helltaker",
+          "nominee_name": "Helltaker",
+          "nominee_type": "game",
+          "game_title": "Helltaker",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "need-for-speed-heat",
+          "nominee_name": "Need for Speed Heat",
+          "nominee_type": "game",
+          "game_title": "Need for Speed Heat",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "persona-4-golden",
+          "nominee_name": "Persona 4 Golden",
+          "nominee_type": "game",
+          "game_title": "Persona 4 Golden",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "outstanding-story-rich",
+      "name": "Outstanding Story-Rich Award",
+      "display_order": 80,
+      "entries": [
+        {
+          "key": "red-dead-redemption-2",
+          "nominee_name": "Red Dead Redemption 2",
+          "nominee_type": "game",
+          "game_title": "Red Dead Redemption 2",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "detroit-become-human",
+          "nominee_name": "Detroit: Become Human",
+          "nominee_type": "game",
+          "game_title": "Detroit: Become Human",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "horizon-zero-dawn",
+          "nominee_name": "Horizon Zero Dawn",
+          "nominee_type": "game",
+          "game_title": "Horizon Zero Dawn",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "mafia-definitive-edition",
+          "nominee_name": "Mafia: Definitive Edition",
+          "nominee_type": "game",
+          "game_title": "Mafia: Definitive Edition",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "metro-exodus",
+          "nominee_name": "Metro Exodus",
+          "nominee_type": "game",
+          "game_title": "Metro Exodus",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "sit-back-and-relax",
+      "name": "Sit Back and Relax Award",
+      "display_order": 90,
+      "entries": [
+        {
+          "key": "the-sims-4",
+          "nominee_name": "The Sims 4",
+          "nominee_type": "game",
+          "game_title": "The Sims 4",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "factorio",
+          "nominee_name": "Factorio",
+          "nominee_type": "game",
+          "game_title": "Factorio",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "microsoft-flight-simulator",
+          "nominee_name": "Microsoft Flight Simulator",
+          "nominee_type": "game",
+          "game_title": "Microsoft Flight Simulator",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "satisfactory",
+          "nominee_name": "Satisfactory",
+          "nominee_type": "game",
+          "game_title": "Satisfactory",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "untitled-goose-game",
+          "nominee_name": "Untitled Goose Game",
+          "nominee_type": "game",
+          "game_title": "Untitled Goose Game",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    }
+  ]
+}

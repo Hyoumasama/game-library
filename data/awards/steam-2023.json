@@ -1,0 +1,584 @@
+{
+  "organization": "steam",
+  "year": 2023,
+  "ceremony_name": "The 2023 Steam Awards",
+  "ceremony_date": null,
+  "status": "published",
+  "verified": true,
+  "source_url": "https://store.steampowered.com/steamawards/2023/?l=english",
+  "verification_notes": "All categories, winners, and finalists checked against Valve’s official English ballot data.",
+  "categories": [
+    {
+      "key": "game-of-the-year",
+      "name": "Game of the Year Award",
+      "display_order": 0,
+      "entries": [
+        {
+          "key": "steam-990080",
+          "nominee_name": "Hogwarts Legacy",
+          "nominee_type": "game",
+          "game_title": "Hogwarts Legacy",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/header.jpg",
+          "steam_app_id": 990080
+        },
+        {
+          "key": "steam-1086940",
+          "nominee_name": "Baldur's Gate 3",
+          "nominee_type": "game",
+          "game_title": "Baldur's Gate 3",
+          "status": "winner",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/header.jpg",
+          "steam_app_id": 1086940
+        },
+        {
+          "key": "steam-1966720",
+          "nominee_name": "Lethal Company",
+          "nominee_type": "game",
+          "game_title": "Lethal Company",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1966720/header.jpg",
+          "steam_app_id": 1966720
+        },
+        {
+          "key": "steam-2050650",
+          "nominee_name": "Resident Evil 4",
+          "nominee_type": "game",
+          "game_title": "Resident Evil 4",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/header.jpg",
+          "steam_app_id": 2050650
+        },
+        {
+          "key": "steam-2195250",
+          "nominee_name": "EA SPORTS FC 24",
+          "nominee_type": "game",
+          "game_title": "EA SPORTS FC 24",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2195250/header.jpg",
+          "steam_app_id": 2195250
+        }
+      ]
+    },
+    {
+      "key": "vr-game-of-the-year",
+      "name": "VR Game of the Year Award",
+      "display_order": 10,
+      "entries": [
+        {
+          "key": "steam-1302240",
+          "nominee_name": "Labyrinthine",
+          "nominee_type": "game",
+          "game_title": "Labyrinthine",
+          "status": "winner",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1302240/header.jpg",
+          "steam_app_id": 1302240
+        },
+        {
+          "key": "steam-1533390",
+          "nominee_name": "Gorilla Tag",
+          "nominee_type": "game",
+          "game_title": "Gorilla Tag",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1533390/header.jpg",
+          "steam_app_id": 1533390
+        },
+        {
+          "key": "steam-1957780",
+          "nominee_name": "Ghosts of Tabor",
+          "nominee_type": "game",
+          "game_title": "Ghosts of Tabor",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1957780/header.jpg",
+          "steam_app_id": 1957780
+        },
+        {
+          "key": "steam-2108330",
+          "nominee_name": "F1 23",
+          "nominee_type": "game",
+          "game_title": "F1 23",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2108330/header.jpg",
+          "steam_app_id": 2108330
+        },
+        {
+          "key": "steam-2296380",
+          "nominee_name": "I Expect You To Die 3: Cog in the Machine",
+          "nominee_type": "game",
+          "game_title": "I Expect You To Die 3: Cog in the Machine",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2296380/header.jpg",
+          "steam_app_id": 2296380
+        }
+      ]
+    },
+    {
+      "key": "labor-of-love",
+      "name": "Labor of Love Award",
+      "display_order": 20,
+      "entries": [
+        {
+          "key": "steam-570",
+          "nominee_name": "Dota 2",
+          "nominee_type": "game",
+          "game_title": "Dota 2",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg",
+          "steam_app_id": 570
+        },
+        {
+          "key": "steam-252490",
+          "nominee_name": "Rust",
+          "nominee_type": "game",
+          "game_title": "Rust",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg",
+          "steam_app_id": 252490
+        },
+        {
+          "key": "steam-548430",
+          "nominee_name": "Deep Rock Galactic",
+          "nominee_type": "game",
+          "game_title": "Deep Rock Galactic",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/548430/header.jpg",
+          "steam_app_id": 548430
+        },
+        {
+          "key": "steam-1172470",
+          "nominee_name": "Apex Legends",
+          "nominee_type": "game",
+          "game_title": "Apex Legends",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/header.jpg",
+          "steam_app_id": 1172470
+        },
+        {
+          "key": "steam-1174180",
+          "nominee_name": "Red Dead Redemption 2",
+          "nominee_type": "game",
+          "game_title": "Red Dead Redemption 2",
+          "status": "winner",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg",
+          "steam_app_id": 1174180
+        }
+      ]
+    },
+    {
+      "key": "best-game-on-steam-deck",
+      "name": "Best Game on Steam Deck Award",
+      "display_order": 30,
+      "entries": [
+        {
+          "key": "steam-990080",
+          "nominee_name": "Hogwarts Legacy",
+          "nominee_type": "game",
+          "game_title": "Hogwarts Legacy",
+          "status": "winner",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/header.jpg",
+          "steam_app_id": 990080
+        },
+        {
+          "key": "steam-1304930",
+          "nominee_name": "The Outlast Trials",
+          "nominee_type": "game",
+          "game_title": "The Outlast Trials",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304930/header.jpg",
+          "steam_app_id": 1304930
+        },
+        {
+          "key": "steam-1562430",
+          "nominee_name": "DREDGE",
+          "nominee_type": "game",
+          "game_title": "DREDGE",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1562430/header.jpg",
+          "steam_app_id": 1562430
+        },
+        {
+          "key": "steam-1942280",
+          "nominee_name": "Brotato",
+          "nominee_type": "game",
+          "game_title": "Brotato",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1942280/header.jpg",
+          "steam_app_id": 1942280
+        },
+        {
+          "key": "steam-2344520",
+          "nominee_name": "Diablo IV",
+          "nominee_type": "game",
+          "game_title": "Diablo IV",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2344520/header.jpg",
+          "steam_app_id": 2344520
+        }
+      ]
+    },
+    {
+      "key": "better-with-friends",
+      "name": "Better With Friends Award",
+      "display_order": 40,
+      "entries": [
+        {
+          "key": "steam-1260320",
+          "nominee_name": "Party Animals",
+          "nominee_type": "game",
+          "game_title": "Party Animals",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1260320/header.jpg",
+          "steam_app_id": 1260320
+        },
+        {
+          "key": "steam-1326470",
+          "nominee_name": "Sons Of The Forest",
+          "nominee_type": "game",
+          "game_title": "Sons Of The Forest",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg",
+          "steam_app_id": 1326470
+        },
+        {
+          "key": "steam-1361210",
+          "nominee_name": "Warhammer 40,000: Darktide",
+          "nominee_type": "game",
+          "game_title": "Warhammer 40,000: Darktide",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/header.jpg",
+          "steam_app_id": 1361210
+        },
+        {
+          "key": "steam-1966720",
+          "nominee_name": "Lethal Company",
+          "nominee_type": "game",
+          "game_title": "Lethal Company",
+          "status": "winner",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1966720/header.jpg",
+          "steam_app_id": 1966720
+        },
+        {
+          "key": "steam-2080690",
+          "nominee_name": "Sunkenland",
+          "nominee_type": "game",
+          "game_title": "Sunkenland",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2080690/header.jpg",
+          "steam_app_id": 2080690
+        }
+      ]
+    },
+    {
+      "key": "outstanding-visual-style",
+      "name": "Outstanding Visual Style Award",
+      "display_order": 50,
+      "entries": [
+        {
+          "key": "steam-668580",
+          "nominee_name": "Atomic Heart",
+          "nominee_type": "game",
+          "game_title": "Atomic Heart",
+          "status": "winner",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/668580/header.jpg",
+          "steam_app_id": 668580
+        },
+        {
+          "key": "steam-1497440",
+          "nominee_name": "COCOON",
+          "nominee_type": "game",
+          "game_title": "COCOON",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1497440/header.jpg",
+          "steam_app_id": 1497440
+        },
+        {
+          "key": "steam-1545430",
+          "nominee_name": "Inward",
+          "nominee_type": "game",
+          "game_title": "Inward",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1545430/header.jpg",
+          "steam_app_id": 1545430
+        },
+        {
+          "key": "steam-1583230",
+          "nominee_name": "High On Life",
+          "nominee_type": "game",
+          "game_title": "High On Life",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1583230/header.jpg",
+          "steam_app_id": 1583230
+        },
+        {
+          "key": "steam-1940340",
+          "nominee_name": "Darkest Dungeon II",
+          "nominee_type": "game",
+          "game_title": "Darkest Dungeon II",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1940340/header.jpg",
+          "steam_app_id": 1940340
+        }
+      ]
+    },
+    {
+      "key": "most-innovative-gameplay",
+      "name": "Most Innovative Gameplay Award",
+      "display_order": 60,
+      "entries": [
+        {
+          "key": "steam-756800",
+          "nominee_name": "Contraband Police",
+          "nominee_type": "game",
+          "game_title": "Contraband Police",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/756800/header.jpg",
+          "steam_app_id": 756800
+        },
+        {
+          "key": "steam-986130",
+          "nominee_name": "Shadows of Doubt",
+          "nominee_type": "game",
+          "game_title": "Shadows of Doubt",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/986130/header.jpg",
+          "steam_app_id": 986130
+        },
+        {
+          "key": "steam-1282100",
+          "nominee_name": "REMNANT II",
+          "nominee_type": "game",
+          "game_title": "REMNANT II",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282100/header.jpg",
+          "steam_app_id": 1282100
+        },
+        {
+          "key": "steam-1716740",
+          "nominee_name": "Starfield",
+          "nominee_type": "game",
+          "game_title": "Starfield",
+          "status": "winner",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1716740/header.jpg",
+          "steam_app_id": 1716740
+        },
+        {
+          "key": "steam-2212330",
+          "nominee_name": "Your Only Move Is HUSTLE",
+          "nominee_type": "game",
+          "game_title": "Your Only Move Is HUSTLE",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2212330/header.jpg",
+          "steam_app_id": 2212330
+        }
+      ]
+    },
+    {
+      "key": "best-game-you-suck-at",
+      "name": "Best Game You Suck At Award",
+      "display_order": 70,
+      "entries": [
+        {
+          "key": "steam-1364780",
+          "nominee_name": "Street Fighter 6",
+          "nominee_type": "game",
+          "game_title": "Street Fighter 6",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/header.jpg",
+          "steam_app_id": 1364780
+        },
+        {
+          "key": "steam-1501750",
+          "nominee_name": "Lords of the Fallen",
+          "nominee_type": "game",
+          "game_title": "Lords of the Fallen",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1501750/header.jpg",
+          "steam_app_id": 1501750
+        },
+        {
+          "key": "steam-2138710",
+          "nominee_name": "Sifu",
+          "nominee_type": "game",
+          "game_title": "Sifu",
+          "status": "winner",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138710/header.jpg",
+          "steam_app_id": 2138710
+        },
+        {
+          "key": "steam-2195250",
+          "nominee_name": "EA SPORTS FC 24",
+          "nominee_type": "game",
+          "game_title": "EA SPORTS FC 24",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2195250/header.jpg",
+          "steam_app_id": 2195250
+        },
+        {
+          "key": "steam-2357570",
+          "nominee_name": "Overwatch",
+          "nominee_type": "game",
+          "game_title": "Overwatch",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2357570/header.jpg",
+          "steam_app_id": 2357570
+        }
+      ]
+    },
+    {
+      "key": "best-soundtrack",
+      "name": "Best Soundtrack Award",
+      "display_order": 80,
+      "entries": [
+        {
+          "key": "steam-1817230",
+          "nominee_name": "Hi-Fi RUSH",
+          "nominee_type": "game",
+          "game_title": "Hi-Fi RUSH",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817230/header.jpg",
+          "steam_app_id": 1817230
+        },
+        {
+          "key": "steam-1888930",
+          "nominee_name": "The Last of Us Part I",
+          "nominee_type": "game",
+          "game_title": "The Last of Us Part I",
+          "status": "winner",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/header.jpg",
+          "steam_app_id": 1888930
+        },
+        {
+          "key": "steam-1931770",
+          "nominee_name": "Chants of Sennaar",
+          "nominee_type": "game",
+          "game_title": "Chants of Sennaar",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931770/header.jpg",
+          "steam_app_id": 1931770
+        },
+        {
+          "key": "steam-2231450",
+          "nominee_name": "Pizza Tower",
+          "nominee_type": "game",
+          "game_title": "Pizza Tower",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2231450/header.jpg",
+          "steam_app_id": 2231450
+        },
+        {
+          "key": "steam-2254740",
+          "nominee_name": "Persona 5 Tactica",
+          "nominee_type": "game",
+          "game_title": "Persona 5 Tactica",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2254740/header.jpg",
+          "steam_app_id": 2254740
+        }
+      ]
+    },
+    {
+      "key": "outstanding-story-rich-game",
+      "name": "Outstanding Story-Rich Game Award",
+      "display_order": 90,
+      "entries": [
+        {
+          "key": "steam-1086940",
+          "nominee_name": "Baldur's Gate 3",
+          "nominee_type": "game",
+          "game_title": "Baldur's Gate 3",
+          "status": "winner",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/header.jpg",
+          "steam_app_id": 1086940
+        },
+        {
+          "key": "steam-1627720",
+          "nominee_name": "Lies of P",
+          "nominee_type": "game",
+          "game_title": "Lies of P",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1627720/header.jpg",
+          "steam_app_id": 1627720
+        },
+        {
+          "key": "steam-1774580",
+          "nominee_name": "STAR WARS Jedi: Survivor",
+          "nominee_type": "game",
+          "game_title": "STAR WARS Jedi: Survivor",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1774580/header.jpg",
+          "steam_app_id": 1774580
+        },
+        {
+          "key": "steam-2050650",
+          "nominee_name": "Resident Evil 4",
+          "nominee_type": "game",
+          "game_title": "Resident Evil 4",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/header.jpg",
+          "steam_app_id": 2050650
+        },
+        {
+          "key": "steam-2322560",
+          "nominee_name": "Love Is All Around",
+          "nominee_type": "game",
+          "game_title": "Love Is All Around",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322560/header.jpg",
+          "steam_app_id": 2322560
+        }
+      ]
+    },
+    {
+      "key": "sit-back-and-relax",
+      "name": "Sit Back and Relax Award",
+      "display_order": 100,
+      "entries": [
+        {
+          "key": "steam-949230",
+          "nominee_name": "Cities: Skylines II",
+          "nominee_type": "game",
+          "game_title": "Cities: Skylines II",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/header.jpg",
+          "steam_app_id": 949230
+        },
+        {
+          "key": "steam-1158160",
+          "nominee_name": "Coral Island",
+          "nominee_type": "game",
+          "game_title": "Coral Island",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158160/header.jpg",
+          "steam_app_id": 1158160
+        },
+        {
+          "key": "steam-1210320",
+          "nominee_name": "Potion Craft: Alchemist Simulator",
+          "nominee_type": "game",
+          "game_title": "Potion Craft: Alchemist Simulator",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1210320/header.jpg",
+          "steam_app_id": 1210320
+        },
+        {
+          "key": "steam-1868140",
+          "nominee_name": "DAVE THE DIVER",
+          "nominee_type": "game",
+          "game_title": "DAVE THE DIVER",
+          "status": "winner",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1868140/header.jpg",
+          "steam_app_id": 1868140
+        },
+        {
+          "key": "steam-2362300",
+          "nominee_name": "Train Sim World 4",
+          "nominee_type": "game",
+          "game_title": "Train Sim World 4",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2362300/header.jpg",
+          "steam_app_id": 2362300
+        }
+      ]
+    }
+  ]
+}

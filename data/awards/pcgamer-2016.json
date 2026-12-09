@@ -1,0 +1,221 @@
+{
+  "organization": "pcgamer",
+  "year": 2016,
+  "ceremony_name": "PC Gamer’s Game of the Year Awards 2016",
+  "ceremony_date": null,
+  "status": "published",
+  "verified": true,
+  "source_url": "https://www.pcgamer.com/uk/game-of-the-year-awards-2016/",
+  "verification_notes": "Award names and winners transcribed from the official PC Gamer edition and its linked award articles. Staff picks and general editorial shortlists are excluded.",
+  "data_notes": "PC Gamer publishes editorial winners. The 2022 edition also names its Game of the Year runner-up.",
+  "categories": [
+    {
+      "key": "game-of-the-year",
+      "name": "Game of the Year 2016",
+      "display_order": 0,
+      "source_url": "https://www.pcgamer.com/uk/game-of-the-year-2016-dishonored-2/",
+      "entries": [
+        {
+          "key": "dishonored-2",
+          "nominee_name": "Dishonored 2",
+          "nominee_type": "game",
+          "game_title": "Dishonored 2",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-strategy-game",
+      "name": "Best Strategy Game",
+      "display_order": 10,
+      "source_url": "https://www.pcgamer.com/uk/best-strategy-game-2016-xcom-2/",
+      "entries": [
+        {
+          "key": "xcom-2",
+          "nominee_name": "XCOM 2",
+          "nominee_type": "game",
+          "game_title": "XCOM 2",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-puzzle-game",
+      "name": "Best Puzzle Game",
+      "display_order": 20,
+      "source_url": "https://www.pcgamer.com/uk/best-puzzle-game-2016-the-witness/",
+      "entries": [
+        {
+          "key": "the-witness",
+          "nominee_name": "The Witness",
+          "nominee_type": "game",
+          "game_title": "The Witness",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-shortform-game",
+      "name": "Best Shortform Game",
+      "display_order": 30,
+      "source_url": "https://www.pcgamer.com/uk/best-shortform-game-2016-inside/",
+      "entries": [
+        {
+          "key": "inside",
+          "nominee_name": "Inside",
+          "nominee_type": "game",
+          "game_title": "Inside",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-racing-game",
+      "name": "Best Racing Game",
+      "display_order": 40,
+      "source_url": "https://www.pcgamer.com/uk/best-racing-game-2016-forza-horizon-3/",
+      "entries": [
+        {
+          "key": "forza-horizon-3",
+          "nominee_name": "Forza Horizon 3",
+          "nominee_type": "game",
+          "game_title": "Forza Horizon 3",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-writing",
+      "name": "Best Writing",
+      "display_order": 50,
+      "source_url": "https://www.pcgamer.com/uk/best-writing-2016-firewatch/",
+      "entries": [
+        {
+          "key": "firewatch",
+          "nominee_name": "Firewatch",
+          "nominee_type": "game",
+          "game_title": "Firewatch",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-expansion",
+      "name": "Best Expansion",
+      "display_order": 60,
+      "source_url": "https://www.pcgamer.com/uk/best-expansion-2016-the-witcher-3-blood-and-wine/",
+      "entries": [
+        {
+          "key": "the-witcher-3-blood-and-wine",
+          "nominee_name": "The Witcher 3: Blood and Wine",
+          "nominee_type": "game",
+          "game_title": "The Witcher 3: Blood and Wine",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-comeback",
+      "name": "Best Comeback",
+      "display_order": 70,
+      "source_url": "https://www.pcgamer.com/uk/best-comeback-2016-doom/",
+      "entries": [
+        {
+          "key": "doom",
+          "nominee_name": "Doom",
+          "nominee_type": "game",
+          "game_title": "Doom",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-rpg",
+      "name": "Best RPG",
+      "display_order": 80,
+      "source_url": "https://www.pcgamer.com/uk/best-rpg-2016-darkest-dungeon/",
+      "entries": [
+        {
+          "key": "darkest-dungeon",
+          "nominee_name": "Darkest Dungeon",
+          "nominee_type": "game",
+          "game_title": "Darkest Dungeon",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-setting",
+      "name": "Best Setting",
+      "display_order": 90,
+      "source_url": "https://www.pcgamer.com/uk/best-setting-2016-dark-souls-3/",
+      "entries": [
+        {
+          "key": "dark-souls-3",
+          "nominee_name": "Dark Souls 3",
+          "nominee_type": "game",
+          "game_title": "Dark Souls III",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-shooter",
+      "name": "Best Shooter",
+      "display_order": 100,
+      "source_url": "https://www.pcgamer.com/uk/shooter-of-the-year-2016-titanfall-2/",
+      "entries": [
+        {
+          "key": "titanfall-2",
+          "nominee_name": "Titanfall 2",
+          "nominee_type": "game",
+          "game_title": "Titanfall 2",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "spirit-of-the-pc",
+      "name": "Spirit of the PC",
+      "display_order": 110,
+      "source_url": "https://www.pcgamer.com/uk/spirit-of-the-pc-2016-stardew-valley/",
+      "entries": [
+        {
+          "key": "stardew-valley",
+          "nominee_name": "Stardew Valley",
+          "nominee_type": "game",
+          "game_title": "Stardew Valley",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-multiplayer",
+      "name": "Best Multiplayer",
+      "display_order": 120,
+      "source_url": "https://www.pcgamer.com/uk/best-multiplayer-2016-overwatch/",
+      "entries": [
+        {
+          "key": "overwatch",
+          "nominee_name": "Overwatch",
+          "nominee_type": "game",
+          "game_title": "Overwatch",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    }
+  ]
+}

@@ -5,6 +5,8 @@ const prizes: Record<string, { src: string; width: number; height: number }> = {
   dice: { src: "/awards/dice-prize.png", width: 96, height: 120 },
   gdca: { src: "/awards/gdca-prize.png", width: 96, height: 120 },
   bafta: { src: "/awards/bafta-prize.png", width: 96, height: 120 },
+  pcgamer: { src: "/awards/pcgamer-prize.png", width: 96, height: 120 },
+  steam: { src: "/awards/steam-prize.png", width: 96, height: 120 },
   joystick: { src: "/awards/joystick-prize.png", width: 96, height: 120 },
 };
 

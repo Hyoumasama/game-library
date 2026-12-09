@@ -1,0 +1,223 @@
+{
+  "organization": "pcgamer",
+  "year": 2025,
+  "ceremony_name": "PC Gamer’s Game of the Year Awards 2025",
+  "ceremony_date": null,
+  "status": "published",
+  "verified": true,
+  "source_url": "https://www.pcgamer.com/games/game-of-the-year-awards-2025/",
+  "verification_notes": "Award names and winners transcribed from the official PC Gamer edition and its linked award articles. Staff picks and general editorial shortlists are excluded.",
+  "data_notes": "PC Gamer publishes editorial winners. The 2022 edition also names its Game of the Year runner-up.",
+  "categories": [
+    {
+      "key": "best-adventure-game",
+      "name": "Best Adventure Game",
+      "display_order": 0,
+      "entries": [
+        {
+          "key": "old-skies",
+          "nominee_name": "Old Skies",
+          "nominee_type": "game",
+          "game_title": "Old Skies",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-immersive-sim",
+      "name": "Best Immersive Sim",
+      "display_order": 10,
+      "entries": [
+        {
+          "key": "skin-deep",
+          "nominee_name": "Skin Deep",
+          "nominee_type": "game",
+          "game_title": "Skin Deep",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-horror",
+      "name": "Best Horror",
+      "display_order": 20,
+      "entries": [
+        {
+          "key": "labyrinth-of-the-demon-king",
+          "nominee_name": "Labyrinth of the Demon King",
+          "nominee_type": "game",
+          "game_title": "Labyrinth of the Demon King",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-cozy-game",
+      "name": "Best Cozy Game",
+      "display_order": 30,
+      "entries": [
+        {
+          "key": "promise-mascot-agency",
+          "nominee_name": "Promise Mascot Agency",
+          "nominee_type": "game",
+          "game_title": "Promise Mascot Agency",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-roguelike",
+      "name": "Best Roguelike",
+      "display_order": 40,
+      "entries": [
+        {
+          "key": "deep-rock-galactic-survivor",
+          "nominee_name": "Deep Rock Galactic: Survivor",
+          "nominee_type": "game",
+          "game_title": "Deep Rock Galactic: Survivor",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-comedy",
+      "name": "Best Comedy",
+      "display_order": 50,
+      "entries": [
+        {
+          "key": "baby-steps",
+          "nominee_name": "Baby Steps",
+          "nominee_type": "game",
+          "game_title": "Baby Steps",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-fps",
+      "name": "Best FPS",
+      "display_order": 60,
+      "entries": [
+        {
+          "key": "battlefield-6",
+          "nominee_name": "Battlefield 6",
+          "nominee_type": "game",
+          "game_title": "Battlefield 6",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-characters",
+      "name": "Best Characters",
+      "display_order": 70,
+      "entries": [
+        {
+          "key": "dispatch",
+          "nominee_name": "Dispatch",
+          "nominee_type": "game",
+          "game_title": "Dispatch",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-action",
+      "name": "Best Action",
+      "display_order": 80,
+      "entries": [
+        {
+          "key": "hollow-knight-silksong",
+          "nominee_name": "Hollow Knight: Silksong",
+          "nominee_type": "game",
+          "game_title": "Hollow Knight: Silksong",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-co-op",
+      "name": "Best Co-op",
+      "display_order": 90,
+      "entries": [
+        {
+          "key": "abiotic-factor",
+          "nominee_name": "Abiotic Factor",
+          "nominee_type": "game",
+          "game_title": "Abiotic Factor",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-multiplayer",
+      "name": "Best Multiplayer",
+      "display_order": 100,
+      "entries": [
+        {
+          "key": "arc-raiders",
+          "nominee_name": "Arc Raiders",
+          "nominee_type": "game",
+          "game_title": "Arc Raiders",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-story",
+      "name": "Best Story",
+      "display_order": 110,
+      "entries": [
+        {
+          "key": "clair-obscur-expedition-33",
+          "nominee_name": "Clair Obscur: Expedition 33",
+          "nominee_type": "game",
+          "game_title": "Clair Obscur: Expedition 33",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-design",
+      "name": "Best Design",
+      "display_order": 120,
+      "entries": [
+        {
+          "key": "blue-prince",
+          "nominee_name": "Blue Prince",
+          "nominee_type": "game",
+          "game_title": "Blue Prince",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "game-of-the-year",
+      "name": "Game of the Year",
+      "display_order": 130,
+      "entries": [
+        {
+          "key": "kingdom-come-deliverance-2",
+          "nominee_name": "Kingdom Come: Deliverance 2",
+          "nominee_type": "game",
+          "game_title": "Kingdom Come: Deliverance II",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    }
+  ]
+}

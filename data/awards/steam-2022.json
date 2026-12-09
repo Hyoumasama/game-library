@@ -1,0 +1,528 @@
+{
+  "organization": "steam",
+  "year": 2022,
+  "ceremony_name": "The 2022 Steam Awards",
+  "ceremony_date": null,
+  "status": "incomplete",
+  "source_url": "https://en.wikipedia.org/wiki/The_Steam_Awards#2022",
+  "data_notes": "Historical winners and finalists transcribed from the cited archive. Valve’s legacy ballot is unavailable in the current Steam Awards interface.",
+  "categories": [
+    {
+      "key": "game-of-the-year",
+      "name": "Game of the Year",
+      "display_order": 0,
+      "entries": [
+        {
+          "key": "elden-ring",
+          "nominee_name": "Elden Ring",
+          "nominee_type": "game",
+          "game_title": "Elden Ring",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "call-of-duty-modern-warfare-ii",
+          "nominee_name": "Call of Duty: Modern Warfare II",
+          "nominee_type": "game",
+          "game_title": "Call of Duty: Modern Warfare II",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "dying-light-2-stay-human",
+          "nominee_name": "Dying Light 2 Stay Human",
+          "nominee_type": "game",
+          "game_title": "Dying Light 2 Stay Human",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "god-of-war",
+          "nominee_name": "God of War",
+          "nominee_type": "game",
+          "game_title": "God of War",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "stray",
+          "nominee_name": "Stray",
+          "nominee_type": "game",
+          "game_title": "Stray",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "vr-game-of-the-year",
+      "name": "VR Game of the Year",
+      "display_order": 10,
+      "entries": [
+        {
+          "key": "hitman-3",
+          "nominee_name": "Hitman 3",
+          "nominee_type": "game",
+          "game_title": "Hitman 3",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "among-us-vr",
+          "nominee_name": "Among Us VR",
+          "nominee_type": "game",
+          "game_title": "Among Us VR",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "bonelab",
+          "nominee_name": "Bonelab",
+          "nominee_type": "game",
+          "game_title": "Bonelab",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "green-hell-vr",
+          "nominee_name": "Green Hell VR",
+          "nominee_type": "game",
+          "game_title": "Green Hell VR",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "inside-the-backrooms",
+          "nominee_name": "Inside the Backrooms",
+          "nominee_type": "game",
+          "game_title": "Inside the Backrooms",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "labor-of-love",
+      "name": "Labor of Love",
+      "display_order": 20,
+      "entries": [
+        {
+          "key": "cyberpunk-2077",
+          "nominee_name": "Cyberpunk 2077",
+          "nominee_type": "game",
+          "game_title": "Cyberpunk 2077",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "deep-rock-galactic",
+          "nominee_name": "Deep Rock Galactic",
+          "nominee_type": "game",
+          "game_title": "Deep Rock Galactic",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "dota-2",
+          "nominee_name": "Dota 2",
+          "nominee_type": "game",
+          "game_title": "Dota 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "no-mans-sky",
+          "nominee_name": "No Man's Sky",
+          "nominee_type": "game",
+          "game_title": "No Man's Sky",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "project-zomboid",
+          "nominee_name": "Project Zomboid",
+          "nominee_type": "game",
+          "game_title": "Project Zomboid",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "better-with-friends",
+      "name": "Better With Friends",
+      "display_order": 30,
+      "entries": [
+        {
+          "key": "raft",
+          "nominee_name": "Raft",
+          "nominee_type": "game",
+          "game_title": "Raft",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "call-of-duty-modern-warfare-ii",
+          "nominee_name": "Call of Duty: Modern Warfare II",
+          "nominee_type": "game",
+          "game_title": "Call of Duty: Modern Warfare II",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "monster-hunter-rise",
+          "nominee_name": "Monster Hunter Rise",
+          "nominee_type": "game",
+          "game_title": "Monster Hunter Rise",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "multiversus",
+          "nominee_name": "MultiVersus",
+          "nominee_type": "game",
+          "game_title": "MultiVersus",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "ready-or-not",
+          "nominee_name": "Ready or Not",
+          "nominee_type": "game",
+          "game_title": "Ready or Not",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "outstanding-visual-style",
+      "name": "Outstanding Visual Style",
+      "display_order": 40,
+      "entries": [
+        {
+          "key": "marvels-spider-man-miles-morales",
+          "nominee_name": "Marvel's Spider-Man: Miles Morales",
+          "nominee_type": "game",
+          "game_title": "Marvel's Spider-Man: Miles Morales",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "bendy-and-the-dark-revival",
+          "nominee_name": "Bendy and the Dark Revival",
+          "nominee_type": "game",
+          "game_title": "Bendy and the Dark Revival",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "cult-of-the-lamb",
+          "nominee_name": "Cult of the Lamb",
+          "nominee_type": "game",
+          "game_title": "Cult of the Lamb",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "kena-bridge-of-spirits",
+          "nominee_name": "Kena: Bridge of Spirits",
+          "nominee_type": "game",
+          "game_title": "Kena: Bridge of Spirits",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "scorn",
+          "nominee_name": "Scorn",
+          "nominee_type": "game",
+          "game_title": "Scorn",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "most-innovative-gameplay",
+      "name": "Most Innovative Gameplay",
+      "display_order": 50,
+      "entries": [
+        {
+          "key": "stray",
+          "nominee_name": "Stray",
+          "nominee_type": "game",
+          "game_title": "Stray",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "dome-keeper",
+          "nominee_name": "Dome Keeper",
+          "nominee_type": "game",
+          "game_title": "Dome Keeper",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "mount-blade-ii-bannerlord",
+          "nominee_name": "Mount & Blade II: Bannerlord",
+          "nominee_type": "game",
+          "game_title": "Mount & Blade II: Bannerlord",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "neon-white",
+          "nominee_name": "Neon White",
+          "nominee_type": "game",
+          "game_title": "Neon White",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "teardown",
+          "nominee_name": "Teardown",
+          "nominee_type": "game",
+          "game_title": "Teardown",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-game-you-suck-at",
+      "name": "Best Game You Suck At",
+      "display_order": 60,
+      "entries": [
+        {
+          "key": "elden-ring",
+          "nominee_name": "Elden Ring",
+          "nominee_type": "game",
+          "game_title": "Elden Ring",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "fifa-23",
+          "nominee_name": "FIFA 23",
+          "nominee_type": "game",
+          "game_title": "FIFA 23",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "gtfo",
+          "nominee_name": "GTFO",
+          "nominee_type": "game",
+          "game_title": "GTFO",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "total-war-warhammer-iii",
+          "nominee_name": "Total War: Warhammer III",
+          "nominee_type": "game",
+          "game_title": "Total War: Warhammer III",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "victoria-3",
+          "nominee_name": "Victoria 3",
+          "nominee_type": "game",
+          "game_title": "Victoria 3",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-soundtrack",
+      "name": "Best Soundtrack",
+      "display_order": 70,
+      "entries": [
+        {
+          "key": "final-fantasy-vii-remake-intergrade",
+          "nominee_name": "Final Fantasy VII Remake Intergrade",
+          "nominee_type": "game",
+          "game_title": "Final Fantasy VII Remake Intergrade",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "hatsune-miku-project-diva-megamix",
+          "nominee_name": "Hatsune Miku: Project DIVA MegaMix+",
+          "nominee_type": "game",
+          "game_title": "Hatsune Miku: Project DIVA MegaMix+",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "metal-hellsinger",
+          "nominee_name": "Metal: Hellsinger",
+          "nominee_type": "game",
+          "game_title": "Metal: Hellsinger",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "persona-5-royal",
+          "nominee_name": "Persona 5 Royal",
+          "nominee_type": "game",
+          "game_title": "Persona 5 Royal",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "sonic-frontiers",
+          "nominee_name": "Sonic Frontiers",
+          "nominee_type": "game",
+          "game_title": "Sonic Frontiers",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "outstanding-story-rich-game",
+      "name": "Outstanding Story-Rich Game",
+      "display_order": 80,
+      "entries": [
+        {
+          "key": "god-of-war",
+          "nominee_name": "God of War",
+          "nominee_type": "game",
+          "game_title": "God of War",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "a-plague-tale-requiem",
+          "nominee_name": "A Plague Tale: Requiem",
+          "nominee_type": "game",
+          "game_title": "A Plague Tale: Requiem",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "marvels-spider-man",
+          "nominee_name": "Marvel's Spider-Man",
+          "nominee_type": "game",
+          "game_title": "Marvel's Spider-Man",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "the-stanley-parable-ultra-deluxe",
+          "nominee_name": "The Stanley Parable: Ultra Deluxe",
+          "nominee_type": "game",
+          "game_title": "The Stanley Parable: Ultra Deluxe",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "uncharted-legacy-of-thieves-collection",
+          "nominee_name": "Uncharted: Legacy of Thieves Collection",
+          "nominee_type": "game",
+          "game_title": "Uncharted: Legacy of Thieves Collection",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "sit-back-and-relax",
+      "name": "Sit Back and Relax",
+      "display_order": 90,
+      "entries": [
+        {
+          "key": "lego-star-wars-the-skywalker-saga",
+          "nominee_name": "Lego Star Wars: The Skywalker Saga",
+          "nominee_type": "game",
+          "game_title": "Lego Star Wars: The Skywalker Saga",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "disney-dreamlight-valley",
+          "nominee_name": "Disney Dreamlight Valley",
+          "nominee_type": "game",
+          "game_title": "Disney Dreamlight Valley",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "dorfromantik",
+          "nominee_name": "Dorfromantik",
+          "nominee_type": "game",
+          "game_title": "Dorfromantik",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "powerwash-simulator",
+          "nominee_name": "PowerWash Simulator",
+          "nominee_type": "game",
+          "game_title": "PowerWash Simulator",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "slime-rancher-2",
+          "nominee_name": "Slime Rancher 2",
+          "nominee_type": "game",
+          "game_title": "Slime Rancher 2",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-game-on-the-go",
+      "name": "Best Game on the Go",
+      "display_order": 100,
+      "entries": [
+        {
+          "key": "death-stranding-directors-cut",
+          "nominee_name": "Death Stranding Director's Cut",
+          "nominee_type": "game",
+          "game_title": "Death Stranding Director's Cut",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "brotato",
+          "nominee_name": "Brotato",
+          "nominee_type": "game",
+          "game_title": "Brotato",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "marvel-snap",
+          "nominee_name": "Marvel Snap",
+          "nominee_type": "game",
+          "game_title": "Marvel Snap",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "vampire-survivors",
+          "nominee_name": "Vampire Survivors",
+          "nominee_type": "game",
+          "game_title": "Vampire Survivors",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "yu-gi-oh-master-duel",
+          "nominee_name": "Yu-Gi-Oh! Master Duel",
+          "nominee_type": "game",
+          "game_title": "Yu-Gi-Oh! Master Duel",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    }
+  ]
+}

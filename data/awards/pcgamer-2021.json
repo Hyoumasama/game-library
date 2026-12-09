@@ -1,0 +1,237 @@
+{
+  "organization": "pcgamer",
+  "year": 2021,
+  "ceremony_name": "PC Gamer’s Game of the Year Awards 2021",
+  "ceremony_date": null,
+  "status": "published",
+  "verified": true,
+  "source_url": "https://www.pcgamer.com/uk/pc-gamers-game-of-the-year-awards-2021/",
+  "verification_notes": "Award names and winners transcribed from the official PC Gamer edition and its linked award articles. Staff picks and general editorial shortlists are excluded.",
+  "data_notes": "PC Gamer publishes editorial winners. The 2022 edition also names its Game of the Year runner-up.",
+  "categories": [
+    {
+      "key": "best-ongoing-game",
+      "name": "Best Ongoing Game",
+      "display_order": 0,
+      "source_url": "https://www.pcgamer.com/uk/best-ongoing-game-2021-apex-legends/",
+      "entries": [
+        {
+          "key": "apex-legends",
+          "nominee_name": "Apex Legends",
+          "nominee_type": "game",
+          "game_title": "Apex Legends",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-co-op",
+      "name": "Best Co-op",
+      "display_order": 10,
+      "source_url": "https://www.pcgamer.com/uk/best-co-op-game-2021-back-4-blood/",
+      "entries": [
+        {
+          "key": "back-4-blood",
+          "nominee_name": "Back 4 Blood",
+          "nominee_type": "game",
+          "game_title": "Back 4 Blood",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-multiplayer",
+      "name": "Best Multiplayer",
+      "display_order": 20,
+      "source_url": "https://www.pcgamer.com/uk/best-multiplayer-game-2021-chivalry-2/",
+      "entries": [
+        {
+          "key": "chivalry-2",
+          "nominee_name": "Chivalry 2",
+          "nominee_type": "game",
+          "game_title": "Chivalry 2",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-horror",
+      "name": "Best Horror",
+      "display_order": 30,
+      "source_url": "https://www.pcgamer.com/uk/best-horror-game-2021-resident-evil-village/",
+      "entries": [
+        {
+          "key": "resident-evil-village",
+          "nominee_name": "Resident Evil Village",
+          "nominee_type": "game",
+          "game_title": "Resident Evil Village",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-strategy",
+      "name": "Best Strategy",
+      "display_order": 40,
+      "source_url": "https://www.pcgamer.com/uk/best-strategy-game-2021-old-world/",
+      "entries": [
+        {
+          "key": "old-world",
+          "nominee_name": "Old World",
+          "nominee_type": "game",
+          "game_title": "Old World",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-characters",
+      "name": "Best Characters",
+      "display_order": 50,
+      "source_url": "https://www.pcgamer.com/uk/best-characters-2021-marvels-guardians-of-the-galaxy/",
+      "entries": [
+        {
+          "key": "marvels-guardians-of-the-galaxy",
+          "nominee_name": "Marvel's Guardians of the Galaxy",
+          "nominee_type": "game",
+          "game_title": "Marvel's Guardians of the Galaxy",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-rpg",
+      "name": "Best RPG",
+      "display_order": 60,
+      "source_url": "https://www.pcgamer.com/uk/best-rpg-2021-wildermyth/",
+      "entries": [
+        {
+          "key": "wildermyth",
+          "nominee_name": "Wildermyth",
+          "nominee_type": "game",
+          "game_title": "Wildermyth",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-shooter",
+      "name": "Best Shooter",
+      "display_order": 70,
+      "source_url": "https://www.pcgamer.com/uk/best-fps-2021-halo-infinite/",
+      "entries": [
+        {
+          "key": "halo-infinite",
+          "nominee_name": "Halo Infinite",
+          "nominee_type": "game",
+          "game_title": "Halo Infinite",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-design",
+      "name": "Best Design",
+      "display_order": 80,
+      "source_url": "https://www.pcgamer.com/uk/best-design-2021-loop-hero/",
+      "entries": [
+        {
+          "key": "loop-hero",
+          "nominee_name": "Loop Hero",
+          "nominee_type": "game",
+          "game_title": "Loop Hero",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-narrative",
+      "name": "Best Narrative",
+      "display_order": 90,
+      "source_url": "https://www.pcgamer.com/uk/best-narrative-2021-sable/",
+      "entries": [
+        {
+          "key": "sable",
+          "nominee_name": "Sable",
+          "nominee_type": "game",
+          "game_title": "Sable",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-open-world",
+      "name": "Best Open World",
+      "display_order": 100,
+      "source_url": "https://www.pcgamer.com/uk/best-open-world-game-forza-horizon-5/",
+      "entries": [
+        {
+          "key": "forza-horizon-5",
+          "nominee_name": "Forza Horizon 5",
+          "nominee_type": "game",
+          "game_title": "Forza Horizon 5",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-action",
+      "name": "Best Action",
+      "display_order": 110,
+      "source_url": "https://www.pcgamer.com/uk/best-action-2021-deathloop/",
+      "entries": [
+        {
+          "key": "deathloop",
+          "nominee_name": "Deathloop",
+          "nominee_type": "game",
+          "game_title": "Deathloop",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-stealth",
+      "name": "Best Stealth",
+      "display_order": 120,
+      "source_url": "https://www.pcgamer.com/uk/best-stealth-game-hitman-3/",
+      "entries": [
+        {
+          "key": "hitman-3",
+          "nominee_name": "Hitman 3",
+          "nominee_type": "game",
+          "game_title": "Hitman 3",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "game-of-the-year",
+      "name": "Game of the Year",
+      "display_order": 130,
+      "source_url": "https://www.pcgamer.com/uk/game-of-the-year-2021-valheim/",
+      "entries": [
+        {
+          "key": "valheim",
+          "nominee_name": "Valheim",
+          "nominee_type": "game",
+          "game_title": "Valheim",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    }
+  ]
+}

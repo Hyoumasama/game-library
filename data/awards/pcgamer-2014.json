@@ -1,0 +1,125 @@
+{
+  "organization": "pcgamer",
+  "year": 2014,
+  "ceremony_name": "PC Gamer’s Game of the Year Awards 2014",
+  "ceremony_date": null,
+  "status": "published",
+  "verified": true,
+  "source_url": "https://www.pcgamer.com/uk/pc-gamer-game-of-the-year-awards-2014/",
+  "verification_notes": "Award names and winners transcribed from the official PC Gamer edition and its linked award articles. Staff picks and general editorial shortlists are excluded.",
+  "data_notes": "PC Gamer publishes editorial winners. The 2022 edition also names its Game of the Year runner-up.",
+  "categories": [
+    {
+      "key": "game-of-the-year",
+      "name": "Game of the Year 2014",
+      "display_order": 0,
+      "source_url": "https://www.pcgamer.com/uk/game-of-the-year-2014-alien-isolation/",
+      "entries": [
+        {
+          "key": "alien-isolation",
+          "nominee_name": "Alien Isolation",
+          "nominee_type": "game",
+          "game_title": "Alien: Isolation",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-singleplayer",
+      "name": "Best Singleplayer",
+      "display_order": 10,
+      "source_url": "https://www.pcgamer.com/uk/best-singleplayer-2014-dragon-age-inquisition/",
+      "entries": [
+        {
+          "key": "dragon-age-inquisition",
+          "nominee_name": "Dragon Age: Inquisition",
+          "nominee_type": "game",
+          "game_title": "Dragon Age: Inquisition",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "spirit-of-the-pc",
+      "name": "Spirit of the PC",
+      "display_order": 20,
+      "source_url": "https://www.pcgamer.com/uk/spirit-of-the-pc-award-2014-divinity-original-sin/",
+      "entries": [
+        {
+          "key": "divinity-original-sin",
+          "nominee_name": "Divinity: Original Sin",
+          "nominee_type": "game",
+          "game_title": "Divinity: Original Sin",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "commendation-for-design",
+      "name": "Commendation for Design",
+      "display_order": 30,
+      "source_url": "https://www.pcgamer.com/uk/commendation-for-design-2014-endless-legend/",
+      "entries": [
+        {
+          "key": "endless-legend",
+          "nominee_name": "Endless Legend",
+          "nominee_type": "game",
+          "game_title": "Endless Legend",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-multiplayer",
+      "name": "Best Multiplayer",
+      "display_order": 40,
+      "source_url": "https://www.pcgamer.com/uk/best-multiplayer-award-2014-towerfall-ascension/",
+      "entries": [
+        {
+          "key": "towerfall-ascension",
+          "nominee_name": "Towerfall Ascension",
+          "nominee_type": "game",
+          "game_title": "TowerFall Ascension",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "most-original",
+      "name": "Most Original",
+      "display_order": 50,
+      "source_url": "https://www.pcgamer.com/uk/most-original-game-2014-jazzpunk/",
+      "entries": [
+        {
+          "key": "jazzpunk",
+          "nominee_name": "Jazzpunk",
+          "nominee_type": "game",
+          "game_title": "Jazzpunk",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "cultural-phenomenon",
+      "name": "Cultural Phenomenon",
+      "display_order": 60,
+      "source_url": "https://www.pcgamer.com/uk/cultural-phenomenon-2014-hearthstone/",
+      "entries": [
+        {
+          "key": "hearthstone",
+          "nominee_name": "Hearthstone",
+          "nominee_type": "game",
+          "game_title": "Hearthstone",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    }
+  ]
+}

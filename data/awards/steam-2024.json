@@ -1,0 +1,584 @@
+{
+  "organization": "steam",
+  "year": 2024,
+  "ceremony_name": "The 2024 Steam Awards",
+  "ceremony_date": null,
+  "status": "published",
+  "verified": true,
+  "source_url": "https://store.steampowered.com/steamawards/2024/?l=english",
+  "verification_notes": "All categories, winners, and finalists checked against Valve’s official English ballot data.",
+  "categories": [
+    {
+      "key": "game-of-the-year",
+      "name": "Game of the Year Award",
+      "display_order": 0,
+      "entries": [
+        {
+          "key": "steam-2183900",
+          "nominee_name": "Warhammer 40,000: Space Marine 2",
+          "nominee_type": "game",
+          "game_title": "Warhammer 40,000: Space Marine 2",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/header.jpg",
+          "steam_app_id": 2183900
+        },
+        {
+          "key": "steam-2358720",
+          "nominee_name": "Black Myth: Wukong",
+          "nominee_type": "game",
+          "game_title": "Black Myth: Wukong",
+          "status": "winner",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/header.jpg",
+          "steam_app_id": 2358720
+        },
+        {
+          "key": "steam-1643320",
+          "nominee_name": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+          "nominee_type": "game",
+          "game_title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/header.jpg",
+          "steam_app_id": 1643320
+        },
+        {
+          "key": "steam-2379780",
+          "nominee_name": "Balatro",
+          "nominee_type": "game",
+          "game_title": "Balatro",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2379780/header.jpg",
+          "steam_app_id": 2379780
+        },
+        {
+          "key": "steam-553850",
+          "nominee_name": "Helldivers 2",
+          "nominee_type": "game",
+          "game_title": "Helldivers 2",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/header.jpg",
+          "steam_app_id": 553850
+        }
+      ]
+    },
+    {
+      "key": "vr-game-of-the-year",
+      "name": "VR Game of the Year Award",
+      "display_order": 10,
+      "entries": [
+        {
+          "key": "steam-629730",
+          "nominee_name": "Blade and Sorcery",
+          "nominee_type": "game",
+          "game_title": "Blade and Sorcery",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/629730/header.jpg",
+          "steam_app_id": 629730
+        },
+        {
+          "key": "steam-1116540",
+          "nominee_name": "DAVIGO: VR vs. PC",
+          "nominee_type": "game",
+          "game_title": "DAVIGO: VR vs. PC",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1116540/header.jpg",
+          "steam_app_id": 1116540
+        },
+        {
+          "key": "steam-2287520",
+          "nominee_name": "Five Nights at Freddy's: Help Wanted 2",
+          "nominee_type": "game",
+          "game_title": "Five Nights at Freddy's: Help Wanted 2",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2287520/header.jpg",
+          "steam_app_id": 2287520
+        },
+        {
+          "key": "steam-2669410",
+          "nominee_name": "Metro Awakening",
+          "nominee_type": "game",
+          "game_title": "Metro Awakening",
+          "status": "winner",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2669410/header.jpg",
+          "steam_app_id": 2669410
+        },
+        {
+          "key": "steam-2701700",
+          "nominee_name": "Maestro",
+          "nominee_type": "game",
+          "game_title": "Maestro",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2701700/header.jpg",
+          "steam_app_id": 2701700
+        }
+      ]
+    },
+    {
+      "key": "labor-of-love",
+      "name": "Labor of Love Award",
+      "display_order": 20,
+      "entries": [
+        {
+          "key": "steam-570",
+          "nominee_name": "Dota 2",
+          "nominee_type": "game",
+          "game_title": "Dota 2",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg",
+          "steam_app_id": 570
+        },
+        {
+          "key": "steam-275850",
+          "nominee_name": "No Man's Sky",
+          "nominee_type": "game",
+          "game_title": "No Man's Sky",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/275850/header.jpg",
+          "steam_app_id": 275850
+        },
+        {
+          "key": "steam-413150",
+          "nominee_name": "Stardew Valley",
+          "nominee_type": "game",
+          "game_title": "Stardew Valley",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg",
+          "steam_app_id": 413150
+        },
+        {
+          "key": "steam-1086940",
+          "nominee_name": "Baldur's Gate 3",
+          "nominee_type": "game",
+          "game_title": "Baldur's Gate 3",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/header.jpg",
+          "steam_app_id": 1086940
+        },
+        {
+          "key": "steam-1245620",
+          "nominee_name": "Elden Ring",
+          "nominee_type": "game",
+          "game_title": "Elden Ring",
+          "status": "winner",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg",
+          "steam_app_id": 1245620
+        }
+      ]
+    },
+    {
+      "key": "best-game-on-steam-deck",
+      "name": "Best Game on Steam Deck Award",
+      "display_order": 30,
+      "entries": [
+        {
+          "key": "steam-1145350",
+          "nominee_name": "Hades II",
+          "nominee_type": "game",
+          "game_title": "Hades II",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145350/header.jpg",
+          "steam_app_id": 1145350
+        },
+        {
+          "key": "steam-2186680",
+          "nominee_name": "Warhammer 40,000: Rogue Trader",
+          "nominee_type": "game",
+          "game_title": "Warhammer 40,000: Rogue Trader",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2186680/header.jpg",
+          "steam_app_id": 2186680
+        },
+        {
+          "key": "steam-2321470",
+          "nominee_name": "Deep Rock Galactic: Survivor",
+          "nominee_type": "game",
+          "game_title": "Deep Rock Galactic: Survivor",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2321470/header.jpg",
+          "steam_app_id": 2321470
+        },
+        {
+          "key": "steam-2322010",
+          "nominee_name": "God of War Ragnarök",
+          "nominee_type": "game",
+          "game_title": "God of War Ragnarök",
+          "status": "winner",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/header.jpg",
+          "steam_app_id": 2322010
+        },
+        {
+          "key": "steam-2379780",
+          "nominee_name": "Balatro",
+          "nominee_type": "game",
+          "game_title": "Balatro",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2379780/header.jpg",
+          "steam_app_id": 2379780
+        }
+      ]
+    },
+    {
+      "key": "better-with-friends",
+      "name": "Better With Friends Award",
+      "display_order": 40,
+      "entries": [
+        {
+          "key": "steam-526870",
+          "nominee_name": "Satisfactory",
+          "nominee_type": "game",
+          "game_title": "Satisfactory",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/526870/header.jpg",
+          "steam_app_id": 526870
+        },
+        {
+          "key": "steam-553850",
+          "nominee_name": "Helldivers 2",
+          "nominee_type": "game",
+          "game_title": "Helldivers 2",
+          "status": "winner",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/header.jpg",
+          "steam_app_id": 553850
+        },
+        {
+          "key": "steam-1326470",
+          "nominee_name": "Sons Of The Forest",
+          "nominee_type": "game",
+          "game_title": "Sons Of The Forest",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg",
+          "steam_app_id": 1326470
+        },
+        {
+          "key": "steam-1623730",
+          "nominee_name": "Palworld",
+          "nominee_type": "game",
+          "game_title": "Palworld",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/header.jpg",
+          "steam_app_id": 1623730
+        },
+        {
+          "key": "steam-2183900",
+          "nominee_name": "Warhammer 40,000: Space Marine 2",
+          "nominee_type": "game",
+          "game_title": "Warhammer 40,000: Space Marine 2",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/header.jpg",
+          "steam_app_id": 2183900
+        }
+      ]
+    },
+    {
+      "key": "outstanding-visual-style",
+      "name": "Outstanding Visual Style Award",
+      "display_order": 50,
+      "entries": [
+        {
+          "key": "steam-1145350",
+          "nominee_name": "Hades II",
+          "nominee_type": "game",
+          "game_title": "Hades II",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145350/header.jpg",
+          "steam_app_id": 1145350
+        },
+        {
+          "key": "steam-1809540",
+          "nominee_name": "Nine Sols",
+          "nominee_type": "game",
+          "game_title": "Nine Sols",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1809540/header.jpg",
+          "steam_app_id": 1809540
+        },
+        {
+          "key": "steam-2124490",
+          "nominee_name": "Silent Hill 2",
+          "nominee_type": "game",
+          "game_title": "Silent Hill 2",
+          "status": "winner",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124490/header.jpg",
+          "steam_app_id": 2124490
+        },
+        {
+          "key": "steam-2420660",
+          "nominee_name": "Neva",
+          "nominee_type": "game",
+          "game_title": "Neva",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2420660/header.jpg",
+          "steam_app_id": 2420660
+        },
+        {
+          "key": "steam-2679460",
+          "nominee_name": "Metaphor: ReFantazio",
+          "nominee_type": "game",
+          "game_title": "Metaphor: ReFantazio",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2679460/header.jpg",
+          "steam_app_id": 2679460
+        }
+      ]
+    },
+    {
+      "key": "most-innovative-gameplay",
+      "name": "Most Innovative Gameplay Award",
+      "display_order": 60,
+      "entries": [
+        {
+          "key": "steam-526870",
+          "nominee_name": "Satisfactory",
+          "nominee_type": "game",
+          "game_title": "Satisfactory",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/526870/header.jpg",
+          "steam_app_id": 526870
+        },
+        {
+          "key": "steam-553850",
+          "nominee_name": "Helldivers 2",
+          "nominee_type": "game",
+          "game_title": "Helldivers 2",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/header.jpg",
+          "steam_app_id": 553850
+        },
+        {
+          "key": "steam-1643320",
+          "nominee_name": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+          "nominee_type": "game",
+          "game_title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/header.jpg",
+          "steam_app_id": 1643320
+        },
+        {
+          "key": "steam-2379780",
+          "nominee_name": "Balatro",
+          "nominee_type": "game",
+          "game_title": "Balatro",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2379780/header.jpg",
+          "steam_app_id": 2379780
+        },
+        {
+          "key": "steam-3097560",
+          "nominee_name": "Liar's Bar",
+          "nominee_type": "game",
+          "game_title": "Liar's Bar",
+          "status": "winner",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3097560/header.jpg",
+          "steam_app_id": 3097560
+        }
+      ]
+    },
+    {
+      "key": "best-game-you-suck-at",
+      "name": "Best Game You Suck At Award",
+      "display_order": 70,
+      "entries": [
+        {
+          "key": "steam-1778820",
+          "nominee_name": "Tekken 8",
+          "nominee_type": "game",
+          "game_title": "Tekken 8",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1778820/header.jpg",
+          "steam_app_id": 1778820
+        },
+        {
+          "key": "steam-1790600",
+          "nominee_name": "DRAGON BALL: Sparking! ZERO",
+          "nominee_type": "game",
+          "game_title": "DRAGON BALL: Sparking! ZERO",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1790600/header.jpg",
+          "steam_app_id": 1790600
+        },
+        {
+          "key": "steam-2073850",
+          "nominee_name": "THE FINALS",
+          "nominee_type": "game",
+          "game_title": "THE FINALS",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2073850/header.jpg",
+          "steam_app_id": 2073850
+        },
+        {
+          "key": "steam-2215430",
+          "nominee_name": "Ghost of Tsushima DIRECTOR'S CUT",
+          "nominee_type": "game",
+          "game_title": "Ghost of Tsushima DIRECTOR'S CUT",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg",
+          "steam_app_id": 2215430
+        },
+        {
+          "key": "steam-2358720",
+          "nominee_name": "Black Myth: Wukong",
+          "nominee_type": "game",
+          "game_title": "Black Myth: Wukong",
+          "status": "winner",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/header.jpg",
+          "steam_app_id": 2358720
+        }
+      ]
+    },
+    {
+      "key": "best-soundtrack",
+      "name": "Best Soundtrack Award",
+      "display_order": 80,
+      "entries": [
+        {
+          "key": "steam-1601580",
+          "nominee_name": "Frostpunk 2",
+          "nominee_type": "game",
+          "game_title": "Frostpunk 2",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1601580/header.jpg",
+          "steam_app_id": 1601580
+        },
+        {
+          "key": "steam-2124490",
+          "nominee_name": "Silent Hill 2",
+          "nominee_type": "game",
+          "game_title": "Silent Hill 2",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124490/header.jpg",
+          "steam_app_id": 2124490
+        },
+        {
+          "key": "steam-2396980",
+          "nominee_name": "Fate/stay night REMASTERED",
+          "nominee_type": "game",
+          "game_title": "Fate/stay night REMASTERED",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2396980/header.jpg",
+          "steam_app_id": 2396980
+        },
+        {
+          "key": "steam-2420110",
+          "nominee_name": "Horizon Forbidden West Complete Edition",
+          "nominee_type": "game",
+          "game_title": "Horizon Forbidden West Complete Edition",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2420110/header.jpg",
+          "steam_app_id": 2420110
+        },
+        {
+          "key": "steam-2668510",
+          "nominee_name": "Red Dead Redemption",
+          "nominee_type": "game",
+          "game_title": "Red Dead Redemption",
+          "status": "winner",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/header.jpg",
+          "steam_app_id": 2668510
+        }
+      ]
+    },
+    {
+      "key": "outstanding-story-rich-game",
+      "name": "Outstanding Story-Rich Game Award",
+      "display_order": 90,
+      "entries": [
+        {
+          "key": "steam-1643320",
+          "nominee_name": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+          "nominee_type": "game",
+          "game_title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/header.jpg",
+          "steam_app_id": 1643320
+        },
+        {
+          "key": "steam-2215430",
+          "nominee_name": "Ghost of Tsushima DIRECTOR'S CUT",
+          "nominee_type": "game",
+          "game_title": "Ghost of Tsushima DIRECTOR'S CUT",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg",
+          "steam_app_id": 2215430
+        },
+        {
+          "key": "steam-2358720",
+          "nominee_name": "Black Myth: Wukong",
+          "nominee_type": "game",
+          "game_title": "Black Myth: Wukong",
+          "status": "winner",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/header.jpg",
+          "steam_app_id": 2358720
+        },
+        {
+          "key": "steam-2475490",
+          "nominee_name": "Mouthwashing",
+          "nominee_type": "game",
+          "game_title": "Mouthwashing",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2475490/header.jpg",
+          "steam_app_id": 2475490
+        },
+        {
+          "key": "steam-2515020",
+          "nominee_name": "Final Fantasy XVI",
+          "nominee_type": "game",
+          "game_title": "Final Fantasy XVI",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2515020/header.jpg",
+          "steam_app_id": 2515020
+        }
+      ]
+    },
+    {
+      "key": "sit-back-and-relax",
+      "name": "Sit Back and Relax Award",
+      "display_order": 100,
+      "entries": [
+        {
+          "key": "steam-1190970",
+          "nominee_name": "House Flipper 2",
+          "nominee_type": "game",
+          "game_title": "House Flipper 2",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1190970/header.jpg",
+          "steam_app_id": 1190970
+        },
+        {
+          "key": "steam-2198150",
+          "nominee_name": "Tiny Glade",
+          "nominee_type": "game",
+          "game_title": "Tiny Glade",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2198150/header.jpg",
+          "steam_app_id": 2198150
+        },
+        {
+          "key": "steam-2300320",
+          "nominee_name": "Farming Simulator 25",
+          "nominee_type": "game",
+          "game_title": "Farming Simulator 25",
+          "status": "winner",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2300320/header.jpg",
+          "steam_app_id": 2300320
+        },
+        {
+          "key": "steam-3070070",
+          "nominee_name": "TCG Card Shop Simulator",
+          "nominee_type": "game",
+          "game_title": "TCG Card Shop Simulator",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3070070/header.jpg",
+          "steam_app_id": 3070070
+        },
+        {
+          "key": "steam-3146520",
+          "nominee_name": "WEBFISHING",
+          "nominee_type": "game",
+          "game_title": "WEBFISHING",
+          "status": "nominee",
+          "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3146520/header.jpg",
+          "steam_app_id": 3146520
+        }
+      ]
+    }
+  ]
+}

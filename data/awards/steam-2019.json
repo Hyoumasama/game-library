@@ -1,0 +1,387 @@
+{
+  "organization": "steam",
+  "year": 2019,
+  "ceremony_name": "The 2019 Steam Awards",
+  "ceremony_date": null,
+  "status": "incomplete",
+  "source_url": "https://en.wikipedia.org/wiki/The_Steam_Awards#2019",
+  "data_notes": "Historical winners and finalists transcribed from the cited archive. Valve’s legacy ballot is unavailable in the current Steam Awards interface.",
+  "categories": [
+    {
+      "key": "game-of-the-year",
+      "name": "The \"Game of the Year\" Award",
+      "display_order": 0,
+      "entries": [
+        {
+          "key": "sekiro-shadows-die-twice",
+          "nominee_name": "Sekiro: Shadows Die Twice",
+          "nominee_type": "game",
+          "game_title": "Sekiro: Shadows Die Twice",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "destiny-2",
+          "nominee_name": "Destiny 2",
+          "nominee_type": "game",
+          "game_title": "Destiny 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "devil-may-cry-5",
+          "nominee_name": "Devil May Cry 5",
+          "nominee_type": "game",
+          "game_title": "Devil May Cry 5",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "resident-evil-2",
+          "nominee_name": "Resident Evil 2",
+          "nominee_type": "game",
+          "game_title": "Resident Evil 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "star-wars-jedi-fallen-order",
+          "nominee_name": "Star Wars Jedi: Fallen Order",
+          "nominee_type": "game",
+          "game_title": "Star Wars Jedi: Fallen Order",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "vr-game-of-the-year",
+      "name": "The \"VR Game of the Year\" Award",
+      "display_order": 10,
+      "entries": [
+        {
+          "key": "beat-saber",
+          "nominee_name": "Beat Saber",
+          "nominee_type": "game",
+          "game_title": "Beat Saber",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "blade-and-sorcery",
+          "nominee_name": "Blade and Sorcery",
+          "nominee_type": "game",
+          "game_title": "Blade and Sorcery",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "borderlands-2-vr",
+          "nominee_name": "Borderlands 2 VR",
+          "nominee_type": "game",
+          "game_title": "Borderlands 2 VR",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "five-nights-at-freddys-help-wanted",
+          "nominee_name": "Five Nights at Freddy's: Help Wanted",
+          "nominee_type": "game",
+          "game_title": "Five Nights at Freddy's: Help Wanted",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "gorn",
+          "nominee_name": "Gorn",
+          "nominee_type": "game",
+          "game_title": "Gorn",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "labor-of-love",
+      "name": "The \"Labor of Love\" Award",
+      "display_order": 20,
+      "entries": [
+        {
+          "key": "grand-theft-auto-v",
+          "nominee_name": "Grand Theft Auto V",
+          "nominee_type": "game",
+          "game_title": "Grand Theft Auto V",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "counter-strike-global-offensive",
+          "nominee_name": "Counter-Strike: Global Offensive",
+          "nominee_type": "game",
+          "game_title": "Counter-Strike: Global Offensive",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "dota-2",
+          "nominee_name": "Dota 2",
+          "nominee_type": "game",
+          "game_title": "Dota 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "tom-clancys-rainbow-six-siege",
+          "nominee_name": "Tom Clancy's Rainbow Six Siege",
+          "nominee_type": "game",
+          "game_title": "Tom Clancy's Rainbow Six Siege",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "warframe",
+          "nominee_name": "Warframe",
+          "nominee_type": "game",
+          "game_title": "Warframe",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "better-with-friends",
+      "name": "The \"Better With Friends\" Award",
+      "display_order": 30,
+      "entries": [
+        {
+          "key": "dayz",
+          "nominee_name": "DayZ",
+          "nominee_type": "game",
+          "game_title": "DayZ",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "age-of-empires-ii-definitive-edition",
+          "nominee_name": "Age of Empires II: Definitive Edition",
+          "nominee_type": "game",
+          "game_title": "Age of Empires II: Definitive Edition",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "dota-underlords",
+          "nominee_name": "Dota Underlords",
+          "nominee_type": "game",
+          "game_title": "Dota Underlords",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "ring-of-elysium",
+          "nominee_name": "Ring of Elysium",
+          "nominee_type": "game",
+          "game_title": "Ring of Elysium",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "risk-of-rain-2",
+          "nominee_name": "Risk of Rain 2",
+          "nominee_type": "game",
+          "game_title": "Risk of Rain 2",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "most-innovative-gameplay",
+      "name": "The \"Most Innovative Gameplay\" Award",
+      "display_order": 40,
+      "entries": [
+        {
+          "key": "my-friend-pedro",
+          "nominee_name": "My Friend Pedro",
+          "nominee_type": "game",
+          "game_title": "My Friend Pedro",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "baba-is-you",
+          "nominee_name": "Baba Is You",
+          "nominee_type": "game",
+          "game_title": "Baba Is You",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "oxygen-not-included",
+          "nominee_name": "Oxygen Not Included",
+          "nominee_type": "game",
+          "game_title": "Oxygen Not Included",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "planet-zoo",
+          "nominee_name": "Planet Zoo",
+          "nominee_type": "game",
+          "game_title": "Planet Zoo",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "slay-the-spire",
+          "nominee_name": "Slay the Spire",
+          "nominee_type": "game",
+          "game_title": "Slay the Spire",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "outstanding-story-rich-game",
+      "name": "The \"Outstanding Story-Rich Game\" Award",
+      "display_order": 50,
+      "entries": [
+        {
+          "key": "a-plague-tale-innocence",
+          "nominee_name": "A Plague Tale: Innocence",
+          "nominee_type": "game",
+          "game_title": "A Plague Tale: Innocence",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "disco-elysium",
+          "nominee_name": "Disco Elysium",
+          "nominee_type": "game",
+          "game_title": "Disco Elysium",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "far-cry-new-dawn",
+          "nominee_name": "Far Cry New Dawn",
+          "nominee_type": "game",
+          "game_title": "Far Cry New Dawn",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "gears-5",
+          "nominee_name": "Gears 5",
+          "nominee_type": "game",
+          "game_title": "Gears 5",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "greedfall",
+          "nominee_name": "GreedFall",
+          "nominee_type": "game",
+          "game_title": "GreedFall",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-game-you-suck-at",
+      "name": "The \"Best Game You Suck At\" Award",
+      "display_order": 60,
+      "entries": [
+        {
+          "key": "mortal-kombat-11",
+          "nominee_name": "Mortal Kombat 11",
+          "nominee_type": "game",
+          "game_title": "Mortal Kombat 11",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "code-vein",
+          "nominee_name": "Code Vein",
+          "nominee_type": "game",
+          "game_title": "Code Vein",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "hunt-showdown",
+          "nominee_name": "Hunt: Showdown",
+          "nominee_type": "game",
+          "game_title": "Hunt: Showdown",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "mordhau",
+          "nominee_name": "Mordhau",
+          "nominee_type": "game",
+          "game_title": "Mordhau",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "remnant-from-the-ashes",
+          "nominee_name": "Remnant: From the Ashes",
+          "nominee_type": "game",
+          "game_title": "Remnant: From the Ashes",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "outstanding-visual-style",
+      "name": "The \"Outstanding Visual Style\" Award",
+      "display_order": 70,
+      "entries": [
+        {
+          "key": "gris",
+          "nominee_name": "Gris",
+          "nominee_type": "game",
+          "game_title": "Gris",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "astroneer",
+          "nominee_name": "Astroneer",
+          "nominee_type": "game",
+          "game_title": "Astroneer",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "katana-zero",
+          "nominee_name": "Katana Zero",
+          "nominee_type": "game",
+          "game_title": "Katana Zero",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "subnautica-below-zero",
+          "nominee_name": "Subnautica: Below Zero",
+          "nominee_type": "game",
+          "game_title": "Subnautica: Below Zero",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "total-war-three-kingdoms",
+          "nominee_name": "Total War: Three Kingdoms",
+          "nominee_type": "game",
+          "game_title": "Total War: Three Kingdoms",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    }
+  ]
+}

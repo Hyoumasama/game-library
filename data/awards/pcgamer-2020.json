@@ -1,0 +1,221 @@
+{
+  "organization": "pcgamer",
+  "year": 2020,
+  "ceremony_name": "PC Gamer’s Game of the Year Awards 2020",
+  "ceremony_date": null,
+  "status": "published",
+  "verified": true,
+  "source_url": "https://www.pcgamer.com/uk/game-of-the-year-awards-2020/",
+  "verification_notes": "Award names and winners transcribed from the official PC Gamer edition and its linked award articles. Staff picks and general editorial shortlists are excluded.",
+  "data_notes": "PC Gamer publishes editorial winners. The 2022 edition also names its Game of the Year runner-up.",
+  "categories": [
+    {
+      "key": "best-ongoing-game",
+      "name": "Best Ongoing Game",
+      "display_order": 0,
+      "source_url": "https://www.pcgamer.com/uk/best-ongoing-game-2020-final-fantasy-xiv/",
+      "entries": [
+        {
+          "key": "final-fantasy-xiv",
+          "nominee_name": "Final Fantasy XIV",
+          "nominee_type": "game",
+          "game_title": "Final Fantasy XIV",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-action-game",
+      "name": "Best Action Game",
+      "display_order": 10,
+      "source_url": "https://www.pcgamer.com/uk/best-action-game-2020-hades/",
+      "entries": [
+        {
+          "key": "hades",
+          "nominee_name": "Hades",
+          "nominee_type": "game",
+          "game_title": "Hades",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-roguelike",
+      "name": "Best Roguelike",
+      "display_order": 20,
+      "source_url": "https://www.pcgamer.com/uk/best-roguelike-2020-spelunky-2/",
+      "entries": [
+        {
+          "key": "spelunky-2",
+          "nominee_name": "Spelunky 2",
+          "nominee_type": "game",
+          "game_title": "Spelunky 2",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-adventure-game",
+      "name": "Best Adventure Game",
+      "display_order": 30,
+      "source_url": "https://www.pcgamer.com/uk/best-adventure-game-2020-paradise-killer/",
+      "entries": [
+        {
+          "key": "paradise-killer",
+          "nominee_name": "Paradise Killer",
+          "nominee_type": "game",
+          "game_title": "Paradise Killer",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-co-op-game",
+      "name": "Best Co-op Game",
+      "display_order": 40,
+      "source_url": "https://www.pcgamer.com/uk/best-co-op-game-2020-phasmophobia/",
+      "entries": [
+        {
+          "key": "phasmophobia",
+          "nominee_name": "Phasmophobia",
+          "nominee_type": "game",
+          "game_title": "Phasmophobia",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-card-game",
+      "name": "Best Card Game",
+      "display_order": 50,
+      "source_url": "https://www.pcgamer.com/uk/best-card-game-2020-monster-train/",
+      "entries": [
+        {
+          "key": "monster-train",
+          "nominee_name": "Monster Train",
+          "nominee_type": "game",
+          "game_title": "Monster Train",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-innovation",
+      "name": "Best Innovation",
+      "display_order": 60,
+      "source_url": "https://www.pcgamer.com/uk/best-innovation-2020-microsoft-flight-simulator/",
+      "entries": [
+        {
+          "key": "microsoft-flight-simulator",
+          "nominee_name": "Microsoft Flight Simulator",
+          "nominee_type": "game",
+          "game_title": "Microsoft Flight Simulator",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-vr-game",
+      "name": "Best VR Game",
+      "display_order": 70,
+      "source_url": "https://www.pcgamer.com/uk/best-vr-game-2020-half-life-alyx/",
+      "entries": [
+        {
+          "key": "half-life-alyx",
+          "nominee_name": "Half-Life: Alyx",
+          "nominee_type": "game",
+          "game_title": "Half-Life: Alyx",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-multiplayer-game",
+      "name": "Best Multiplayer Game",
+      "display_order": 80,
+      "source_url": "https://www.pcgamer.com/uk/best-multiplayer-game-2020-valorant/",
+      "entries": [
+        {
+          "key": "valorant",
+          "nominee_name": "Valorant",
+          "nominee_type": "game",
+          "game_title": "Valorant",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-rpg",
+      "name": "Best RPG",
+      "display_order": 90,
+      "source_url": "https://www.pcgamer.com/uk/best-rpg-2020-assassins-creed-valhalla/",
+      "entries": [
+        {
+          "key": "assassins-creed-valhalla",
+          "nominee_name": "Assassin's Creed Valhalla",
+          "nominee_type": "game",
+          "game_title": "Assassin's Creed Valhalla",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-fps",
+      "name": "Best FPS",
+      "display_order": 100,
+      "source_url": "https://www.pcgamer.com/uk/best-fps-2020-doom-eternal/",
+      "entries": [
+        {
+          "key": "doom-eternal",
+          "nominee_name": "Doom Eternal",
+          "nominee_type": "game",
+          "game_title": "Doom Eternal",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-strategy-game",
+      "name": "Best Strategy Game",
+      "display_order": 110,
+      "source_url": "https://www.pcgamer.com/uk/best-strategy-game-2020-crusader-kings-3/",
+      "entries": [
+        {
+          "key": "crusader-kings-3",
+          "nominee_name": "Crusader Kings 3",
+          "nominee_type": "game",
+          "game_title": "Crusader Kings III",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "game-of-the-year",
+      "name": "Game of the Year",
+      "display_order": 120,
+      "source_url": "https://www.pcgamer.com/uk/game-of-the-year-2020-death-stranding/",
+      "entries": [
+        {
+          "key": "death-stranding",
+          "nominee_name": "Death Stranding",
+          "nominee_type": "game",
+          "game_title": "Death Stranding",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    }
+  ]
+}
