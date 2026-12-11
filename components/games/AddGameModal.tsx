@@ -449,6 +449,7 @@ setSteamVerticalCoverOptions([]);
     setPublisher("");
     setScreenshots("");
     setIgdbId(null);
+    setIgdbSlug(null);
     setSteamAppId(null);
     setCompletionLastPlayed("");
         setBronze("");
@@ -576,18 +577,31 @@ setSteamVerticalCoverOptions([]);
                 <label className="flex min-w-0 flex-col text-sm font-bold text-zinc-300">
                   IGDB ID
                   <input
-                    value={igdbId ?? "null"}
-                    readOnly
-                    className="mt-2 block w-full min-w-0 rounded-xl border border-zinc-700 bg-black px-4 py-3 font-normal text-zinc-400"
+                    type="number"
+                    min={1}
+                    inputMode="numeric"
+                    value={igdbId ?? ""}
+                    onChange={(e) => {
+                      setIgdbId(e.target.value === "" ? null : Number(e.target.value));
+                      setIgdbSlug(null);
+                    }}
+                    placeholder="Enter IGDB ID"
+                    className="mt-2 w-full min-w-0 rounded-xl border border-zinc-700 bg-black px-4 py-3 font-normal text-white"
                   />
                 </label>
 
                 <label className="flex min-w-0 flex-col text-sm font-bold text-zinc-300">
                   Steam App ID
                   <input
-                    value={steamAppId ?? "null"}
-                    readOnly
-                    className="mt-2 block w-full min-w-0 rounded-xl border border-zinc-700 bg-black px-4 py-3 font-normal text-zinc-400"
+                    type="number"
+                    min={1}
+                    inputMode="numeric"
+                    value={steamAppId ?? ""}
+                    onChange={(e) =>
+                      setSteamAppId(e.target.value === "" ? null : Number(e.target.value))
+                    }
+                    placeholder="Enter Steam App ID"
+                    className="mt-2 w-full min-w-0 rounded-xl border border-zinc-700 bg-black px-4 py-3 font-normal text-white"
                   />
                 </label>
               </div>

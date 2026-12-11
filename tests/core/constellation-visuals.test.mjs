@@ -10,7 +10,7 @@ import { renderToStaticMarkup } from "react-dom/server";
 const hook = registerHooks({
   resolve(specifier, context, next) {
     return next(
-      specifier === "next/image" ? "next/image.js" : specifier,
+      specifier === "next/image" || specifier === "next/link" ? `${specifier}.js` : specifier,
       context,
     );
   },
@@ -63,7 +63,7 @@ test("each connection half follows its own game status without hovering", () => 
   assert.match(html, /stop-color="#f4f7ff"/);
 });
 
-test("saved accents, selected state and multi-group connections survive route rendering", () => {
+test("saved accents, direct game links and multi-group connections survive route rendering", () => {
   for (const accent of [
     "#8b5cf6",
     "#67e8f9",
@@ -87,16 +87,16 @@ test("saved accents, selected state and multi-group connections survive route re
     const html = renderToStaticMarkup(
       createElement(ConstellationRoute, {
         route,
-        selected: 6,
         isAdmin: false,
         disabled: false,
-        onSelect() {},
         onAdd() {},
         onEdit() {},
       }),
     );
     assert.ok(html.includes(`--route-color:${accent}`));
-    assert.match(html, /star-node state-current selected/);
+    assert.match(html, /href="\/game\/6"[^>]*class="star-node state-current"|class="star-node state-current"[^>]*href="\/game\/6"/);
+    assert.equal((html.match(/href="\/game\/\d+"/g) || []).length, 8);
+    assert.doesNotMatch(html, /aria-pressed|<button/);
     assert.match(html, /star-node state-normal/);
     assert.doesNotMatch(html, /NEXT|star-position|Continued from #/);
     assert.match(html, /star-node state-completed/);

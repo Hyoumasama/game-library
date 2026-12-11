@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { hasAdultGenre, withAdultGenre } from "@/lib/adultContent";
 import { formatGenres, parseGenreText } from "@/lib/genres";
 import type { UiGame } from "@/lib/gameTypes";
@@ -102,6 +102,8 @@ export default function EditGameModal({
   const router = useRouter();
 
   const [open, setOpen] = useState(false);
+  const [loadingGame, setLoadingGame] = useState(false);
+  const gameRequest = useRef<AbortController | null>(null);
   const [query, setQuery] = useState("");
   const [searchSource, setSearchSource] = useState<"igdb" | "steam">("igdb");
   const [results, setResults] = useState<SearchResult[]>([]);
@@ -248,15 +250,24 @@ setCompletionPercentage("");
   }
 
   function handleClose() {
+    gameRequest.current?.abort();
     resetFormToSavedGame();
     setOpen(false);
   }
   const handleOpen = useCallback(async () => {
+    gameRequest.current?.abort();
+    const request = new AbortController();
+    gameRequest.current = request;
+    setLoadingGame(true);
     setOpen(true);
 
     try {
-      const response = await fetch(`/api/admin/games/${game.id}`);
+      const response = await fetch(`/api/admin/games/${game.id}`, {
+        signal: request.signal,
+      });
       const data = await response.json();
+      if (request.signal.aborted) return;
+      if (!response.ok) throw new Error(data.error || "Failed to load game");
       if (data.game) {
         applyGameFields(data.game);
       }
@@ -270,7 +281,14 @@ setCompletionPercentage("");
 setTotalAwards(String(achievements.total_awards || ""));
 setCompletionPercentage(String(achievements.completion_percentage || ""));
     } catch (error) {
-      console.error("Failed to load achievements:", error);
+      if (!request.signal.aborted) {
+        console.error("Failed to load game:", error);
+      }
+    } finally {
+      if (gameRequest.current === request) {
+        gameRequest.current = null;
+        setLoadingGame(false);
+      }
     }
   }, [game.id]);
     useEffect(() => {
@@ -539,6 +557,8 @@ if (!onGameUpdated) {
               </button>
             </div>
 
+            {loadingGame && <p role="status" className="text-zinc-400">Loading game…</p>}
+            <div hidden={loadingGame}>
             <div className="mb-6 rounded-2xl border border-zinc-800 bg-zinc-900 p-4">
               <div className="flex flex-col gap-3 sm:flex-row">
                 <select
@@ -647,10 +667,11 @@ if (!onGameUpdated) {
 
             <form onSubmit={updateGame} className="grid grid-cols-1 gap-4 md:grid-cols-2">
               <div className="grid grid-cols-1 gap-3 md:col-span-2 md:grid-cols-2">
-                <label className="text-sm font-bold text-zinc-300">
+                <label className="flex min-w-0 flex-col text-sm font-bold text-zinc-300">
                   IGDB ID
                   <input
                     type="number"
+                    min={1}
                     inputMode="numeric"
                     value={igdbId ?? ""}
                     onChange={(e) => {
@@ -658,23 +679,22 @@ if (!onGameUpdated) {
                       setIgdbSlug(null);
                     }}
                     placeholder="Enter IGDB ID"
-                    className="mt-2 w-full rounded-xl border border-zinc-700 bg-black px-4 py-3 font-normal text-white"
+                    className="mt-2 w-full min-w-0 rounded-xl border border-zinc-700 bg-black px-4 py-3 font-normal text-white"
                   />
                 </label>
 
-                <label className="text-sm font-bold text-zinc-300">
+                <label className="flex min-w-0 flex-col text-sm font-bold text-zinc-300">
                   Steam App ID
                   <input
                     type="number"
+                    min={1}
                     inputMode="numeric"
                     value={steamAppId ?? ""}
                     onChange={(e) =>
-                      setSteamAppId(
-                        e.target.value === "" ? null : Number(e.target.value)
-                      )
+                      setSteamAppId(e.target.value === "" ? null : Number(e.target.value))
                     }
                     placeholder="Enter Steam App ID"
-                    className="mt-2 w-full rounded-xl border border-zinc-700 bg-black px-4 py-3 font-normal text-white"
+                    className="mt-2 w-full min-w-0 rounded-xl border border-zinc-700 bg-black px-4 py-3 font-normal text-white"
                   />
                 </label>
               </div>
@@ -1009,6 +1029,7 @@ onChange={(e) => {
 
               {message && <p className="text-zinc-400 md:col-span-2">{message}</p>}
             </form>
+            </div>
           </div>
         </div>
       )}

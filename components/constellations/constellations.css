@@ -4,7 +4,7 @@
   background:
     radial-gradient(ellipse at 60% 30%, #14213a70, transparent 60%),
     radial-gradient(ellipse at 15% 70%, #27204340, transparent 50%), #070b13;
-  padding: 28px 28px 0;
+  padding: 28px;
 }
 .constellations-shell {
   max-width: 1800px;
@@ -17,40 +17,10 @@
   align-items: center;
   padding: 38px 0 25px;
 }
-.eyebrow {
-  font-size: 10px;
-  font-weight: 800;
-  letter-spacing: 2.5px;
-  color: #7b9aa9;
-  margin-bottom: 12px;
-}
 .constellations-header h1 {
   font-size: clamp(28px, 3vw, 46px);
   font-weight: 800;
   letter-spacing: -1.5px;
-}
-.constellations-header h1 span {
-  color: #67e8f9;
-  margin-left: 18px;
-  font-size: 30px;
-}
-.constellations-header > div > p:last-child {
-  color: #8795ac;
-  font-size: 14px;
-  margin-top: 10px;
-}
-.header-actions {
-  display: flex;
-  gap: 10px;
-  align-items: center;
-  flex-wrap: wrap;
-}
-.header-actions > span {
-  width: 100%;
-  text-align: right;
-  font-size: 11px;
-  color: #8594a8;
-  letter-spacing: 1px;
 }
 .constellations-page button:where(:not(.app-navigation *)),
 .route-modal button {
@@ -84,8 +54,7 @@
 .constellations-page input:where(:not(.app-navigation *)),
 .route-modal input,
 .route-modal select,
-.route-modal textarea,
-.game-details select {
+.route-modal textarea {
   background: #0a1220;
   border: 1px solid #ffffff20;
   border-radius: 9px;
@@ -99,83 +68,11 @@
   outline: 2px solid #67e8f9;
   outline-offset: 4px;
 }
-.constellations-tools {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-  border-bottom: 1px solid #ffffff12;
-  padding-bottom: 20px;
-}
-.constellations-tools input {
-  width: 340px;
-}
-.state-legend {
-  display: flex;
-  gap: 20px;
-  font-size: 10px;
-  color: #8899ae;
-}
-.state-legend span:first-child {
-  color: #edf4ff;
-}
-.state-legend span:nth-child(2) {
-  color: #67e8f9;
-}
-.state-legend span:nth-child(3) {
-  color: #e9be70;
-}
 .save-message {
   height: 25px;
   margin: 6px 0;
   font-size: 12px;
   color: #67e8f9;
-}
-.atlas-layout {
-  display: grid;
-  grid-template-columns: 185px minmax(0, 1fr);
-  gap: 24px;
-  align-items: start;
-}
-.atlas-layout.with-details {
-  grid-template-columns: 185px minmax(0, 1fr) 280px;
-}
-.routes-sidebar {
-  position: sticky;
-  top: 20px;
-  padding-top: 15px;
-}
-.routes-sidebar button {
-  display: flex;
-  width: 100%;
-  align-items: center;
-  justify-content: space-between;
-  background: transparent;
-  border-color: transparent;
-  margin-bottom: 7px;
-  text-align: left;
-  padding: 12px 10px;
-}
-.routes-sidebar button[aria-pressed="true"] {
-  background: #67e8f912;
-  border-color: #67e8f930;
-  color: #a5f3fc;
-}
-.routes-sidebar button > span:last-child {
-  font-size: 10px;
-  color: #8293a9;
-}
-.routes-sidebar i {
-  font-style: normal;
-  margin-right: 6px;
-}
-.sidebar-note {
-  border-top: 1px solid #ffffff12;
-  margin-top: 35px;
-  padding-top: 20px;
-  font-size: 11px;
-  line-height: 1.9;
-  color: #63758b;
 }
 .routes-area {
   min-width: 0;
@@ -232,51 +129,10 @@
   max-width: 500px;
 }
 .route-actions {
-  position: relative;
-  align-self: center;
-}
-.route-action-trigger {
-  width: 32px;
-  height: 32px;
-  display: grid;
-  place-items: center;
-  border-radius: 50%;
-  background: #0009;
-  color: #d4d4d8;
-  cursor: pointer;
-  list-style: none;
-  opacity: 0.7;
-  transition: opacity .2s, color .2s;
-}
-.route-action-trigger::-webkit-details-marker { display: none; }
-.route-action-trigger > span { display: flex; flex-direction: column; gap: 2px; }
-.route-action-trigger i { width: 4px; height: 4px; border-radius: 50%; background: currentColor; }
-.route-action-trigger:hover,
-.route-actions[open] .route-action-trigger { color: #67e8f9; opacity: 1; }
-.route-action-menu {
-  position: absolute;
-  right: 0;
-  top: 40px;
-  width: 144px;
-  padding: 4px;
-  border: 1px solid #27272a;
-  border-radius: 16px;
-  background: #09090bf2;
-  box-shadow: 0 12px 30px #0008;
-  backdrop-filter: blur(8px);
-}
-.route-action-menu button {
-  display: block;
-  width: 100%;
-  text-align: left;
-  border: 0;
-  background: transparent;
-}
-@media (hover: hover) and (pointer: fine) {
-  .route-action-trigger { opacity: 0; }
-  .constellation-route:hover .route-action-trigger,
-  .route-action-trigger:focus-visible,
-  .route-actions[open] .route-action-trigger { opacity: 0.7; }
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: flex-end;
 }
 .constellation-scroll {
   overflow-x: auto;
@@ -503,11 +359,6 @@
 .state-completed .star-cover {
   box-shadow: 0 0 18px #f5c45155, 0 8px 18px #0006;
 }
-.constellations-page .star-node.selected .star-cover {
-  outline: 1px solid color-mix(in srgb, var(--state-color) 75%, transparent);
-  outline-offset: 3px;
-  border-color: var(--state-color);
-}
 .route-continuation {
   position: absolute;
   left: 15px;
@@ -535,135 +386,8 @@
   font-size: 12px;
   margin: 10px 0 22px;
 }
-.game-details {
-  border: 1px solid #ffffff18;
-  border-radius: 18px;
-  background: #101827;
-  padding: 18px;
-  position: sticky;
-  top: 20px;
-  max-height: calc(100vh - 40px);
-  overflow: auto;
-}
-.game-details header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  font-size: 8px;
-  letter-spacing: 1.4px;
-  color: #7e90a7;
-  margin-bottom: 18px;
-}
-.game-details header button {
-  padding: 2px 8px;
-}
-.details-cover {
-  position: relative;
-  height: 220px;
-  border-radius: 12px;
-  overflow: hidden;
-  margin-bottom: 20px;
-}
-.game-details h2 {
-  font-size: 23px;
-  line-height: 1.2;
-  font-weight: 750;
-}
-.details-state {
-  font-size: 9px;
-  letter-spacing: 1.6px;
-  color: #67e8f9;
-  margin: 12px 0 18px;
-}
-.game-details dl {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 12px;
-  font-size: 12px;
-}
-.game-details dt {
-  font-size: 9px;
-  color: #8294ac;
-  margin-bottom: 4px;
-}
-.details-tags {
-  display: flex;
-  gap: 5px;
-  flex-wrap: wrap;
-  margin: 15px 0;
-}
-.details-tags span {
-  font-size: 9px;
-  padding: 4px 7px;
-  background: #ffffff08;
-  border-radius: 5px;
-}
-.details-link {
-  font-size: 12px;
-  color: #a5f3fc;
-  display: block;
-  margin-bottom: 20px;
-}
-.details-controls {
-  display: grid;
-  gap: 8px;
-  border-top: 1px solid #ffffff12;
-  padding: 16px 0;
-}
-.details-controls label {
-  font-size: 11px;
-  color: #879ab1;
-}
-.details-controls select {
-  display: block;
-  width: 100%;
-  margin-top: 5px;
-}
-.details-controls > div {
-  display: flex;
-  gap: 8px;
-}
-.details-controls > div button {
-  flex: 1;
-  padding: 8px 3px;
-}
-.constellations-page .danger,
-.route-modal .danger {
+.constellations-page .danger {
   color: #fda4af;
-}
-.game-details h3 {
-  font-size: 13px;
-  font-weight: 700;
-  margin: 15px 0;
-}
-.details-order button {
-  display: flex;
-  gap: 12px;
-  width: 100%;
-  text-align: left;
-  background: transparent;
-  border: 0;
-  padding: 10px 6px;
-}
-.details-order button[aria-current] {
-  background: #67e8f90c;
-}
-.details-order small {
-  display: block;
-  font-size: 8px;
-  color: #67e8f9;
-  margin-top: 5px;
-}
-.atlas-footer {
-  padding: 40px 0;
-  text-align: center;
-  font-size: 9px;
-  letter-spacing: 2.5px;
-  color: #4b607a;
-}
-.atlas-footer span {
-  margin: 0 20px;
-  color: #7194ac;
 }
 .route-error {
   background: #f43f5e12;
@@ -825,78 +549,16 @@
     height: 144px;
   }
 }
-@media (max-width: 1200px) {
-  .atlas-layout.with-details {
-    grid-template-columns: 150px minmax(0, 1fr);
-  }
-  .game-details {
-    grid-column: 2;
-    position: relative;
-    top: 0;
-    max-height: none;
-  }
-  .atlas-layout {
-    grid-template-columns: 150px minmax(0, 1fr);
-  }
-  .details-cover {
-    height: 250px;
-    max-width: 200px;
-  }
-  .header-actions {
-    max-width: 240px;
-  }
-}
 @media (max-width: 700px) {
   .constellations-page {
-    padding: 16px 14px 0;
+    padding: 16px 14px 24px;
   }
   .constellations-header {
-    display: block;
+    flex-wrap: wrap;
+    gap: 12px;
     padding-top: 22px;
   }
-  .header-actions {
-    margin-top: 22px;
-    max-width: none;
-  }
-  .header-actions > span {
-    text-align: left;
-  }
-  .constellations-tools {
-    display: block;
-  }
-  .constellations-tools input {
-    width: 100%;
-  }
-  .state-legend {
-    margin-top: 15px;
-    gap: 12px;
-  }
-  .atlas-layout,
-  .atlas-layout.with-details {
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-  }
-  .routes-sidebar {
-    position: static;
-    width: 100%;
-    display: flex;
-    overflow: auto;
-    gap: 6px;
-    padding: 0;
-  }
-  .routes-sidebar > .eyebrow,
-  .sidebar-note {
-    display: none;
-  }
-  .routes-sidebar button {
-    width: auto;
-    white-space: nowrap;
-    gap: 12px;
-    flex-shrink: 0;
-  }
-  .routes-area,
-  .game-details {
+  .routes-area {
     width: 100%;
   }
   .constellation-route > header {
@@ -975,17 +637,6 @@
   .route-continuation {
     position: static;
   }
-  .game-details {
-    position: static;
-    max-height: none;
-  }
-  .atlas-footer {
-    font-size: 8px;
-    letter-spacing: 1px;
-  }
-  .atlas-footer span {
-    margin: 0 8px;
-  }
 }
 @media (prefers-reduced-motion: reduce) {
   .constellations-page *,
@@ -1022,26 +673,8 @@
   .star-status { left: 119px; }
   .state-current .star-status { left: 129px; }
 }
-
-.sortable-route { min-width: 0; }
-.sortable-route.dragging { position: relative; z-index: 30; opacity: 0.8; }
-.route-drag-handle { cursor: grab; touch-action: none; flex-shrink: 0; border: 0 !important; background: transparent !important; color: #718096; padding: 4px !important; font-size: 22px; }
-.route-drag-handle:hover, .route-drag-handle:focus-visible { color: #67e8f9; }
-.route-drag-handle:active { cursor: grabbing; }
-.sortable-game.can-drag .star-node { cursor: grab; touch-action: none; }
-.sortable-game.dragging { position: relative; z-index: 20; }
-.sortable-game.dragging .star-node { cursor: grabbing; }
-.star-slot:has(.sortable-game.dragging) { z-index: 20; }
 .connection-blended .connection-stroke { opacity: 1; stroke-width: 1.6; }
 .connection-blended .connection-glow { opacity: 0.4; animation: none; }
 
 .constellation-route { position: relative; }
-.constellation-route.drop-allowed, .routes-sidebar button.drop-allowed { outline: 2px solid #67e8f9; outline-offset: 2px; }
-.constellation-route.drop-blocked, .routes-sidebar button.drop-blocked { outline: 2px solid #fb7185; outline-offset: 2px; }
-.route-drop-hint { position: absolute; top: 5px; left: 50%; transform: translateX(-50%); z-index: 35; margin: 0; padding: 5px 9px; border-radius: 6px; background: #101e32; color: #a5f3fc; font-size: 10px; white-space: nowrap; pointer-events: none; }
-.drop-blocked .route-drop-hint { color: #fda4af; }
-.star-slot.drop-before::before { content: ""; position: absolute; left: 0; right: 0; top: -12px; border-top: 2px solid #67e8f9; pointer-events: none; }
-.sortable-game.dragging { opacity: 0.25; }
-.constellation-drag-preview { padding: 12px; border-radius: 12px; background: #101e32f2; box-shadow: 0 12px 40px #0008; pointer-events: none; }
-.constellation-drag-preview .star-node { cursor: grabbing; }
 

@@ -1,39 +1,17 @@
 "use client";
-import { useEffect, useId, useRef, useState, type CSSProperties, type ReactNode, type ComponentProps } from "react";
-import { useDroppable } from "@dnd-kit/core";
-import { SortableContext, useSortable, verticalListSortingStrategy } from "@dnd-kit/sortable";
-import { CSS } from "@dnd-kit/utilities";
+import Link from "next/link";
+import { useId, useState, type CSSProperties } from "react";
 import SafeImage from "@/components/SafeImage";
 import { getBestCover } from "@/lib/gameMappers";
 import {
   verticalConstellationSlots,
   displayState,
   getConnectionState,
-  routeGameDragId,
   type PlayRoute,
   type RouteGame,
 } from "@/lib/constellations";
 
 type VisualState = ReturnType<typeof displayState>;
-function RouteActions({ name, disabled, onAdd, onEdit }: { name: string; disabled: boolean; onAdd: () => void; onEdit: () => void }) {
-  const ref = useRef<HTMLDetailsElement>(null);
-  useEffect(() => {
-    function outside(event: PointerEvent) {
-      if (ref.current && event.target instanceof Node && !ref.current.contains(event.target)) ref.current.open = false;
-    }
-    document.addEventListener("pointerdown", outside);
-    return () => document.removeEventListener("pointerdown", outside);
-  }, []);
-  function run(action: () => void) { if (ref.current) ref.current.open = false; action(); }
-  return <details ref={ref} className="route-actions" onBlur={event => {
-    if (event.relatedTarget instanceof Node && !event.currentTarget.contains(event.relatedTarget)) event.currentTarget.open = false;
-  }} onKeyDown={event => {
-    if (event.key === "Escape" && ref.current?.open) { ref.current.open = false; ref.current.querySelector("summary")?.focus(); }
-  }}>
-    <summary className="route-action-trigger" aria-label={`Actions for ${name}`}><span aria-hidden="true"><i /><i /><i /></span></summary>
-    <div className="route-action-menu"><button disabled={disabled} onClick={() => run(onAdd)}>+ Add Games</button><button disabled={disabled} onClick={() => run(onEdit)}>Edit</button></div>
-  </details>;
-}
 function connectionColor(state: VisualState) {
   return state === "current" ? "#f4f7ff" : state === "completed" ? "#f5c451" : stateColor(state);
 }
@@ -43,61 +21,32 @@ function stateColor(state: VisualState) {
   return "var(--route-color)";
 }
 
-export function ConstellationGameNode({
-  entry,
-  index,
-  state,
-  selected,
-  onSelect,
-  onHover,
-  dragProps,
-}: {
+function ConstellationGameNode({ entry, index, state, onHover }: {
   entry: RouteGame;
   index: number;
   state: VisualState;
-  selected: boolean;
-  onSelect: () => void;
   onHover: (index: number | null) => void;
-  dragProps?: ComponentProps<"button">;
 }) {
   const cover = getBestCover(entry.game);
   return (
-    <button
-      {...dragProps}
-      className={`star-node state-${state} ${selected ? "selected" : ""}`}
-      onClick={onSelect}
+    <Link
+      href={`/game/${entry.game_id}`}
+      className={`star-node state-${state}`}
       onMouseEnter={() => onHover(index)}
       onMouseLeave={() => onHover(null)}
       onFocus={() => onHover(index)}
       onBlur={() => onHover(null)}
-      aria-label={`${entry.game.title}, ${state}`}
-      aria-pressed={selected}
-      title={entry.game.title || undefined}
+      aria-label={entry.game.title ?? `Game ${entry.game_id}`}
     >
       <span className="star-cover">
-        {cover ? (
-          <SafeImage
-            src={cover}
-            alt=""
-            fill
-            sizes="110px"
-            className="object-cover"
-          />
-        ) : (
-          <span>✦</span>
-        )}
-        {state === "completed" && <span className="star-completed" aria-label="Completed">✓</span>}
+        {cover ? <SafeImage src={cover} alt="" fill sizes="110px" className="object-cover" /> : <span>✦</span>}
+        {state === "completed" && <span className="star-completed" aria-hidden="true">✓</span>}
       </span>
       <span className="star-title">{entry.game.title}</span>
-    </button>
+    </Link>
   );
 }
-function SortableGameNode({enabled, routeId, ...props}: ComponentProps<typeof ConstellationGameNode> & {enabled: boolean; routeId: string}) {
-  const {setNodeRef, setActivatorNodeRef, attributes, listeners, transform, transition, isDragging} = useSortable({id: routeGameDragId(routeId, props.entry.game_id), data: {kind: "game", routeId, gameId: props.entry.game_id}, disabled: !enabled});
-  return <div ref={setNodeRef} className={`sortable-game ${enabled ? "can-drag" : ""} ${isDragging ? "dragging" : ""}`} style={{transform: CSS.Transform.toString(transform), transition}}>
-    <ConstellationGameNode {...props} dragProps={enabled ? {...attributes, ...listeners, ref: setActivatorNodeRef} : undefined} />
-  </div>;
-}
+
 export function ConstellationConnections({
   states,
   active,
@@ -232,66 +181,39 @@ export function ConstellationConnections({
     </svg>
   );
 }
-export default function ConstellationRoute({
-  route,
-  selected,
-  isAdmin,
-  disabled,
-  onSelect,
-  onEdit,
-  onAdd,
-  dragHandle,
-  dropState,
-  dropBeforeGameId,
-}: {
+export default function ConstellationRoute({ route, isAdmin, disabled, onEdit, onAdd }: {
   route: PlayRoute;
-  selected: number | undefined;
   isAdmin: boolean;
   disabled: boolean;
-  onSelect: (id: number) => void;
   onEdit: () => void;
   onAdd: () => void;
-  dragHandle?: ReactNode;
-  dropState?: "allowed" | "blocked";
-  dropBeforeGameId?: number;
 }) {
   const [active, setActive] = useState<number | null>(null);
-  const {setNodeRef} = useDroppable({id: `route-drop:${route.id}`, data: {kind: "route-target", routeId: route.id, keyboardTarget: !route.games.length}, disabled: !isAdmin || disabled});
   const pages = Math.max(1, Math.ceil(route.games.length / 6));
   return (
     <section
-      ref={setNodeRef}
-      className={`constellation-route ${dropState ? `drop-${dropState}` : ""}`}
+      className="constellation-route"
       style={{ "--route-color": route.accent } as CSSProperties}
       aria-label={route.name}
     >
       <header>
-        {dragHandle}
         <div className="route-heading">
           <span className="route-symbol">{route.icon}</span>
           <div>
             <h2>{route.name}</h2>
-            <p>
-              {route.games.length} games ·{" "}
-              {route.games.filter((g) => g.status === "completed").length}{" "}
-              completed
-            </p>
             {route.description && <p>{route.description}</p>}
           </div>
         </div>
         {isAdmin && (
-          <RouteActions name={route.name} disabled={disabled} onAdd={onAdd} onEdit={onEdit} />
+          <div className="route-actions">
+            <button type="button" disabled={disabled} onClick={onAdd} aria-label={`Add games to ${route.name}`}>+ Add Games</button>
+            <button type="button" disabled={disabled} onClick={onEdit} aria-label={`Edit ${route.name}`}>Edit</button>
+          </div>
         )}
       </header>
-      {dropState && <p className="route-drop-hint">{dropState === "blocked" ? "Cannot move here" : dropBeforeGameId ? "Drop to insert here" : "Drop to add at the end"}</p>}
       {!route.games.length ? (
-        <div className="route-empty">
-          <span>✧</span>
-          <h3>An adventure waiting to be charted</h3>
-          <p>Add games from your library to connect your first stars.</p>
-        </div>
+        <p className="route-empty">No games yet.</p>
       ) : (
-        <SortableContext items={route.games.map(g => routeGameDragId(route.id, g.game_id))} strategy={verticalListSortingStrategy}>
         <div className="constellation-scroll">
           <div
             className="constellation-track"
@@ -320,7 +242,7 @@ export default function ConstellationRoute({
                   />
                   {batch.map((entry, i) => (
                     <div
-                      className={`star-slot ${dropBeforeGameId === entry.game_id && dropState === "allowed" ? "drop-before" : ""}`}
+                      className="star-slot"
                       key={entry.game_id}
                       style={
                         {
@@ -332,14 +254,10 @@ export default function ConstellationRoute({
                         } as CSSProperties
                       }
                     >
-                      <SortableGameNode
-                        enabled={isAdmin && !disabled}
-                        routeId={route.id}
+                      <ConstellationGameNode
                         entry={entry}
                         index={page * 6 + i}
                         state={displayState(route.games, page * 6 + i)}
-                        selected={selected === entry.game_id}
-                        onSelect={() => onSelect(entry.game_id)}
                         onHover={setActive}
                       />
                     </div>
@@ -349,7 +267,6 @@ export default function ConstellationRoute({
             })}
           </div>
         </div>
-        </SortableContext>
       )}
     </section>
   );

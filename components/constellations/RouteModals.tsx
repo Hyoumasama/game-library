@@ -146,7 +146,6 @@ export function EditRouteModal({
   error,
   onClose,
   onSave,
-  onDelete,
 }: {
   route?: PlayRoute;
   busy: boolean;
@@ -155,14 +154,12 @@ export function EditRouteModal({
   onSave: (
     data: Pick<PlayRoute, "name" | "icon" | "accent" | "description" | "games">,
   ) => Promise<boolean>;
-  onDelete?: () => Promise<boolean>;
 }) {
   const [name, setName] = useState(route?.name || "");
   const [icon, setIcon] = useState(route?.icon || "✦");
   const [accent, setAccent] = useState(route?.accent || "#67e8f9");
   const [description, setDescription] = useState(route?.description || "");
   const [games, setGames] = useState(route?.games || []);
-  const [confirm, setConfirm] = useState(false);
   const sensors = useSensors(
     useSensor(PointerSensor, { activationConstraint: { distance: 8 } }),
     useSensor(KeyboardSensor, {
@@ -276,19 +273,6 @@ export function EditRouteModal({
           </>
         )}
         <footer>
-          {onDelete && (
-            <button
-              type="button"
-              className="danger"
-              disabled={busy}
-              onClick={async () => {
-                if (!confirm) setConfirm(true);
-                else if (await onDelete()) onClose();
-              }}
-            >
-              {confirm ? "Confirm delete route" : "Delete Route"}
-            </button>
-          )}
           <button
             type="submit"
             className="primary"
