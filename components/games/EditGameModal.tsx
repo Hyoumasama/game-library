@@ -103,7 +103,9 @@ export default function EditGameModal({
 
   const [open, setOpen] = useState(false);
   const [loadingGame, setLoadingGame] = useState(false);
+  const [loadError, setLoadError] = useState("");
   const gameRequest = useRef<AbortController | null>(null);
+  const editedFields = useRef(new Set<(value: never) => void>());
   const [query, setQuery] = useState("");
   const [searchSource, setSearchSource] = useState<"igdb" | "steam">("igdb");
   const [results, setResults] = useState<SearchResult[]>([]);
@@ -184,60 +186,58 @@ const [dateStarted, setDateStarted] = useState(
     platforms: [] as string[],
     hardware: [] as string[],
   });
-  function applyGameFields(savedGame: EditableGame) {
-    setTitle(savedGame.Title || savedGame.title || "");
-    setRelease(toDateInput(savedGame.Release || savedGame.release || ""));
-    setStatus(savedGame.Status || savedGame.status || "Unplayed");
-    setScore(savedGame.Score || savedGame.score || "");
-    setHltb(toHltbValue(savedGame));
-    setHoursPlayed(savedGame["Hours Played"] || savedGame.hours_played || "");
-    setPrice(savedGame.Price || savedGame.price || "");
-    setStore(savedGame.Store || savedGame.store || "");
-    setPlatform(savedGame.Platform || savedGame.platform || "");
-    setHardware(savedGame["Hardware (1)"] || savedGame.hardware || "");
-
-    setCoverUrl(savedGame.Cover || savedGame.cover_url || savedGame.coverUrl || "");
-    setHeroUrl(savedGame.hero_url || savedGame.heroUrl || "");
-    setWideCoverUrl(savedGame.wide_cover_url || savedGame.wideCoverUrl || "");
-    setSteamVerticalCover(
-      savedGame.steam_vertical_cover || savedGame.steamVerticalCover || ""
-    );
-
-    setSummary(savedGame.summary || "");
-    setGenre(formatGenres(savedGame.genres));
-    setSelectedCompanySource(null);
-    setDeveloper(savedGame.developer || "");
-    setPublisher(savedGame.publisher || "");
-    setScreenshots(savedGame.screenshots || "");
-
-    setIgdbId(savedGame.igdb_id || savedGame.igdbId || null);
-    setIgdbSlug(savedGame.igdb_slug || savedGame.igdbSlug || null);
-    setSteamAppId(
-      savedGame.steam_appid ||
-        savedGame.steam_app_id ||
-        savedGame.steamAppId ||
-        null
-    );
-    setDateStarted(toDateInput(savedGame.date_started || savedGame.dateStarted || ""));
-    setDateOfPurchase(
-      toDateInput(savedGame["Date of Purchase"] || savedGame.date_of_purchase || "")
-    );
-    setCompletionLastPlayed(
-      toDateInput(
-        savedGame["Completion Last Played"] ||
-          savedGame.completion_last_played ||
-          ""
-      )
-    );
+  // The saved values can arrive after the user starts editing.
+  function editField<T>(setter: (value: T) => void, value: T) {
+    editedFields.current.add(setter);
+    setter(value);
   }
 
-    function resetFormToSavedGame() {
+  function loadField<T>(setter: (value: T) => void, value: T) {
+    if (!editedFields.current.has(setter)) setter(value);
+  }
+
+  function applyGameFields(savedGame: EditableGame) {
+    loadField(setTitle, savedGame.Title || savedGame.title || "");
+    loadField(setRelease, toDateInput(savedGame.Release || savedGame.release || ""));
+    loadField(setStatus, savedGame.Status || savedGame.status || "Unplayed");
+    loadField(setScore, savedGame.Score || savedGame.score || "");
+    loadField(setHltb, toHltbValue(savedGame));
+    loadField(setHoursPlayed, savedGame["Hours Played"] || savedGame.hours_played || "");
+    loadField(setPrice, savedGame.Price || savedGame.price || "");
+    loadField(setStore, savedGame.Store || savedGame.store || "");
+    loadField(setPlatform, savedGame.Platform || savedGame.platform || "");
+    loadField(setHardware, savedGame["Hardware (1)"] || savedGame.hardware || "");
+
+    loadField(setCoverUrl, savedGame.Cover || savedGame.cover_url || savedGame.coverUrl || "");
+    loadField(setHeroUrl, savedGame.hero_url || savedGame.heroUrl || "");
+    loadField(setWideCoverUrl, savedGame.wide_cover_url || savedGame.wideCoverUrl || "");
+    loadField(setSteamVerticalCover, savedGame.steam_vertical_cover || savedGame.steamVerticalCover || "");
+
+    loadField(setSummary, savedGame.summary || "");
+    loadField(setGenre, formatGenres(savedGame.genres));
+    loadField(setDeveloper, savedGame.developer || "");
+    loadField(setPublisher, savedGame.publisher || "");
+    loadField(setScreenshots, savedGame.screenshots || "");
+
+    loadField(setIgdbId, savedGame.igdb_id || savedGame.igdbId || null);
+    loadField(setIgdbSlug, savedGame.igdb_slug || savedGame.igdbSlug || null);
+    loadField(setSteamAppId, savedGame.steam_appid || savedGame.steam_app_id || savedGame.steamAppId || null);
+    loadField(setDateStarted, toDateInput(savedGame.date_started || savedGame.dateStarted || ""));
+    loadField(setDateOfPurchase, toDateInput(savedGame["Date of Purchase"] || savedGame.date_of_purchase || ""));
+    loadField(setCompletionLastPlayed, toDateInput(
+      savedGame["Completion Last Played"] || savedGame.completion_last_played || ""
+    ));
+  }
+
+  function resetFormToSavedGame() {
     setQuery("");
     setResults([]);
     setOwnedGames([]);
     setMessage("");
 
+    editedFields.current.clear();
     applyGameFields(game);
+    setSelectedCompanySource(null);
     setWideCoverOptions([]);
     setSteamVerticalCoverOptions([]);
     setBronze("");
@@ -258,6 +258,7 @@ setCompletionPercentage("");
     gameRequest.current?.abort();
     const request = new AbortController();
     gameRequest.current = request;
+    setLoadError("");
     setLoadingGame(true);
     setOpen(true);
 
@@ -267,22 +268,21 @@ setCompletionPercentage("");
       });
       const data = await response.json();
       if (request.signal.aborted) return;
-      if (!response.ok) throw new Error(data.error || "Failed to load game");
-      if (data.game) {
-        applyGameFields(data.game);
-      }
+      if (!response.ok || !data.game) throw new Error(data.error || "Failed to load game");
+      applyGameFields(data.game);
       const achievements = data.achievements || {};
 
-      setBronze(String(achievements.bronze || ""));
-      setSilver(String(achievements.silver || ""));
-      setGold(String(achievements.gold || ""));
-      setPlatinum(Number(achievements.platinum || 0) === 1);
-      setEarnedAwards(String(achievements.earned_awards || ""));
-setTotalAwards(String(achievements.total_awards || ""));
-setCompletionPercentage(String(achievements.completion_percentage || ""));
+      loadField(setBronze, String(achievements.bronze || ""));
+      loadField(setSilver, String(achievements.silver || ""));
+      loadField(setGold, String(achievements.gold || ""));
+      loadField(setPlatinum, Number(achievements.platinum || 0) === 1);
+      loadField(setEarnedAwards, String(achievements.earned_awards || ""));
+      loadField(setTotalAwards, String(achievements.total_awards || ""));
+      loadField(setCompletionPercentage, String(achievements.completion_percentage || ""));
     } catch (error) {
       if (!request.signal.aborted) {
         console.error("Failed to load game:", error);
+        setLoadError("Couldn’t load the saved game.");
       }
     } finally {
       if (gameRequest.current === request) {
@@ -366,14 +366,14 @@ setCompletionPercentage(String(achievements.completion_percentage || ""));
 
   async function selectGame(selected: SearchResult) {
     setSelectedCompanySource(selected);
-    setTitle(selected.title);
-    setRelease(selected.releaseDate || "");
+    editField(setTitle, selected.title);
+    editField(setRelease, selected.releaseDate || "");
 
-    setCoverUrl(selected.coverUrl || "");
-    setHeroUrl(selected.heroUrl || "");
-        setSummary(selected.summary || "");
+    editField(setCoverUrl, selected.coverUrl || "");
+    editField(setHeroUrl, selected.heroUrl || "");
+    editField(setSummary, selected.summary || "");
     // Re-matching a game must not drop a manually set Adult genre.
-    setGenre((current) =>
+    editField(setGenre, (current) =>
       formatGenres(
         withAdultGenre(
           selected.genres || [],
@@ -381,8 +381,8 @@ setCompletionPercentage(String(achievements.completion_percentage || ""));
         )
       )
     );
-    setDeveloper(selected.developer || "");
-    setPublisher(selected.publisher || "");
+    editField(setDeveloper, selected.developer || "");
+    editField(setPublisher, selected.publisher || "");
     // Adult games take screenshots from Steam only. An IGDB match that
     // doesn't flag the game as adult would bring IGDB screenshots, so a
     // manually marked adult game keeps its current ones instead.
@@ -392,11 +392,11 @@ setCompletionPercentage(String(achievements.completion_percentage || ""));
       !hasAdultGenre(selected.genres);
 
     if (!keepsAdultScreenshots) {
-      setScreenshots(selected.screenshots || "");
+      editField(setScreenshots, selected.screenshots || "");
     }
-    setIgdbId(selected.igdbId || null);
-    setIgdbSlug(selected.igdbSlug || null);
-    setSteamAppId(selected.steamAppId || null);
+    editField(setIgdbId, selected.igdbId || null);
+    editField(setIgdbSlug, selected.igdbSlug || null);
+    editField(setSteamAppId, selected.steamAppId || null);
     setResults([]);
 
     try {
@@ -445,14 +445,14 @@ setCompletionPercentage(String(achievements.completion_percentage || ""));
 
       const steamGridData = await steamGridResponse.json();
 
-      setWideCoverUrl(steamGridData.wideCoverUrl || "");
-      setSteamVerticalCover(steamGridData.steamVerticalCover || "");
+      editField(setWideCoverUrl, steamGridData.wideCoverUrl || "");
+      editField(setSteamVerticalCover, steamGridData.steamVerticalCover || "");
       setWideCoverOptions(steamGridData.wideCoverOptions || []);
       setSteamVerticalCoverOptions(steamGridData.steamVerticalCoverOptions || []);
     } catch (error) {
       console.error("Failed to fetch SteamGridDB covers:", error);
-      setWideCoverUrl("");
-      setSteamVerticalCover("");
+      editField(setWideCoverUrl, "");
+      editField(setSteamVerticalCover, "");
       setWideCoverOptions([]);
       setSteamVerticalCoverOptions([]);
     }
@@ -460,6 +460,7 @@ setCompletionPercentage(String(achievements.completion_percentage || ""));
 
   async function updateGame(event: React.FormEvent) {
     event.preventDefault();
+    if (loadingGame || loadError) return;
     setMessage("Saving...");
 
     const response = await fetch(`/api/admin/games/${game.id}`, {
@@ -517,6 +518,7 @@ setCompletionPercentage(String(achievements.completion_percentage || ""));
       return;
     }
 
+    editedFields.current.clear();
     setMessage("");
 setOpen(false);
 
@@ -557,8 +559,6 @@ if (!onGameUpdated) {
               </button>
             </div>
 
-            {loadingGame && <p role="status" className="text-zinc-400">Loading game…</p>}
-            <div hidden={loadingGame}>
             <div className="mb-6 rounded-2xl border border-zinc-800 bg-zinc-900 p-4">
               <div className="flex flex-col gap-3 sm:flex-row">
                 <select
@@ -675,8 +675,8 @@ if (!onGameUpdated) {
                     inputMode="numeric"
                     value={igdbId ?? ""}
                     onChange={(e) => {
-                      setIgdbId(e.target.value === "" ? null : Number(e.target.value));
-                      setIgdbSlug(null);
+                      editField(setIgdbId, e.target.value === "" ? null : Number(e.target.value));
+                      editField(setIgdbSlug, null);
                     }}
                     placeholder="Enter IGDB ID"
                     className="mt-2 w-full min-w-0 rounded-xl border border-zinc-700 bg-black px-4 py-3 font-normal text-white"
@@ -691,7 +691,7 @@ if (!onGameUpdated) {
                     inputMode="numeric"
                     value={steamAppId ?? ""}
                     onChange={(e) =>
-                      setSteamAppId(e.target.value === "" ? null : Number(e.target.value))
+                      editField(setSteamAppId, e.target.value === "" ? null : Number(e.target.value))
                     }
                     placeholder="Enter Steam App ID"
                     className="mt-2 w-full min-w-0 rounded-xl border border-zinc-700 bg-black px-4 py-3 font-normal text-white"
@@ -699,29 +699,29 @@ if (!onGameUpdated) {
                 </label>
               </div>
 
-              <input value={title} onChange={(e) => setTitle(e.target.value)} placeholder="Title" required className="rounded-xl border border-zinc-700 bg-black px-4 py-3 md:col-span-2" />
+              <input value={title} onChange={(e) => editField(setTitle, e.target.value)} placeholder="Title" required className="rounded-xl border border-zinc-700 bg-black px-4 py-3 md:col-span-2" />
               <input
                 type="date"
                 value={release}
-                onChange={(e) => setRelease(e.target.value)}
+                onChange={(e) => editField(setRelease, e.target.value)}
                 className="rounded-xl border border-zinc-700 bg-black px-4 py-3"
               />
               <input
   type="date"
   value={dateStarted}
-  onChange={(e) => setDateStarted(e.target.value)}
+  onChange={(e) => editField(setDateStarted, e.target.value)}
   className="rounded-xl border border-zinc-700 bg-black px-4 py-3"
 />
               <input
                 type="date"
                 value={dateOfPurchase}
-                onChange={(e) => setDateOfPurchase(e.target.value)}
+                onChange={(e) => editField(setDateOfPurchase, e.target.value)}
                 className="rounded-xl border border-zinc-700 bg-black px-4 py-3"
               />
               <input
                 type="date"
                 value={completionLastPlayed}
-                onChange={(e) => setCompletionLastPlayed(e.target.value)}
+                onChange={(e) => editField(setCompletionLastPlayed, e.target.value)}
                 placeholder=""
                 className="rounded-xl border border-zinc-700 bg-black px-4 py-3"
               />
@@ -729,27 +729,27 @@ if (!onGameUpdated) {
 onChange={(e) => {
   const newStatus = e.target.value;
 
-  setStatus(newStatus);
+  editField(setStatus, newStatus);
 
     if (
     (newStatus === "Playing" || newStatus === "Unplayed") &&
     status === "Wishlist" &&
     !dateOfPurchase
   ) {
-    setDateOfPurchase(new Date().toISOString().slice(0, 10));
+    editField(setDateOfPurchase, new Date().toISOString().slice(0, 10));
   }
 
   if (
     newStatus === "Playing" &&
     !dateStarted
   ) {
-    setDateStarted(new Date().toISOString().slice(0, 10));
+    editField(setDateStarted, new Date().toISOString().slice(0, 10));
   }
   if (
   (newStatus === "Completed" || newStatus === "Dropped") &&
   !completionLastPlayed
 ) {
-  setCompletionLastPlayed(new Date().toISOString().slice(0, 10));
+  editField(setCompletionLastPlayed, new Date().toISOString().slice(0, 10));
 }
 }} className="rounded-xl border border-zinc-700 bg-black px-4 py-3">
                 <option>Completed</option>
@@ -762,16 +762,16 @@ onChange={(e) => {
 
               <MetacriticScoreField
                 value={score}
-                onChange={setScore}
+                onChange={(value) => editField(setScore, value)}
                 title={title}
                 release={release}
                 steamAppId={steamAppId}
               />
-              <input value={hoursPlayed} onChange={(e) => setHoursPlayed(e.target.value)} placeholder="Hours Played" className="rounded-xl border border-zinc-700 bg-black px-4 py-3" />
-              <input value={price} onChange={(e) => setPrice(e.target.value)} placeholder="Price" className="rounded-xl border border-zinc-700 bg-black px-4 py-3" />
+              <input value={hoursPlayed} onChange={(e) => editField(setHoursPlayed, e.target.value)} placeholder="Hours Played" className="rounded-xl border border-zinc-700 bg-black px-4 py-3" />
+              <input value={price} onChange={(e) => editField(setPrice, e.target.value)} placeholder="Price" className="rounded-xl border border-zinc-700 bg-black px-4 py-3" />
               <input
                 value={store}
-                onChange={(e) => setStore(e.target.value)}
+                onChange={(e) => editField(setStore, e.target.value)}
                 list="game-stores"
                 placeholder="Store"
                 className="rounded-xl border border-zinc-700 bg-black px-4 py-3"
@@ -784,7 +784,7 @@ onChange={(e) => {
               </datalist>
               <input
                 value={platform}
-                onChange={(e) => setPlatform(e.target.value)}
+                onChange={(e) => editField(setPlatform, e.target.value)}
                 list="game-platforms"
                 placeholder="Platform"
                 className="rounded-xl border border-zinc-700 bg-black px-4 py-3"
@@ -798,7 +798,7 @@ onChange={(e) => {
 
               <input
                 value={hardware}
-                onChange={(e) => setHardware(e.target.value)}
+                onChange={(e) => editField(setHardware, e.target.value)}
                 list="game-hardware"
                 placeholder="Hardware"
                 className="rounded-xl border border-zinc-700 bg-black px-4 py-3"
@@ -811,13 +811,13 @@ onChange={(e) => {
               </datalist>
               <input
   value={genre}
-  onChange={(e) => setGenre(e.target.value)}
+  onChange={(e) => editField(setGenre, e.target.value)}
   placeholder="Genre"
   className="rounded-xl border border-zinc-700 bg-black px-4 py-3"
 />
               <HltbField
                 value={hltb}
-                onChange={setHltb}
+                onChange={(value) => editField(setHltb, value)}
                 title={title}
                 release={release}
               />
@@ -832,7 +832,7 @@ onChange={(e) => {
                       type="number"
                       min="0"
                       value={bronze}
-                      onChange={(e) => setBronze(e.target.value)}
+                      onChange={(e) => editField(setBronze, e.target.value)}
                       placeholder="Bronze"
                       className="rounded-xl border border-zinc-700 bg-black px-4 py-3"
                     />
@@ -841,7 +841,7 @@ onChange={(e) => {
                       type="number"
                       min="0"
                       value={silver}
-                      onChange={(e) => setSilver(e.target.value)}
+                      onChange={(e) => editField(setSilver, e.target.value)}
                       placeholder="Silver"
                       className="rounded-xl border border-zinc-700 bg-black px-4 py-3"
                     />
@@ -850,7 +850,7 @@ onChange={(e) => {
                       type="number"
                       min="0"
                       value={gold}
-                      onChange={(e) => setGold(e.target.value)}
+                      onChange={(e) => editField(setGold, e.target.value)}
                       placeholder="Gold"
                       className="rounded-xl border border-zinc-700 bg-black px-4 py-3"
                     />
@@ -860,7 +860,7 @@ onChange={(e) => {
   min="0"
   max="1"
   value={platinum ? "1" : "0"}
-  onChange={(e) => setPlatinum(e.target.value === "1")}
+  onChange={(e) => editField(setPlatinum, e.target.value === "1")}
   placeholder="Platinum"
   className="rounded-xl border border-zinc-700 bg-black px-4 py-3"
 />
@@ -870,7 +870,7 @@ onChange={(e) => {
                       min="0"
                       max="100"
                       value={completionPercentage}
-                      onChange={(e) => setCompletionPercentage(e.target.value)}
+                      onChange={(e) => editField(setCompletionPercentage, e.target.value)}
                       placeholder="0%"
                       className="rounded-xl border border-zinc-700 bg-black px-4 py-3"
                     />
@@ -881,7 +881,7 @@ onChange={(e) => {
                       type="number"
                       min="0"
                       value={earnedAwards}
-                      onChange={(e) => setEarnedAwards(e.target.value)}
+                      onChange={(e) => editField(setEarnedAwards, e.target.value)}
                       placeholder="Earned Rewards"
                       className="rounded-xl border border-zinc-700 bg-black px-4 py-3"
                     />
@@ -890,7 +890,7 @@ onChange={(e) => {
                       type="number"
                       min="0"
                       value={totalAwards}
-                      onChange={(e) => setTotalAwards(e.target.value)}
+                      onChange={(e) => editField(setTotalAwards, e.target.value)}
                       placeholder="Total Rewards"
                       className="rounded-xl border border-zinc-700 bg-black px-4 py-3"
                     />
@@ -907,7 +907,7 @@ onChange={(e) => {
 
               <textarea
                 value={summary}
-                onChange={(e) => setSummary(e.target.value)}
+                onChange={(e) => editField(setSummary, e.target.value)}
                 placeholder="Summary"
                 rows={5}
                 className="rounded-xl border border-zinc-700 bg-black px-4 py-3 md:col-span-2"
@@ -935,7 +935,7 @@ onChange={(e) => {
                       <button
                         key={url}
                         type="button"
-                        onClick={() => setSteamVerticalCover(url)}
+                        onClick={() => editField(setSteamVerticalCover, url)}
                         className={`overflow-hidden rounded-lg border ${
                           steamVerticalCover === url ? "border-white" : "border-zinc-700"
                         }`}
@@ -951,7 +951,7 @@ onChange={(e) => {
                 )}
                 <input
                   value={steamVerticalCover}
-                  onChange={(e) => setSteamVerticalCover(e.target.value)}
+                  onChange={(e) => editField(setSteamVerticalCover, e.target.value)}
                   placeholder="Steam Vertical Cover URL"
                   className="mt-4 w-full rounded-xl border border-zinc-700 bg-black px-4 py-3"
                 />
@@ -979,7 +979,7 @@ onChange={(e) => {
                       <button
                         key={url}
                         type="button"
-                        onClick={() => setWideCoverUrl(url)}
+                        onClick={() => editField(setWideCoverUrl, url)}
                         className={`overflow-hidden rounded-lg border ${
                           wideCoverUrl === url ? "border-white" : "border-zinc-700"
                         }`}
@@ -995,7 +995,7 @@ onChange={(e) => {
                 )}
                 <input
                   value={wideCoverUrl}
-                  onChange={(e) => setWideCoverUrl(e.target.value)}
+                  onChange={(e) => editField(setWideCoverUrl, e.target.value)}
                   placeholder="Wide Cover URL"
                   className="mt-4 w-full rounded-xl border border-zinc-700 bg-black px-4 py-3"
                 />
@@ -1004,7 +1004,7 @@ onChange={(e) => {
               <textarea
                 aria-label="Developers (one per line)"
                 value={developer}
-                onChange={(e) => setDeveloper(e.target.value)}
+                onChange={(e) => editField(setDeveloper, e.target.value)}
                 placeholder="Developers (one per line)"
                 className="rounded-xl border border-zinc-700 bg-black px-4 py-3"
               />
@@ -1012,24 +1012,28 @@ onChange={(e) => {
               <textarea
                 aria-label="Publishers (one per line)"
                 value={publisher}
-                onChange={(e) => setPublisher(e.target.value)}
+                onChange={(e) => editField(setPublisher, e.target.value)}
                 placeholder="Publishers (one per line)"
                 className="rounded-xl border border-zinc-700 bg-black px-4 py-3"
               />
 
               <input
                 value={screenshots}
-                onChange={(e) => setScreenshots(e.target.value)}
+                onChange={(e) => editField(setScreenshots, e.target.value)}
                 placeholder="Screenshots URLs separated by comma"
                 className="rounded-xl border border-zinc-700 bg-black px-4 py-3 md:col-span-2"
               />
-              <button type="submit" className="rounded-xl bg-white px-4 py-3 font-bold text-black md:col-span-2">
+              {loadError && (
+                <p role="alert" className="text-red-300 md:col-span-2">
+                  {loadError} <button type="button" onClick={handleOpen} className="underline">Retry</button>
+                </p>
+              )}
+              <button type="submit" disabled={loadingGame || !!loadError} className="rounded-xl bg-white px-4 py-3 font-bold text-black disabled:opacity-50 md:col-span-2">
                 Update Game
               </button>
 
               {message && <p className="text-zinc-400 md:col-span-2">{message}</p>}
             </form>
-            </div>
           </div>
         </div>
       )}
