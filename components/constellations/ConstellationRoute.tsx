@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import { useId, useState, type CSSProperties } from "react";
+import { useEffect, useId, useRef, useState, type CSSProperties } from "react";
 import SafeImage from "@/components/SafeImage";
 import { getBestCover } from "@/lib/gameMappers";
 import {
@@ -181,14 +181,39 @@ export function ConstellationConnections({
     </svg>
   );
 }
-export default function ConstellationRoute({ route, isAdmin, disabled, onEdit, onAdd }: {
+export default function ConstellationRoute({ route, isAdmin, disabled, onEdit, onAdd, onDelete }: {
   route: PlayRoute;
   isAdmin: boolean;
   disabled: boolean;
   onEdit: () => void;
   onAdd: () => void;
+  onDelete: () => void;
 }) {
   const [active, setActive] = useState<number | null>(null);
+  const [actionsOpen, setActionsOpen] = useState(false);
+  const actionsRef = useRef<HTMLDivElement>(null);
+  const triggerRef = useRef<HTMLButtonElement>(null);
+  const actionsId = useId();
+
+  useEffect(() => {
+    if (!actionsOpen) return;
+    function closeOutside(event: Event) {
+      if (!actionsRef.current?.contains(event.target as Node)) setActionsOpen(false);
+    }
+    document.addEventListener("pointerdown", closeOutside);
+    document.addEventListener("focusin", closeOutside);
+    return () => {
+      document.removeEventListener("pointerdown", closeOutside);
+      document.removeEventListener("focusin", closeOutside);
+    };
+  }, [actionsOpen]);
+
+  function runAction(action: () => void) {
+    setActionsOpen(false);
+    triggerRef.current?.focus();
+    action();
+  }
+
   const pages = Math.max(1, Math.ceil(route.games.length / 6));
   return (
     <section
@@ -205,9 +230,26 @@ export default function ConstellationRoute({ route, isAdmin, disabled, onEdit, o
           </div>
         </div>
         {isAdmin && (
-          <div className="route-actions">
-            <button type="button" disabled={disabled} onClick={onAdd} aria-label={`Add games to ${route.name}`}>+ Add Games</button>
-            <button type="button" disabled={disabled} onClick={onEdit} aria-label={`Edit ${route.name}`}>Edit</button>
+          <div
+            className="route-actions"
+            ref={actionsRef}
+            onKeyDown={event => {
+              if (event.key === "Escape" && actionsOpen) {
+                setActionsOpen(false);
+                triggerRef.current?.focus();
+              }
+            }}
+          >
+            <button type="button" ref={triggerRef} className="route-actions-trigger" disabled={disabled}
+              aria-label={`Options for ${route.name}`} aria-expanded={actionsOpen} aria-controls={actionsId}
+              onClick={() => setActionsOpen(open => !open)}>
+              <span aria-hidden="true">⋯</span>
+            </button>
+            <div className="route-actions-list" id={actionsId} hidden={!actionsOpen}>
+              <button type="button" disabled={disabled} onClick={() => runAction(onAdd)}>Add Games</button>
+              <button type="button" disabled={disabled} onClick={() => runAction(onEdit)}>Edit</button>
+              <button type="button" className="danger" disabled={disabled} onClick={() => runAction(onDelete)}>Delete Route</button>
+            </div>
           </div>
         )}
       </header>
