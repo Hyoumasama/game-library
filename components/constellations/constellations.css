@@ -128,11 +128,44 @@
   margin-top: 4px;
   max-width: 500px;
 }
+.route-heading {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
 .route-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-  justify-content: flex-end;
+  position: relative;
+  flex: none;
+}
+.constellations-page .route-actions-trigger {
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  font-size: 23px;
+  line-height: 1;
+}
+.constellation-route:has(.route-actions-trigger[aria-expanded="true"]) {
+  z-index: 1;
+  overflow: visible;
+}
+.route-actions-list {
+  position: absolute;
+  top: calc(44px + 4px);
+  right: 0;
+  width: max-content;
+  padding: 4px;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  background: #0c1320;
+  box-shadow: 0 8px 20px #0008;
+}
+.constellations-page .route-actions-list button {
+  display: block;
+  width: 100%;
+  border-color: transparent;
+  text-align: left;
+}
+.route-modal .danger {
+  color: #fda4af;
 }
 .constellation-scroll {
   overflow-x: auto;
