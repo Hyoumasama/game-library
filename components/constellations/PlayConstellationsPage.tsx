@@ -5,10 +5,10 @@ import AppNav from "@/components/AppNav";
 import { useIsAdmin } from "@/lib/useAdminStatus";
 import { orderedGames, type PlayRoute } from "@/lib/constellations";
 import ConstellationRoute from "./ConstellationRoute";
-import { AddGamesToRouteModal, EditRouteModal } from "./RouteModals";
+import { AddGamesToRouteModal, EditRouteModal, RouteDialog as RouteModal } from "./RouteModals";
 import "./constellations.css";
 
-type RouteDialog = { kind: "add" } | { kind: "edit" | "games"; id: string };
+type RouteDialog = { kind: "add" } | { kind: "edit" | "games" | "delete"; id: string };
 
 export default function PlayConstellationsPage({ initialRoutes, initialError }: {
   initialRoutes: PlayRoute[];
@@ -31,12 +31,12 @@ export default function PlayConstellationsPage({ initialRoutes, initialError }: 
     setModal(dialog);
   }
 
-  async function save(action: "create" | "save", data: Partial<PlayRoute>, route?: PlayRoute) {
+  async function save(action: "create" | "save" | "delete", data: Partial<PlayRoute>, route?: PlayRoute) {
     if (saving.current || blocked) return false;
     saving.current = true;
     setBusy(true);
     setError("");
-    setMessage("Saving…");
+    setMessage(action === "delete" ? "Deleting…" : "Saving…");
     try {
       const response = await fetch("/api/play-routes", {
         method: "POST",
@@ -58,7 +58,7 @@ export default function PlayConstellationsPage({ initialRoutes, initialError }: 
       const fresh = await reload.json();
       setRoutes(fresh.routes);
       setRefreshRequired(false);
-      setMessage("Routes saved");
+      setMessage(action === "delete" ? "Route deleted" : "Routes saved");
       return true;
     } catch (err) {
       setMessage("");
@@ -86,6 +86,7 @@ export default function PlayConstellationsPage({ initialRoutes, initialError }: 
             <ConstellationRoute key={route.id} route={route} isAdmin={isAdmin} disabled={busy || blocked}
               onEdit={() => open({ kind: "edit", id: route.id })}
               onAdd={() => open({ kind: "games", id: route.id })}
+              onDelete={() => open({ kind: "delete", id: route.id })}
             />
           ))}
           {!routes.length && !initialError && <p className="route-empty">No routes yet.</p>}
@@ -96,6 +97,20 @@ export default function PlayConstellationsPage({ initialRoutes, initialError }: 
       {modal?.kind === "edit" && modalRoute && <EditRouteModal key={modalRoute.id}
         route={modalRoute} busy={busy} error={error}
         onClose={() => setModal(null)} onSave={data => save("save", data, modalRoute)} />}
+      {modal?.kind === "delete" && modalRoute && (
+        <RouteModal title="Delete Route" busy={busy} error={error} onClose={() => setModal(null)}>
+          <p>Delete “{modalRoute.name}”? Its games will stay in your library.</p>
+          <footer>
+            <button type="button" disabled={busy} onClick={() => setModal(null)}>Cancel</button>
+            <button type="button" className="danger" disabled={busy || blocked}
+              onClick={async () => {
+                if (await save("delete", {}, modalRoute)) setModal(null);
+              }}>
+              Delete Route
+            </button>
+          </footer>
+        </RouteModal>
+      )}
       {modal?.kind === "games" && modalRoute && <AddGamesToRouteModal route={modalRoute} busy={busy} error={error}
         onClose={() => setModal(null)}
         onAdd={games => save("save", {
