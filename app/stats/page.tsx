@@ -192,13 +192,11 @@ type TopGame = {
   months: number[];
 };
 
-type StillPlayingGame = {
-  id: number;
+type StillPlayingGame = Omit<TopGame, "title" | "totalHours" | "hours" | "percent"> & {
   title: string | null;
-  status: "Playing" | "Continuous";
-  cover: string | null;
-  store: string | null;
-  hardware: string | null;
+  hours: number | string;
+  percent: number | string;
+  total_hours: number | string;
 };
 
 type PurchaseGame = {
@@ -909,10 +907,8 @@ function GamePoster({
 
 function TopGameCard({
   game,
-  activeStatus,
 }: {
   game: TopGame;
-  activeStatus?: StillPlayingGame["status"];
 }) {
   const icons = getGameIconItems({ Store: game.store, Hardware: game.hardware });
 
@@ -949,17 +945,14 @@ function TopGameCard({
             className="h-5 w-5 object-contain drop-shadow-[0_2px_4px_rgba(0,0,0,0.95)]"
           />)}
         </span>
-        <div className={`rounded-full border px-3 py-1 text-xs font-black ${activeStatus === "Continuous"
-          ? "border-green-300 bg-green-300 text-green-950"
-          : "border-white/15 bg-black/70 text-white backdrop-blur"}`}>
-          {activeStatus ?? formatPercent(game.percent)}
+        <div className="rounded-full border border-white/15 bg-black/70 px-3 py-1 text-xs font-black text-white backdrop-blur">
+          {formatPercent(game.percent)}
         </div>
       </div>
 
       <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black via-black/80 to-transparent p-4 pt-16">
         <div className="flex items-end justify-between gap-3">
           <div>
-            {activeStatus && <p className="font-bold text-white">{game.title}</p>}
             <p className="text-3xl font-black">{Math.round(game.hours)}h</p>
             {game.totalHours - game.hours > 0.01 && (
               <p className="text-xs font-semibold text-zinc-400">
@@ -1242,13 +1235,13 @@ const getCachedStatsYears = unstable_cache(getAvailableStatsYears, ["stats-years
 const getStillPlaying = unstable_cache(
   async (year: number) => {
     const result = await fetchAllRows((from, to) =>
-      supabase.rpc("get_still_playing_games", { p_year: year }).order("id").range(from, to)
+      supabase.rpc("get_still_playing_replay", { p_year: year }).order("id").range(from, to)
     );
 
     if (result.error) console.error("Failed to load Still Playing:", result.error.message);
     return { games: (result.data || []) as StillPlayingGame[], unavailable: Boolean(result.error) };
   },
-  ["stats-still-playing"],
+  ["stats-still-playing", "snapshots"],
   { tags: [CACHE_TAGS.stats], revalidate: 300 }
 );
 
@@ -1425,22 +1418,16 @@ export default async function StatsPage({ searchParams }: StatsPageProps) {
     0
   );
   const topGames = getTopGames(completedGames, completedHours);
-  const activeLogs = timelineGames.filter(game => activeIds.has(game.id));
-  const activeHours = activeLogs.reduce((sum, game) => sum + game.hours, 0);
-  const loggedActiveGames = new Map(getTopGames(activeLogs, activeHours).map(game => [game.id, game]));
-  const stillPlaying = (stillPlayingResult?.games ?? []).map(game => ({
-    ...(loggedActiveGames.get(game.id) ?? {
-      id: game.id,
-      title: game.title || "Untitled game",
-      cover: game.cover,
-      store: game.store,
-      hardware: game.hardware,
-      hours: 0,
-      totalHours: 0,
-      percent: 0,
-      months: [],
-    }),
-    status: game.status,
+  const stillPlaying: TopGame[] = (stillPlayingResult?.games ?? []).map(game => ({
+    id: game.id,
+    title: game.title || "Untitled game",
+    cover: game.cover,
+    store: game.store,
+    hardware: game.hardware,
+    hours: Number(game.hours),
+    totalHours: Number(game.total_hours),
+    percent: Number(game.percent),
+    months: game.months,
   })).sort((a, b) => b.hours - a.hours || a.title.localeCompare(b.title));
   const droppedGames = timelineGames.filter(
     (game) =>
@@ -1599,7 +1586,7 @@ export default async function StatsPage({ searchParams }: StatsPageProps) {
                 </div>
                 {stillPlaying.length > 0 ? (
                   <ExpandableGameGrid key={`still-playing-${year}`}>
-                    {stillPlaying.map(game => <TopGameCard key={game.id} game={game} activeStatus={game.status} />)}
+                    {stillPlaying.map(game => <TopGameCard key={game.id} game={game} />)}
                   </ExpandableGameGrid>
                 ) : (
                   <div className="rounded-2xl border border-zinc-800 bg-zinc-950/80 p-6 text-sm font-semibold text-zinc-400">

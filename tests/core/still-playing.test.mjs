@@ -49,3 +49,56 @@ test("Still Playing preserves the status at the Riyadh year boundary", async () 
     await db.close();
   }
 });
+
+test("the closed replay keeps yearly hours and share while lifetime hours update", async () => {
+  const db = new PGlite();
+  try {
+    await db.exec(`
+      create role anon; create role authenticated; create role service_role bypassrls;
+      create table public.games (
+        id bigint primary key, title text, status text, steam_vertical_cover text,
+        cover_url text, store text, hardware text, hours_played numeric
+      );
+      create table public.monthly_play_logs (
+        log_id bigint primary key, game_id bigint, year integer, month integer, hours numeric
+      );
+      grant select, insert, update, delete on games, monthly_play_logs to service_role;
+      insert into games (id, title, status, hours_played) values
+        (1, 'Continued next year', 'Playing', 30), (2, 'Ongoing', 'Continuous', 10);
+      insert into monthly_play_logs values (1, 1, 2026, 12, 30), (2, 2, 2026, 11, 10);
+    `);
+    await db.exec(readFileSync(new URL(
+      "../../supabase/migrations/20261214164322_record_active_game_status_history.sql",
+      import.meta.url,
+    ), "utf8"));
+    await db.exec("update game_active_status_history set changed_at = '2026-12-31 12:00:00+00'");
+    const migration = readFileSync(new URL(
+      "../../supabase/migrations/20261214183615_freeze_still_playing_years.sql",
+      import.meta.url,
+    ), "utf8");
+    await db.exec(migration.replaceAll(
+      "extract(year from statement_timestamp() at time zone 'Asia/Riyadh')",
+      "current_setting('test.riyadh_year')::integer",
+    ));
+
+    const replay = async () => {
+      const { rows } = await db.query("select * from get_still_playing_replay(2026) where id = 1");
+      return rows.map(row => [Number(row.hours), Number(row.percent), row.months, Number(row.total_hours)]);
+    };
+    await db.exec("set role service_role; set test.riyadh_year = '2026'");
+    assert.deepEqual(await replay(), [[30, 75, [12], 30]]);
+    await db.exec(`
+      set test.riyadh_year = '2027';
+      update monthly_play_logs set hours = 35 where log_id = 1;
+      insert into monthly_play_logs values (3, 1, 2027, 1, 20);
+      update games set hours_played = 50, status = 'Completed' where id = 1;
+    `);
+    assert.deepEqual(await replay(), [[30, 75, [12], 50]]);
+    await db.exec("delete from games where id = 1");
+    assert.deepEqual(await replay(), [[30, 75, [12], 30]]);
+    await db.exec("set role anon");
+    await assert.rejects(db.query("select * from get_still_playing_replay(2026)"), { code: "42501" });
+  } finally {
+    await db.close();
+  }
+});

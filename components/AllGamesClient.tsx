@@ -65,7 +65,7 @@ function scoreClass(score?: string | number | null) {
 function statusClass(status?: string | null) {
   switch (status) {
     case "Continuous":
-      return "border-green-300 bg-green-300 text-green-950";
+      return "border-green-400/40 text-green-300 bg-black/70";
     case "Playing":
       return "border-blue-400/40 text-blue-300 bg-black/70";
     case "Skipped":

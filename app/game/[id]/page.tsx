@@ -153,7 +153,7 @@ const displayPrice =
 
   const statusStyle =
   status === "Continuous"
-    ? { backgroundColor: "#86efac", color: "#052e16" }
+    ? { backgroundColor: "rgba(34, 197, 94, 0.15)", color: "#86efac" }
     : status === "Completed"
     ? { backgroundColor: "rgba(34, 211, 238, 0.15)", color: "#67e8f9" }
     : status === "Playing"
