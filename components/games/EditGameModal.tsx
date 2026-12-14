@@ -732,7 +732,7 @@ onChange={(e) => {
   editField(setStatus, newStatus);
 
     if (
-    (newStatus === "Playing" || newStatus === "Unplayed") &&
+    ["Playing", "Continuous", "Unplayed"].includes(newStatus) &&
     status === "Wishlist" &&
     !dateOfPurchase
   ) {
@@ -740,7 +740,7 @@ onChange={(e) => {
   }
 
   if (
-    newStatus === "Playing" &&
+    (newStatus === "Playing" || newStatus === "Continuous") &&
     !dateStarted
   ) {
     editField(setDateStarted, new Date().toISOString().slice(0, 10));
@@ -754,6 +754,7 @@ onChange={(e) => {
 }} className="rounded-xl border border-zinc-700 bg-black px-4 py-3">
                 <option>Completed</option>
                 <option>Playing</option>
+                <option>Continuous</option>
                 <option>Unplayed</option>
                 <option>Skipped</option>
                 <option>Dropped</option>

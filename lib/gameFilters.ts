@@ -36,6 +36,7 @@ export const DEFAULT_GAME_FILTERS: GameFilters = {
 
 export const statusOptions = [
   "Playing",
+  "Continuous",
   "Completed",
   "Unplayed",
   "Skipped",

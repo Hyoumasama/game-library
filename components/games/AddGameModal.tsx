@@ -651,7 +651,7 @@ onChange={(e) => {
     setDateOfPurchase(new Date().toISOString().slice(0, 10));
   }
 
-  if (newStatus === "Playing" && !dateStarted) {
+  if ((newStatus === "Playing" || newStatus === "Continuous") && !dateStarted) {
     setDateStarted(new Date().toISOString().slice(0, 10));
   }
 }}
@@ -659,6 +659,7 @@ onChange={(e) => {
 className="rounded-xl border border-zinc-700 bg-black px-4 py-3">
                 <option>Completed</option>
                 <option>Playing</option>
+                <option>Continuous</option>
                 <option>Unplayed</option>
                 <option>Skipped</option>
                 <option>Dropped</option>

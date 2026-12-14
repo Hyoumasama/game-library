@@ -64,20 +64,22 @@ function scoreClass(score?: string | number | null) {
 
 function statusClass(status?: string | null) {
   switch (status) {
+    case "Continuous":
+      return "border-green-300 bg-green-300 text-green-950";
     case "Playing":
-      return "border-blue-400/40 text-blue-300";
+      return "border-blue-400/40 text-blue-300 bg-black/70";
     case "Skipped":
-      return "border-zinc-500/40 text-zinc-300";
+      return "border-zinc-500/40 text-zinc-300 bg-black/70";
     case "Dropped":
-      return "border-red-400/40 text-red-300";
+      return "border-red-400/40 text-red-300 bg-black/70";
     case "Completed":
-      return "border-cyan-400/40 text-cyan-300";
+      return "border-cyan-400/40 text-cyan-300 bg-black/70";
     case "Unplayed":
-      return "border-yellow-400/40 text-yellow-300";
+      return "border-yellow-400/40 text-yellow-300 bg-black/70";
     case "Wishlist":
-      return "border-purple-500/40 text-purple-300";
+      return "border-purple-500/40 text-purple-300 bg-black/70";
     default:
-      return "border-zinc-800 text-zinc-400";
+      return "border-zinc-800 text-zinc-400 bg-black/70";
   }
 }
 
@@ -366,7 +368,7 @@ className={`group relative overflow-hidden rounded-[1.6rem] border bg-zinc-950/9
 
                 <div className="absolute right-3 top-3 z-40 flex flex-col items-end gap-1.5">
                 {game.Status && (
-                  <span className={`rounded-full border bg-black/70 px-2.5 py-1 text-[10px] font-black uppercase backdrop-blur-sm ${statusClass(game.Status)}`}>
+                  <span className={`rounded-full border px-2.5 py-1 text-[10px] font-black uppercase backdrop-blur-sm ${statusClass(game.Status)}`}>
                     {game.Status}
                   </span>
                 )}

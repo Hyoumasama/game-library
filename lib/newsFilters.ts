@@ -22,7 +22,7 @@ export const NEWS_FILTER_GROUPS: {
   {
     key: "status",
     label: "Status",
-    options: ["Playing", "Completed", "Unplayed", "Wishlist", "Dropped", "Skipped"].map(
+    options: ["Playing", "Continuous", "Completed", "Unplayed", "Wishlist", "Dropped", "Skipped"].map(
       (status) => ({ value: status, label: status })
     ),
   },

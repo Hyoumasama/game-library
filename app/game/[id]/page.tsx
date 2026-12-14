@@ -152,7 +152,9 @@ const displayPrice =
     : game.Price || "-";
 
   const statusStyle =
-  status === "Completed"
+  status === "Continuous"
+    ? { backgroundColor: "#86efac", color: "#052e16" }
+    : status === "Completed"
     ? { backgroundColor: "rgba(34, 211, 238, 0.15)", color: "#67e8f9" }
     : status === "Playing"
       ? { backgroundColor: "rgba(59, 130, 246, 0.15)", color: "#93c5fd" }

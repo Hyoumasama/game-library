@@ -6,6 +6,7 @@ import { ADMIN_SESSION_COOKIE, verifyAdminSessionValue } from "@/lib/adminAuth";
 const allowedStatuses = new Set([
   "Completed",
   "Playing",
+  "Continuous",
   "Currently Playing",
   "Unplayed",
   "Skipped",

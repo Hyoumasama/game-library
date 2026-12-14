@@ -29,20 +29,22 @@ function scoreBadgeClass(score?: string | number | null) {
 
 function statusBadgeClass(status?: string | null) {
   switch (status) {
+    case "Continuous":
+      return "border-green-300 bg-green-300 text-green-950";
     case "Playing":
-      return "border-blue-400/40 text-blue-300";
+      return "border-blue-400/40 text-blue-300 bg-black/70";
     case "Skipped":
-      return "border-zinc-500/40 text-zinc-300";
+      return "border-zinc-500/40 text-zinc-300 bg-black/70";
     case "Dropped":
-      return "border-red-400/40 text-red-300";
+      return "border-red-400/40 text-red-300 bg-black/70";
     case "Completed":
-      return "border-cyan-400/40 text-cyan-300";
+      return "border-cyan-400/40 text-cyan-300 bg-black/70";
     case "Unplayed":
-      return "border-yellow-400/40 text-yellow-300";
+      return "border-yellow-400/40 text-yellow-300 bg-black/70";
     case "Wishlist":
-      return "border-purple-500/40 text-purple-300";
+      return "border-purple-500/40 text-purple-300 bg-black/70";
     default:
-      return "border-zinc-800 text-zinc-400";
+      return "border-zinc-800 text-zinc-400 bg-black/70";
   }
 }
 
@@ -92,7 +94,7 @@ export default function GameCardGrid({ games }: { games: UiGame[] }) {
 
               {game.Status && (
                 <span
-                  className={`absolute right-3 top-3 rounded-full border bg-black/70 px-2.5 py-1 text-[10px] font-black uppercase backdrop-blur-sm ${statusBadgeClass(
+                  className={`absolute right-3 top-3 rounded-full border px-2.5 py-1 text-[10px] font-black uppercase backdrop-blur-sm ${statusBadgeClass(
                     game.Status
                   )}`}
                 >

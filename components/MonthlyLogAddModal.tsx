@@ -14,6 +14,7 @@ type SearchGame = {
 const statusOptions = [
   "Completed",
   "Playing",
+  "Continuous",
   "Unplayed",
   "Skipped",
   "Dropped",
@@ -64,7 +65,7 @@ export default function MonthlyLogAddModal() {
   function handleStatusChange(newStatus: string) {
     setStatus(newStatus);
 
-    if (newStatus === "Playing" && !dateStarted) {
+    if ((newStatus === "Playing" || newStatus === "Continuous") && !dateStarted) {
       setDateStarted(todayInputValue());
     }
 

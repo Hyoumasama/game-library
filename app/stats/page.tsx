@@ -55,6 +55,7 @@ const palette = [
 ];
 
 const MONTHLY_LOG_START_YEAR = 2024;
+const STILL_PLAYING_START_YEAR = 2026;
 
 type GameRelation =
   | {
@@ -189,6 +190,15 @@ type TopGame = {
   store: string | null;
   hardware: string | null;
   months: number[];
+};
+
+type StillPlayingGame = {
+  id: number;
+  title: string | null;
+  status: "Playing" | "Continuous";
+  cover: string | null;
+  store: string | null;
+  hardware: string | null;
 };
 
 type PurchaseGame = {
@@ -899,14 +909,17 @@ function GamePoster({
 
 function TopGameCard({
   game,
+  activeStatus,
 }: {
   game: TopGame;
+  activeStatus?: StillPlayingGame["status"];
 }) {
   const icons = getGameIconItems({ Store: game.store, Hardware: game.hardware });
 
   return (
     <Link
       href={`/game/${game.id}`}
+      aria-label={game.title}
       className="group relative block aspect-[2/3] overflow-hidden rounded-2xl border border-zinc-800 bg-zinc-950 shadow-[0_18px_50px_rgba(0,0,0,0.35)]"
     >
       {game.cover ? (
@@ -936,14 +949,17 @@ function TopGameCard({
             className="h-5 w-5 object-contain drop-shadow-[0_2px_4px_rgba(0,0,0,0.95)]"
           />)}
         </span>
-        <div className="rounded-full border border-white/15 bg-black/70 px-3 py-1 text-xs font-black text-white backdrop-blur">
-          {formatPercent(game.percent)}
+        <div className={`rounded-full border px-3 py-1 text-xs font-black ${activeStatus === "Continuous"
+          ? "border-green-300 bg-green-300 text-green-950"
+          : "border-white/15 bg-black/70 text-white backdrop-blur"}`}>
+          {activeStatus ?? formatPercent(game.percent)}
         </div>
       </div>
 
       <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black via-black/80 to-transparent p-4 pt-16">
         <div className="flex items-end justify-between gap-3">
           <div>
+            {activeStatus && <p className="font-bold text-white">{game.title}</p>}
             <p className="text-3xl font-black">{Math.round(game.hours)}h</p>
             {game.totalHours - game.hours > 0.01 && (
               <p className="text-xs font-semibold text-zinc-400">
@@ -1223,13 +1239,36 @@ const getCachedStatsYears = unstable_cache(getAvailableStatsYears, ["stats-years
   revalidate: 300,
 });
 
+const getStillPlaying = unstable_cache(
+  async (year: number) => {
+    const result = await fetchAllRows((from, to) =>
+      supabase.rpc("get_still_playing_games", { p_year: year }).order("id").range(from, to)
+    );
+
+    if (result.error) console.error("Failed to load Still Playing:", result.error.message);
+    return { games: (result.data || []) as StillPlayingGame[], unavailable: Boolean(result.error) };
+  },
+  ["stats-still-playing"],
+  { tags: [CACHE_TAGS.stats], revalidate: 300 }
+);
+
 export default async function StatsPage({ searchParams }: StatsPageProps) {
   const params = await searchParams;
 
-  const availableYears = await getCachedStatsYears();
-  const selectedYear = Number(params.year || availableYears[0] || new Date().getFullYear());
-  const year = Number(selectedYear);
+  const currentYear = Number(new Intl.DateTimeFormat("en", {
+    year: "numeric",
+    timeZone: "Asia/Riyadh",
+  }).format(new Date()));
+  const statsYears = await getCachedStatsYears();
+  const availableYears = [...new Set([currentYear, ...statsYears])].sort((a, b) => b - a);
+  const selectedYear = Number(params.year || availableYears[0]);
+  const year = selectedYear;
+  const showStillPlaying = Number.isInteger(year) && year >= STILL_PLAYING_START_YEAR && year <= currentYear;
   const useArchiveTimeline = year < 2024;
+  const [stats, stillPlayingResult] = await Promise.all([
+    getStatsYearData(year),
+    showStillPlaying ? getStillPlaying(year) : null,
+  ]);
   const {
     distRows,
     distGameIds,
@@ -1238,7 +1277,7 @@ export default async function StatsPage({ searchParams }: StatsPageProps) {
     logsResult,
     libraryGamesResult,
     completionGamesResult,
-  } = await getStatsYearData(year);
+  } = stats;
 
   const logs = (logsResult.data || []) as unknown as PlayLog[];
   const archiveGames = (completionGamesResult.data || []) as ArchiveGame[];
@@ -1377,17 +1416,35 @@ export default async function StatsPage({ searchParams }: StatsPageProps) {
   const totalHours = timelineGames.reduce((sum, game) => sum + game.hours, 0);
   const gamesByMonth = groupByMonth(timelineGames);
   const months = Object.keys(gamesByMonth).map(Number).sort((a, b) => a - b);
+  const activeIds = new Set(stillPlayingResult?.games.map(game => game.id));
   const completedGames = timelineGames.filter(
-    (game) => game.status === "Completed"
+    (game) => game.status === "Completed" && !activeIds.has(game.id)
   );
   const completedHours = completedGames.reduce(
     (sum, game) => sum + game.hours,
     0
   );
   const topGames = getTopGames(completedGames, completedHours);
+  const activeLogs = timelineGames.filter(game => activeIds.has(game.id));
+  const activeHours = activeLogs.reduce((sum, game) => sum + game.hours, 0);
+  const loggedActiveGames = new Map(getTopGames(activeLogs, activeHours).map(game => [game.id, game]));
+  const stillPlaying = (stillPlayingResult?.games ?? []).map(game => ({
+    ...(loggedActiveGames.get(game.id) ?? {
+      id: game.id,
+      title: game.title || "Untitled game",
+      cover: game.cover,
+      store: game.store,
+      hardware: game.hardware,
+      hours: 0,
+      totalHours: 0,
+      percent: 0,
+      months: [],
+    }),
+    status: game.status,
+  })).sort((a, b) => b.hours - a.hours || a.title.localeCompare(b.title));
   const droppedGames = timelineGames.filter(
     (game) =>
-      game.status === "Dropped" && getYear(game.completionDate) === selectedYear
+      game.status === "Dropped" && !activeIds.has(game.id) && getYear(game.completionDate) === selectedYear
   );
   const droppedHours = droppedGames.reduce((sum, game) => sum + game.hours, 0);
   const droppedHighlights = getTopGames(droppedGames, droppedHours);
@@ -1488,7 +1545,7 @@ export default async function StatsPage({ searchParams }: StatsPageProps) {
           </div>
         </section>
 
-        {timelineGames.length === 0 ? (
+        {timelineGames.length === 0 && !showStillPlaying ? (
           <section className="mx-auto mt-16 max-w-2xl rounded-2xl border border-zinc-800 bg-zinc-950/80 p-8 text-center">
             <h2 className="text-2xl font-black">No playtime logged yet</h2>
             <p className="mt-3 text-sm font-semibold text-zinc-400">
@@ -1531,6 +1588,26 @@ export default async function StatsPage({ searchParams }: StatsPageProps) {
                 </div>
               )}
             </section>
+
+            {showStillPlaying && (
+              <section className="mx-auto mt-16 max-w-6xl">
+                <div className="mb-5 flex items-end justify-between gap-4">
+                  <h2 className="text-3xl font-black">Still Playing</h2>
+                  <p className="hidden max-w-sm text-right text-sm font-semibold text-zinc-500 md:block">
+                    {year === currentYear ? "Playing or Continuous so far this year." : `Playing or Continuous at the end of ${year}.`}
+                  </p>
+                </div>
+                {stillPlaying.length > 0 ? (
+                  <ExpandableGameGrid key={`still-playing-${year}`}>
+                    {stillPlaying.map(game => <TopGameCard key={game.id} game={game} activeStatus={game.status} />)}
+                  </ExpandableGameGrid>
+                ) : (
+                  <div className="rounded-2xl border border-zinc-800 bg-zinc-950/80 p-6 text-sm font-semibold text-zinc-400">
+                    {stillPlayingResult?.unavailable ? "Still Playing is unavailable." : `No games still playing in ${year}.`}
+                  </div>
+                )}
+              </section>
+            )}
 
             <section className="mx-auto mt-16 max-w-6xl">
               <div className="mb-5 flex items-end justify-between gap-4">
