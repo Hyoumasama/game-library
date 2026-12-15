@@ -42,6 +42,7 @@ export default function GamePageMobileMenu({
                 ["/", "Home"],
                 ["/all-games", "All Games"],
                 ["/stats", "Stats"],
+                ["/replay", "Replay"],
                 ["/monthly-log", "Monthly Log"],
                 ["/assets", "Assets"],
               ].map(([href, label]) => (

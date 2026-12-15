@@ -37,6 +37,7 @@ const gameItems: NavItem[] = [
   },
   { href: "/news", label: "News", match: (path) => path.startsWith("/news") },
   { href: "/stats", label: "Stats", match: (path) => path.startsWith("/stats") },
+  { href: "/replay", label: "Replay", match: (path) => path.startsWith("/replay") },
   { href: "/goty", label: "Awards", match: (path) => path.startsWith("/goty") },
   {
     href: "/monthly-log",
