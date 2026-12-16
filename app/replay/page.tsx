@@ -6,11 +6,17 @@ import {
   getMonthlyLogsForYear,
   getSteamVerticalCover,
 } from "@/lib/server/monthlyLogs";
-import { summarize } from "@/lib/replay";
-import { Story, YearPicker } from "./Story";
+import { getReplayDetails } from "@/lib/server/replay";
+import { insights, summarize } from "@/lib/replay";
+import { Setup, Story, YearPicker } from "./Story";
 import s from "./replay.module.css";
 
 export const metadata = { title: "Replay | Game Library" };
+const money = (amount: number) =>
+  amount.toLocaleString("en-US", {
+    minimumFractionDigits: 2,
+    maximumFractionDigits: 2,
+  }) + " SAR";
 const labels = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" ");
 const fmt = (n: number) =>
   n.toLocaleString("en-US", { maximumFractionDigits: 1 });
@@ -37,6 +43,33 @@ export default async function Replay({
   const { total, games, months } = data;
   const peak = Math.max(...months);
   const delta = total - (previous?.total ?? 0);
+  const report = insights(
+    year,
+    games,
+    total
+      ? await getReplayDetails(
+          year,
+          games.map((g) => g.id),
+        )
+      : [],
+  );
+  const awards = [
+    {
+      game: report.regular,
+      label: "The regular",
+      value: report.regular?.months.size + " active months",
+    },
+    {
+      game: report.favorite,
+      label: "Highest score",
+      value: report.favorite?.score + " / 100",
+    },
+    {
+      game: report.oldest,
+      label: "Time machine",
+      value: "Released " + report.oldest?.release?.slice(0, 4),
+    },
+  ];
   const top = games.slice(0, 3);
   return (
     <main className="min-h-screen bg-black p-4 text-white sm:p-6">
@@ -96,7 +129,11 @@ export default async function Replay({
             ) : null}
             <section>
               <small>01 / Most played</small>
-              <h2>{games[1]?.hours === games[0].hours ? "A tie for first place." : `${games[0].title} led the year.`}</h2>
+              <h2>
+                {games[1]?.hours === games[0].hours
+                  ? "A tie for first place."
+                  : `${games[0].title} led the year.`}
+              </h2>
               {games.slice(0, 5).map((g, i) => {
                 const share = (g.hours / total) * 100;
                 return (
@@ -126,10 +163,155 @@ export default async function Replay({
                 );
               })}
             </section>
+            <section className={s.console}>
+              <small>02 / Where you played</small>
+              <h2>Your setup in rotation.</h2>
+              <Setup mix={report.mix} total={total} />
+              <p className={s.note}>
+                Hours follow each game’s current library tags.
+              </p>
+            </section>
+            {report.genres.length > 0 && (
+              <section>
+                <small>03 / Genre mix</small>
+                <h2>{report.genres[0].name} on repeat.</h2>
+                <div className={s.equalizer}>
+                  {report.genres.slice(0, 6).map((genre, i) => (
+                    <div key={genre.name}>
+                      <b>{genre.name}</b>
+                      <div>
+                        <i
+                          style={{
+                            width:
+                              (genre.hours / report.genres[0].hours) * 100 +
+                              "%",
+                            transitionDelay: i * 90 + "ms",
+                          }}
+                        />
+                      </div>
+                      <span>{fmt(genre.hours)} h</span>
+                    </div>
+                  ))}
+                </div>
+                <p className={s.note}>
+                  Each genre gets the full playtime of games tagged with it.
+                </p>
+              </section>
+            )}
+            <section className={s.shopping}>
+              <div>
+                <small>04 / The price of play</small>
+                <h2>
+                  {report.paid.length
+                    ? "The damage."
+                    : "No paid purchases recorded."}
+                </h2>
+                {report.best && (
+                  <Link href={"/game/" + report.best.id} className={s.bargain}>
+                    Best value among {year} purchases
+                    <strong>
+                      {money(report.best.cost / report.best.time)}
+                    </strong>
+                    per hour in {year}
+                    <h3>{report.best.title} ↗</h3>
+                    {money(report.best.cost)} · {fmt(report.best.time)} hours
+                  </Link>
+                )}
+                {report.unused > 0 && (
+                  <p>
+                    {money(report.unused)} went to games with no logged hours in{" "}
+                    {year}.
+                  </p>
+                )}
+              </div>
+              {report.paid.length > 0 && (
+                <div className={s.printer}>
+                  <div className={s.receipt}>
+                    <h3>GAME LIBRARY</h3>
+                    <div style={{ textAlign: "center" }}>
+                      {year} / {report.paid.length} PAID PURCHASES
+                    </div>
+                    <hr />
+                    {report.paid.slice(0, 5).map((game) => (
+                      <Link key={game.id} href={"/game/" + game.id}>
+                        <span>{game.title}</span>
+                        <b>{game.cost.toFixed(2)}</b>
+                      </Link>
+                    ))}
+                    {report.paid.length > 5 && (
+                      <p>
+                        + {report.paid.length - 5} more{" "}
+                        <b>
+                          {report.paid
+                            .slice(5)
+                            .reduce((sum, g) => sum + g.cost, 0)
+                            .toFixed(2)}
+                        </b>
+                      </p>
+                    )}
+                    <hr />
+                    <p>
+                      TOTAL <b>{money(report.spend)}</b>
+                    </p>
+                    <p>
+                      AVG <b>{money(report.spend / report.paid.length)}</b>
+                    </p>
+                    <div aria-hidden="true" />
+                  </div>
+                </div>
+              )}
+            </section>
             <section>
-              <small>02 / Monthly playtime</small>
+              <small>05 / Library awards</small>
+              <h2>Roll the credits.</h2>
+              <div className={s.awards}>
+                {awards.map(
+                  ({ game, label, value }, i) =>
+                    game && (
+                      <Link
+                        key={label}
+                        href={"/game/" + game.id}
+                        style={{ transitionDelay: i * 120 + "ms" }}
+                      >
+                        <span>{label}</span>
+                        {game.cover ? (
+                          <Image
+                            src={game.cover}
+                            width={132}
+                            height={198}
+                            alt=""
+                            unoptimized
+                          />
+                        ) : (
+                          <strong>★</strong>
+                        )}
+                        <b>{game.title}</b>
+                        {value}
+                      </Link>
+                    ),
+                )}
+              </div>
+              {report.completed.length > 0 && (
+                <details className={s.finishes}>
+                  <summary>
+                    {report.completed.length} completed in {year} among logged
+                    games
+                  </summary>
+                  {report.completed.map((game) => (
+                    <Link key={game.id} href={"/game/" + game.id}>
+                      {game.title} ↗
+                    </Link>
+                  ))}
+                </details>
+              )}
+            </section>
+            <section>
+              <small>06 / Monthly playtime</small>
               <h2>
-                {months.filter(h => h === peak).length > 1 ? "Monthly high" : labels[months.indexOf(peak)] + " playtime"} · {fmt(peak)} hours
+                {months.filter((h) => h === peak).length > 1
+                  ? "Monthly high"
+                  : labels[months.indexOf(peak)] + " playtime"}{" "}
+                · {fmt(peak)} hours
               </h2>
               <div className={s.chart}>
                 {months.map((h, i) => (
