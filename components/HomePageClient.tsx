@@ -10,6 +10,7 @@ import Link from "next/link";
 import dynamic from "next/dynamic";
 import {
   useCallback,
+  useEffect,
   useLayoutEffect,
   useMemo,
   useRef,
@@ -42,69 +43,88 @@ export default function HomePageClient({
   steamNews: SteamNewsTickerItem[];
 }) {
   const isAdmin = useIsAdmin();
-const [wishlistGames, setWishlistGames] = useState<Game[]>(initialData.wishlist);
-const [currentlyPlayingGames, setCurrentlyPlayingGames] = useState<Game[]>(
-  initialData.currentlyPlaying
-);
-const [recentlyAddedGames, setRecentlyAddedGames] = useState<Game[]>(
-  initialData.recentlyAdded
-);
-const [recentlyCompletedGames, setRecentlyCompletedGames] = useState<Game[]>(
-  initialData.recentlyCompleted
-);
+  const [games, setGames] = useState<HomePageData>(initialData);
+  const {
+    wishlist: wishlistGames,
+    currentlyPlaying: currentlyPlayingGames,
+    recentlyAdded: recentlyAddedGames,
+    recentlyCompleted: recentlyCompletedGames,
+  } = games;
 
-const [editingGame, setEditingGame] = useState<Game | null>(null);
-const [editSignal, setEditSignal] = useState(0);
+  const [editingGame, setEditingGame] = useState<Game | null>(null);
+  const [editSignal, setEditSignal] = useState(0);
 
-function openEditGame(game: Game) {
-  setEditingGame(game);
-  setEditSignal((value) => value + 1);
-}
+  function openEditGame(game: Game) {
+    setEditingGame(game);
+    setEditSignal((value) => value + 1);
+  }
 
-const loadGames = useCallback(async () => {
-  try {
-    const response = await fetch("/api/home-games", {
-      cache: "no-store",
+  const loadGames = useCallback(async () => {
+    try {
+      const response = await fetch("/api/home-games", {
+        cache: "no-store",
+      });
+      const data = await response.json();
+
+      if (!response.ok) {
+        console.error("HOME GAMES API ERROR:", data);
+        return;
+      }
+
+      setGames({
+        wishlist: data.wishlist || [],
+        currentlyPlaying: data.currentlyPlaying || [],
+        recentlyAdded: data.recentlyAdded || [],
+        recentlyCompleted: data.recentlyCompleted || [],
+      });
+    } catch (error) {
+      console.error("HOME GAMES API ERROR:", error);
+    }
+  }, []);
+
+  // Navigation can restore this page's client state after a game was edited
+  // elsewhere. Read the invalidated server data again instead of retaining the
+  // lists from the first visit (including when fresh server props arrive).
+  useEffect(() => {
+    // State updates happen only after the asynchronous API request completes.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    void loadGames();
+
+    function refreshWhenVisible() {
+      if (document.visibilityState === "visible") void loadGames();
+    }
+
+    window.addEventListener("focus", refreshWhenVisible);
+    document.addEventListener("visibilitychange", refreshWhenVisible);
+    return () => {
+      window.removeEventListener("focus", refreshWhenVisible);
+      document.removeEventListener("visibilitychange", refreshWhenVisible);
+    };
+  }, [initialData, loadGames]);
+
+  async function deleteGame(gameId: number) {
+    const confirmed = confirm("Are you sure you want to delete this game?");
+
+    if (!confirmed) return;
+
+    const response = await fetch(`/api/admin/games/${gameId}`, {
+      method: "DELETE",
     });
-    const data = await response.json();
 
     if (!response.ok) {
-      console.error("HOME GAMES API ERROR:", data);
+      alert("Failed to delete game");
       return;
     }
 
-    setWishlistGames(data.wishlist || []);
-    setCurrentlyPlayingGames(data.currentlyPlaying || []);
-    setRecentlyAddedGames(data.recentlyAdded || []);
-    setRecentlyCompletedGames(data.recentlyCompleted || []);
-  } catch (error) {
-    console.error("HOME GAMES API ERROR:", error);
-  }
-}, []);
-
-async function deleteGame(gameId: number) {
-  const confirmed = confirm("Are you sure you want to delete this game?");
-
-  if (!confirmed) return;
-
-  const response = await fetch(`/api/admin/games/${gameId}`, {
-    method: "DELETE",
-  });
-
-  if (!response.ok) {
-    alert("Failed to delete game");
-    return;
+    await loadGames();
   }
 
-  await loadGames();
-}
-
-    return (
+  return (
     <main className="min-h-screen bg-[#070a0f] p-4 text-white md:p-8">
       <div className="relative mx-auto max-w-7xl">
         <AppNav onGameAdded={loadGames} />
 
-                {isAdmin && editingGame && (
+        {isAdmin && editingGame && (
           <EditGameModal
             game={editingGame}
             onGameUpdated={() => {
@@ -116,41 +136,43 @@ async function deleteGame(gameId: number) {
           />
         )}
 
-<SteamNewsTicker items={steamNews} isAdmin={isAdmin} />
+        <SteamNewsTicker items={steamNews} isAdmin={isAdmin} />
 
-<WishlistReleaseCalendar
-  games={wishlistGames}
-  isAdmin={isAdmin}
-  onEdit={openEditGame}
-  onDelete={deleteGame}
-/>
+        <WishlistReleaseCalendar
+          games={wishlistGames}
+          isAdmin={isAdmin}
+          onEdit={openEditGame}
+          onDelete={deleteGame}
+        />
 
-<section className="mb-8">
-  <CurrentlyPlayingGrid
-  games={currentlyPlayingGames}
-  isAdmin={isAdmin}
-  onEdit={openEditGame}
-  onDelete={deleteGame}
-/>
-</section>
-
-        <GameSection
-  title="Recently Added"
-  games={recentlyAddedGames}
-  href="/all-games?sort=recently-added"
-  isAdmin={isAdmin}
-  onEdit={openEditGame}
-  onDelete={deleteGame}
-/>
+        <section className="mb-8">
+          <GameSection
+            title="Currently Playing"
+            href="/all-games?status=Playing"
+            games={currentlyPlayingGames}
+            isAdmin={isAdmin}
+            onEdit={openEditGame}
+            onDelete={deleteGame}
+          />
+        </section>
 
         <GameSection
-  title="Recently Completed"
-  games={recentlyCompletedGames}
-  href="/all-games?status=Completed&sort=completion-newest"
-  isAdmin={isAdmin}
-  onEdit={openEditGame}
-  onDelete={deleteGame}
-/>
+          title="Recently Added"
+          games={recentlyAddedGames}
+          href="/all-games?sort=recently-added"
+          isAdmin={isAdmin}
+          onEdit={openEditGame}
+          onDelete={deleteGame}
+        />
+
+        <GameSection
+          title="Recently Completed"
+          games={recentlyCompletedGames}
+          href="/all-games?status=Completed&sort=completion-newest"
+          isAdmin={isAdmin}
+          onEdit={openEditGame}
+          onDelete={deleteGame}
+        />
       </div>
     </main>
   );
@@ -192,29 +214,6 @@ function hasGoldenAchievement(game: Game) {
   return (
     game.achievement_badge === "platinum" ||
     game.achievement_badge === "100completion"
-  );
-}
-
-function CurrentlyPlayingGrid({
-  games,
-  isAdmin,
-  onEdit,
-  onDelete,
-}: {
-  games: Game[];
-  isAdmin: boolean;
-  onEdit: (game: Game) => void;
-  onDelete: (gameId: number) => void;
-}) {
-  return (
-    <GameSection
-  title="Currently Playing"
-  games={games}
-  href="/all-games?status=Playing"
-  isAdmin={isAdmin}
-  onEdit={onEdit}
-  onDelete={onDelete}
-/>
   );
 }
 
@@ -776,7 +775,6 @@ function GameSection({
   title,
   games,
   href,
-  variant = "default",
   isAdmin,
   onEdit,
   onDelete,
@@ -784,8 +782,7 @@ function GameSection({
   title: string;
   games: Game[];
   href: string;
-  variant?: "default" | "wishlist";
-    isAdmin: boolean;
+  isAdmin: boolean;
   onEdit: (game: Game) => void;
   onDelete: (gameId: number) => void;
 }) {
@@ -801,7 +798,7 @@ function GameSection({
 
       <div className="flex gap-4 overflow-x-auto pb-4 md:grid md:grid-cols-5 md:overflow-visible lg:grid-cols-7">
         {games.map((game, index) => {
-          const image = variant === "wishlist" ? game.Cover : game.Cover;
+          const image = game.Cover;
           const hasGoldenAchievementBadge = hasGoldenAchievement(game);
           const gameIcons = getGameIconItems(game);
 
@@ -835,11 +832,9 @@ function GameSection({
                 aria-label={game.Title}
                 title={game.Title}
               className={`group block w-[155px] shrink-0 overflow-hidden rounded-[1.5rem] border bg-zinc-950/90 shadow-xl transition duration-300 hover:-translate-y-1 md:w-auto ${
-                variant !== "wishlist" && hasGoldenAchievementBadge
+                hasGoldenAchievementBadge
                   ? "border-yellow-400/60 shadow-[0_0_24px_rgba(250,204,21,0.18)] hover:border-yellow-300 hover:shadow-[0_0_42px_rgba(250,204,21,0.38)]"
-                  : variant === "wishlist"
-                    ? "border-zinc-800 hover:border-pink-400/70 hover:shadow-pink-950/40"
-                    : "border-zinc-800 hover:border-cyan-400/70 hover:shadow-cyan-950/40"
+                  : "border-zinc-800 hover:border-cyan-400/70 hover:shadow-cyan-950/40"
               }`}
             >
               <div className="relative aspect-[2/3] overflow-hidden bg-zinc-900">
@@ -858,7 +853,7 @@ function GameSection({
                   </div>
                 )}
 
-                {variant !== "wishlist" && Number(game.Score || 0) > 0 && (
+                {Number(game.Score || 0) > 0 && (
                   <span
                     className={`absolute left-3 top-3 flex h-8 min-w-8 items-center justify-center rounded-lg px-2 text-xs font-black ${
                       Number(game.Score) >= 76
@@ -872,20 +867,9 @@ function GameSection({
                   </span>
                 )}
 
-                {variant !== "wishlist" && <CoverBottomBadges game={game} />}
+                <CoverBottomBadges game={game} />
 
-                {variant === "wishlist" && (
-  <span
-    className={`absolute bottom-3 left-1/2 z-10 -translate-x-1/2 rounded-full border min-w-[96px] px-3 py-1 text-center text-[10px] font-black uppercase tracking-wide whitespace-nowrap backdrop-blur-md ${
-      getWishlistCountdown(game.Release) === "TODAY" ||
-      game.home_tag === "Available Now"
-  ? "border-emerald-500 bg-emerald-500 text-black"
-  : "border-violet-500 bg-violet-500 text-black"
-    }`}
-  >
-    {getWishlistCountdown(game.Release)}
-  </span>
-)}
+
               </div>
                           </Link>
             </LongPressGameCard>

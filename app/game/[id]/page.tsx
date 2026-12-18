@@ -116,8 +116,6 @@ if (!pageData) {
 }
 
 const { gameRow, franchiseRef, relatedEntries, scoreRank, completedRank } = pageData;
-const releaseYear = getYearFromDate(gameRow.Release);
-const completedYear = getYearFromDate(gameRow["Completion Last Played"]);
 const status = gameRow.Status?.trim();
 
 const game = { ...gameRow, franchise: franchiseRef?.name ?? null };

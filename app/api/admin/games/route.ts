@@ -1,11 +1,10 @@
-import { revalidateTag } from "next/cache";
 import { supabase } from "@/lib/supabase";
 import {
   buildAchievementPayload,
   buildGamePayload,
   parseAdminGameMetadata,
 } from "@/lib/server/adminGamePayload";
-import { CACHE_TAGS } from "@/lib/server/cacheTags";
+import { revalidateGameCaches } from "@/lib/server/cacheTags";
 
 export async function POST(request: Request) {
   const body = await request.json();
@@ -59,16 +58,7 @@ export async function POST(request: Request) {
     return Response.json({ error: message }, { status: 500 });
   }
 
-  // Note: the second arg intentionally omits "max" (stale-while-revalidate).
-  // { expire: 0 } forces the next request to wait for fresh data, matching
-  // updateTag's read-your-own-writes behavior - this route just can't use
-  // updateTag itself since it's a Route Handler, not a Server Action.
-  revalidateTag(CACHE_TAGS.homeGames, { expire: 0 });
-  // A new game can carry a developer/publisher/franchise that an existing
-  // /developer, /publisher, or /franchise page should now list.
-  revalidateTag(CACHE_TAGS.browsingEntities, { expire: 0 });
-  // Purchases, completions and scores feed the /stats page.
-  revalidateTag(CACHE_TAGS.stats, { expire: 0 });
+  revalidateGameCaches();
 
   return Response.json({ success: true });
 }

@@ -24,9 +24,9 @@ export const CACHE_TAGS = {
   assets: "assets",
 } as const;
 
-// For batch admin jobs that rewrite games rows (backfills, HLTB refresh,
-// IGDB sync): drops every cache built from the games table - home, game
-// pages, browsing pages and stats. { expire: 0 } makes the next request
+// For game create/update/delete and batch jobs (backfills, HLTB refresh,
+// IGDB sync): drops the home, browsing and stats caches built from games.
+// { expire: 0 } makes the next request
 // wait for fresh data rather than serving stale-while-revalidate.
 export function revalidateGameCaches() {
   revalidateTag(CACHE_TAGS.homeGames, { expire: 0 });

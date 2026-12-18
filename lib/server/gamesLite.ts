@@ -514,7 +514,7 @@ async function fetchGamesLiteData({
       throw new Error(completedError.message);
     }
 
-    (completedRows || []).forEach((row: any) => {
+    (completedRows || []).forEach((row: Pick<DbGame, "id" | "igdb_id" | "store" | "platform" | "hardware">) => {
       const igdb = Number(row.igdb_id);
       const list = completedMap.get(igdb) || [];
       list.push({ id: Number(row.id), store: row.store || null, platform: row.platform || null, hardware: row.hardware || null });
