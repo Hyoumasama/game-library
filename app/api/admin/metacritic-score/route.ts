@@ -1,4 +1,8 @@
-import { findMetacriticScore } from "@/lib/server/metacritic";
+import {
+  findMetacriticScore,
+  getLinkedMetacriticScore,
+  metacriticGameUrl,
+} from "@/lib/server/metacritic";
 
 function parsePositiveInteger(value: string | null) {
   if (!value || !/^\d+$/.test(value)) return null;
@@ -10,6 +14,27 @@ function parsePositiveInteger(value: string | null) {
 
 export async function GET(request: Request) {
   const { searchParams } = new URL(request.url);
+  const link = searchParams.get("link");
+  if (link !== null) {
+    if (!metacriticGameUrl(link)) {
+      return Response.json(
+        { error: "Paste a metacritic.com/game/... link." },
+        { status: 400 },
+      );
+    }
+    try {
+      return Response.json({ result: await getLinkedMetacriticScore(link) });
+    } catch {
+      return Response.json(
+        {
+          error:
+            "Couldn’t read that game page. Check the link or enter the score manually.",
+        },
+        { status: 502 },
+      );
+    }
+  }
+
   const title = searchParams.get("title")?.trim();
 
   if (!title) {

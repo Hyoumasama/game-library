@@ -16,7 +16,7 @@ const MAX_YEAR_DIFF = 2;
 const NON_SCORABLE_PATTERN =
   /\b(demo|playtest|beta|season pass|bundle|soundtrack)\b/i;
 
-export type MetacriticMatchType = "exact" | "close" | "partial" | "steam";
+export type MetacriticMatchType = "exact" | "close" | "partial" | "steam" | "link";
 
 export type MetacriticScoreResult = {
   score: number;
@@ -82,7 +82,7 @@ async function searchMetacritic(query: string) {
 function classifyMatch(
   title: string,
   item: MetacriticSearchItem
-): Exclude<MetacriticMatchType, "steam"> | null {
+): Exclude<MetacriticMatchType, "steam" | "link"> | null {
   if (!item.title) return null;
 
   const wanted = normalizeTitle(title);
@@ -229,4 +229,52 @@ export async function findMetacriticScore({
     if (throwOnError) throw error;
     return null;
   }
+}
+
+// Only fetch canonical game pages. A pasted URL must never control the host,
+// follow a redirect to a different game, or fall back to title search.
+export function metacriticGameUrl(input: string) {
+  const match = input.trim().match(
+    /^(?:https?:\/\/)?(?:www\.)?metacritic\.com\/game\/([a-z0-9_-]+)(?:\/(?:critic-reviews|user-reviews))?\/?(?:[?#].*)?$/i
+  );
+  return match ? `https://www.metacritic.com/game/${match[1].toLowerCase()}/` : null;
+}
+
+export function readMetacriticPage(html: string, url: string): MetacriticScoreResult | null {
+  const scripts = html.matchAll(/<script\b[^>]*\btype=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi);
+  for (const [, text] of scripts) {
+    let page;
+    try {
+      page = JSON.parse(text);
+    } catch {
+      continue;
+    }
+    if (page?.["@type"] !== "VideoGame") continue;
+    if (typeof page.url !== "string" || metacriticGameUrl(page.url) !== url) continue;
+    const rating = page.aggregateRating;
+    const score = Number(rating?.ratingValue);
+    if (rating?.name !== "Metascore" || Number(rating.bestRating) !== 100 ||
+        !Number.isInteger(score) || score < 1 || score > 100) return null;
+    return {
+      matchedTitle: typeof page.name === "string" ? page.name : url,
+      score,
+      year: getItemYear({ releaseDate: page.datePublished }),
+      url,
+      matchType: "link",
+    };
+  }
+  throw new Error("Could not verify this Metacritic game page");
+}
+
+export async function getLinkedMetacriticScore(input: string) {
+  const url = metacriticGameUrl(input);
+  if (!url) throw new Error("Invalid Metacritic game URL");
+  const response = await fetch(url, {
+    headers: { "User-Agent": "Mozilla/5.0" },
+    cache: "no-store",
+    redirect: "error",
+    signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
+  });
+  if (!response.ok) throw new Error("Metacritic page unavailable");
+  return readMetacriticPage(await response.text(), url);
 }
