@@ -58,4 +58,3 @@ try {
   await writeFile('docs/awards-refresh-browser-report.json',JSON.stringify({environment:'isolated PGlite preview',results,errors},null,2)+'\n');
   console.log(JSON.stringify({results,errors}));
 } finally { await browser.close(); }
-
