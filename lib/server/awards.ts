@@ -12,7 +12,7 @@ export const getAwardEvents = unstable_cache(async () => {
   if (missing(error)) return [];
   if (error) throw new Error(error.message);
   return data as AwardEvent[];
-}, ["award-events-v2", process.env.SUPABASE_URL || ""], { tags: [CACHE_TAGS.awards], revalidate: 300 });
+}, ["award-events-v3", process.env.SUPABASE_URL || ""], { tags: [CACHE_TAGS.awards], revalidate: 300 });
 export const getAwards = unstable_cache(async (year: number | null = null, gameIds: number[] | null = null, includeIncomplete = false) => {
   const rows: Award[] = [];
   for (let from = 0; ; from += 1000) {
@@ -27,7 +27,7 @@ export const getAwards = unstable_cache(async (year: number | null = null, gameI
     if (data.length < 1000) break;
   }
   return rows;
-}, ["award-details-v2", process.env.SUPABASE_URL || ""], { tags: [CACHE_TAGS.awards, CACHE_TAGS.homeGames], revalidate: 300 });
+}, ["award-details-v3", process.env.SUPABASE_URL || ""], { tags: [CACHE_TAGS.awards, CACHE_TAGS.homeGames], revalidate: 300 });
 export async function withAwardBadges<T extends DbGame>(games: T[]): Promise<T[]> {
   const ids = [...new Set(games.map(g => Number(g.id)).filter(Number.isFinite))];
   const awards: Award[] = [];

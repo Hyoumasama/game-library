@@ -1,0 +1,270 @@
+{
+  "organization": "pcgamer",
+  "year": 2026,
+  "ceremony_name": "PC Gamer’s Game of the Year Awards 2026",
+  "ceremony_date": null,
+  "status": "published",
+  "verified": true,
+  "source_url": "https://www.pcgamer.com/games/pc-gamers-game-of-the-year-awards-2026/",
+  "official_source_url": "https://www.pcgamer.com/games/pc-gamers-game-of-the-year-awards-2026/",
+  "verification_notes": "Reviewed 2026-12-25 against the cited results. All 16 editorial category winners in the official 2026 awards article. Staff commentary and personal picks are excluded.",
+  "data_notes": "All 16 editorial category winners in the official 2026 awards article. Staff commentary and personal picks are excluded.",
+  "categories": [
+    {
+      "key": "best-ongoing-game",
+      "name": "Best Ongoing Game",
+      "display_order": 10,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "deadlock",
+          "nominee_name": "Deadlock",
+          "nominee_type": "game",
+          "game_title": "Deadlock",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-remaster",
+      "name": "Best Remaster",
+      "display_order": 30,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "thief-the-dark-project-remastered",
+          "nominee_name": "Thief: The Dark Project Remastered",
+          "nominee_type": "game",
+          "game_title": "Thief: The Dark Project Remastered",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-early-access",
+      "name": "Best Early Access",
+      "display_order": 50,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "slay-the-spire-2",
+          "nominee_name": "Slay the Spire 2",
+          "nominee_type": "game",
+          "game_title": "Slay the Spire 2",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-farm-sim",
+      "name": "Best Farm Sim",
+      "display_order": 70,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "fields-of-mistria",
+          "nominee_name": "Fields of Mistria",
+          "nominee_type": "game",
+          "game_title": "Fields of Mistria",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-metroidvania",
+      "name": "Best Metroidvania",
+      "display_order": 90,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "queens-domain",
+          "nominee_name": "Queen's Domain",
+          "nominee_type": "game",
+          "game_title": "Queen's Domain",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-action",
+      "name": "Best Action",
+      "display_order": 110,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "onimusha-way-of-the-sword",
+          "nominee_name": "Onimusha: Way of the Sword",
+          "nominee_type": "game",
+          "game_title": "Onimusha: Way of the Sword",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-tactics",
+      "name": "Best Tactics",
+      "display_order": 130,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "star-wars-zero-company",
+          "nominee_name": "Star Wars: Zero Company",
+          "nominee_type": "game",
+          "game_title": "Star Wars: Zero Company",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-adventure",
+      "name": "Best Adventure",
+      "display_order": 150,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "mina-the-hollower",
+          "nominee_name": "Mina the Hollower",
+          "nominee_type": "game",
+          "game_title": "Mina the Hollower",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-4x",
+      "name": "Best 4X",
+      "display_order": 170,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "endless-legend-2",
+          "nominee_name": "Endless Legend 2",
+          "nominee_type": "game",
+          "game_title": "Endless Legend 2",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-rpg",
+      "name": "Best RPG",
+      "display_order": 190,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "esoteric-ebb",
+          "nominee_name": "Esoteric Ebb",
+          "nominee_type": "game",
+          "game_title": "Esoteric Ebb",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-horror",
+      "name": "Best Horror",
+      "display_order": 210,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "resident-evil-requiem",
+          "nominee_name": "Resident Evil Requiem",
+          "nominee_type": "game",
+          "game_title": "Resident Evil Requiem",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-cozy-game",
+      "name": "Best Cozy Game",
+      "display_order": 230,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "dressmaker",
+          "nominee_name": "Dressmaker",
+          "nominee_type": "game",
+          "game_title": "Dressmaker",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-design",
+      "name": "Best Design",
+      "display_order": 250,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "sovereign-tower",
+          "nominee_name": "Sovereign Tower",
+          "nominee_type": "game",
+          "game_title": "Sovereign Tower",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-survival",
+      "name": "Best Survival",
+      "display_order": 270,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "enshrouded",
+          "nominee_name": "Enshrouded",
+          "nominee_type": "game",
+          "game_title": "Enshrouded",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-rts",
+      "name": "Best RTS",
+      "display_order": 290,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "warhammer-40-000-dawn-of-war-4",
+          "nominee_name": "Warhammer 40,000: Dawn of War 4",
+          "nominee_type": "game",
+          "game_title": "Warhammer 40,000: Dawn of War 4",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "game-of-the-year",
+      "name": "Game of the Year",
+      "display_order": 310,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "big-walk",
+          "nominee_name": "Big Walk",
+          "nominee_type": "game",
+          "game_title": "Big Walk",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    }
+  ]
+}

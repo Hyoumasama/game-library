@@ -1,0 +1,494 @@
+{
+  "organization": "gdca",
+  "year": 2025,
+  "ceremony_name": "26th Game Developers Choice Awards",
+  "ceremony_date": "2026-03-12",
+  "status": "published",
+  "verified": true,
+  "source_url": "https://gamechoiceawards.com/recipients/",
+  "official_source_url": "https://gamechoiceawards.com/recipients/",
+  "verification_notes": "Reviewed 2026-12-25 against the cited results. 2025 season; 2026 ceremony. Official winners and finalists, including Audience Award and the two honorary recipients announced by GDC. Honorable mentions are not nominations and are excluded.",
+  "data_notes": "2025 season; 2026 ceremony. Official winners and finalists, including Audience Award and the two honorary recipients announced by GDC. Honorable mentions are not nominations and are excluded.",
+  "categories": [
+    {
+      "key": "game-of-the-year",
+      "name": "Game of the Year",
+      "display_order": 0,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "clair-obscur-expedition-33",
+          "nominee_name": "Clair Obscur: Expedition 33",
+          "nominee_type": "game",
+          "game_title": "Clair Obscur: Expedition 33",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "blue-prince",
+          "nominee_name": "Blue Prince",
+          "nominee_type": "game",
+          "game_title": "Blue Prince",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "donkey-kong-bananza",
+          "nominee_name": "Donkey Kong Bananza",
+          "nominee_type": "game",
+          "game_title": "Donkey Kong Bananza",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "ghost-of-y-tei",
+          "nominee_name": "Ghost of Yōtei",
+          "nominee_type": "game",
+          "game_title": "Ghost of Yōtei",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "hollow-knight-silksong",
+          "nominee_name": "Hollow Knight: Silksong",
+          "nominee_type": "game",
+          "game_title": "Hollow Knight: Silksong",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "split-fiction",
+          "nominee_name": "Split Fiction",
+          "nominee_type": "game",
+          "game_title": "Split Fiction",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "audience-award",
+      "name": "Audience Award",
+      "display_order": 10,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "and-roger",
+          "nominee_name": "And Roger",
+          "nominee_type": "game",
+          "game_title": "And Roger",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-audio",
+      "name": "Best Audio",
+      "display_order": 20,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "clair-obscur-expedition-33",
+          "nominee_name": "Clair Obscur: Expedition 33",
+          "nominee_type": "game",
+          "game_title": "Clair Obscur: Expedition 33",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "death-stranding-2-on-the-beach",
+          "nominee_name": "Death Stranding 2: On the Beach",
+          "nominee_type": "game",
+          "game_title": "Death Stranding 2: On the Beach",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "ghost-of-y-tei",
+          "nominee_name": "Ghost of Yōtei",
+          "nominee_type": "game",
+          "game_title": "Ghost of Yōtei",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "rift-of-the-necrodancer",
+          "nominee_name": "Rift of the NecroDancer",
+          "nominee_type": "game",
+          "game_title": "Rift of the NecroDancer",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "south-of-midnight",
+          "nominee_name": "South of Midnight",
+          "nominee_type": "game",
+          "game_title": "South of Midnight",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-debut",
+      "name": "Best Debut",
+      "display_order": 30,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "clair-obscur-expedition-33",
+          "nominee_name": "Clair Obscur: Expedition 33",
+          "nominee_type": "game",
+          "game_title": "Clair Obscur: Expedition 33",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "ball-x-pit",
+          "nominee_name": "BALL X PIT",
+          "nominee_type": "game",
+          "game_title": "BALL X PIT",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "blue-prince",
+          "nominee_name": "Blue Prince",
+          "nominee_type": "game",
+          "game_title": "Blue Prince",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "dispatch",
+          "nominee_name": "Dispatch",
+          "nominee_type": "game",
+          "game_title": "Dispatch",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-design",
+      "name": "Best Design",
+      "display_order": 40,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "blue-prince",
+          "nominee_name": "Blue Prince",
+          "nominee_type": "game",
+          "game_title": "Blue Prince",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "ball-x-pit",
+          "nominee_name": "BALL X PIT",
+          "nominee_type": "game",
+          "game_title": "BALL X PIT",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "clair-obscur-expedition-33",
+          "nominee_name": "Clair Obscur: Expedition 33",
+          "nominee_type": "game",
+          "game_title": "Clair Obscur: Expedition 33",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "donkey-kong-bananza",
+          "nominee_name": "Donkey Kong Bananza",
+          "nominee_type": "game",
+          "game_title": "Donkey Kong Bananza",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "split-fiction",
+          "nominee_name": "Split Fiction",
+          "nominee_type": "game",
+          "game_title": "Split Fiction",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-narrative",
+      "name": "Best Narrative",
+      "display_order": 50,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "clair-obscur-expedition-33",
+          "nominee_name": "Clair Obscur: Expedition 33",
+          "nominee_type": "game",
+          "game_title": "Clair Obscur: Expedition 33",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "despelote",
+          "nominee_name": "Despelote",
+          "nominee_type": "game",
+          "game_title": "Despelote",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "dispatch",
+          "nominee_name": "Dispatch",
+          "nominee_type": "game",
+          "game_title": "Dispatch",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "ghost-of-y-tei",
+          "nominee_name": "Ghost of Yōtei",
+          "nominee_type": "game",
+          "game_title": "Ghost of Yōtei",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "split-fiction",
+          "nominee_name": "Split Fiction",
+          "nominee_type": "game",
+          "game_title": "Split Fiction",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-technology",
+      "name": "Best Technology",
+      "display_order": 60,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "death-stranding-2-on-the-beach",
+          "nominee_name": "Death Stranding 2: On the Beach",
+          "nominee_type": "game",
+          "game_title": "Death Stranding 2: On the Beach",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "clair-obscur-expedition-33",
+          "nominee_name": "Clair Obscur: Expedition 33",
+          "nominee_type": "game",
+          "game_title": "Clair Obscur: Expedition 33",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "donkey-kong-bananza",
+          "nominee_name": "Donkey Kong Bananza",
+          "nominee_type": "game",
+          "game_title": "Donkey Kong Bananza",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "ghost-of-y-tei",
+          "nominee_name": "Ghost of Yōtei",
+          "nominee_type": "game",
+          "game_title": "Ghost of Yōtei",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "split-fiction",
+          "nominee_name": "Split Fiction",
+          "nominee_type": "game",
+          "game_title": "Split Fiction",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-visual-art",
+      "name": "Best Visual Art",
+      "display_order": 70,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "clair-obscur-expedition-33",
+          "nominee_name": "Clair Obscur: Expedition 33",
+          "nominee_type": "game",
+          "game_title": "Clair Obscur: Expedition 33",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "absolum",
+          "nominee_name": "Absolum",
+          "nominee_type": "game",
+          "game_title": "Absolum",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "death-stranding-2-on-the-beach",
+          "nominee_name": "Death Stranding 2: On the Beach",
+          "nominee_type": "game",
+          "game_title": "Death Stranding 2: On the Beach",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "ghost-of-y-tei",
+          "nominee_name": "Ghost of Yōtei",
+          "nominee_type": "game",
+          "game_title": "Ghost of Yōtei",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "hades-ii",
+          "nominee_name": "Hades II",
+          "nominee_type": "game",
+          "game_title": "Hades II",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "keeper",
+          "nominee_name": "Keeper",
+          "nominee_type": "game",
+          "game_title": "Keeper",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "innovation-award",
+      "name": "Innovation Award",
+      "display_order": 80,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "blue-prince",
+          "nominee_name": "Blue Prince",
+          "nominee_type": "game",
+          "game_title": "Blue Prince",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "ball-x-pit",
+          "nominee_name": "BALL X PIT",
+          "nominee_type": "game",
+          "game_title": "BALL X PIT",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "baby-steps",
+          "nominee_name": "Baby Steps",
+          "nominee_type": "game",
+          "game_title": "Baby Steps",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "clair-obscur-expedition-33",
+          "nominee_name": "Clair Obscur: Expedition 33",
+          "nominee_type": "game",
+          "game_title": "Clair Obscur: Expedition 33",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "donkey-kong-bananza",
+          "nominee_name": "Donkey Kong Bananza",
+          "nominee_type": "game",
+          "game_title": "Donkey Kong Bananza",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "social-impact",
+      "name": "Social Impact Award",
+      "display_order": 90,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "consume-me",
+          "nominee_name": "Consume Me",
+          "nominee_type": "game",
+          "game_title": "Consume Me",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "and-roger",
+          "nominee_name": "And Roger",
+          "nominee_type": "game",
+          "game_title": "And Roger",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "despelote",
+          "nominee_name": "Despelote",
+          "nominee_type": "game",
+          "game_title": "Despelote",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "dispatch",
+          "nominee_name": "Dispatch",
+          "nominee_type": "game",
+          "game_title": "Dispatch",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "lifetime-achievement-award",
+      "name": "Lifetime Achievement Award",
+      "display_order": 100,
+      "honorary": true,
+      "entries": [
+        {
+          "key": "don-daglow",
+          "nominee_name": "Don Daglow",
+          "nominee_type": "person",
+          "game_title": null,
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "ambassador-award",
+      "name": "Ambassador Award",
+      "display_order": 110,
+      "honorary": true,
+      "entries": [
+        {
+          "key": "rebecca-ann-heineman",
+          "nominee_name": "Rebecca Ann Heineman",
+          "nominee_type": "person",
+          "game_title": null,
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    }
+  ]
+}

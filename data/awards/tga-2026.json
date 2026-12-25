@@ -1,0 +1,1572 @@
+{
+  "organization": "tga",
+  "year": 2026,
+  "ceremony_name": "The Game Awards 2026",
+  "ceremony_date": "2026-12-10",
+  "status": "published",
+  "verified": true,
+  "source_url": "https://thegameawards.com/winners/game-of-the-year",
+  "official_source_url": "https://thegameawards.com/winners/game-of-the-year",
+  "verification_notes": "Reviewed 2026-12-25 against the cited results. All 30 jury categories and the final five-game Players’ Voice ballot. Winners read from the official category winner IDs; Players’ Voice cross-checked with the complete results.",
+  "data_notes": "All 30 jury categories and the final five-game Players’ Voice ballot. Winners read from the official category winner IDs; Players’ Voice cross-checked with the complete results.",
+  "categories": [
+    {
+      "key": "game-of-the-year",
+      "name": "Game of the Year",
+      "display_order": 0,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "007-first-light",
+          "nominee_name": "007 First Light",
+          "nominee_type": "game",
+          "game_title": "007 First Light",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "control-resonant",
+          "nominee_name": "Control Resonant",
+          "nominee_type": "game",
+          "game_title": "Control Resonant",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "grand-theft-auto-vi",
+          "nominee_name": "Grand Theft Auto VI",
+          "nominee_type": "game",
+          "game_title": "Grand Theft Auto VI",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "phantom-blade-zero",
+          "nominee_name": "Phantom Blade Zero",
+          "nominee_type": "game",
+          "game_title": "Phantom Blade Zero",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "resident-evil-requiem",
+          "nominee_name": "Resident Evil Requiem",
+          "nominee_type": "game",
+          "game_title": "Resident Evil Requiem",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "the-legend-of-zelda-ocarina-of-time",
+          "nominee_name": "The Legend of Zelda: Ocarina of Time",
+          "nominee_type": "game",
+          "game_title": "The Legend of Zelda: Ocarina of Time",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "source_url": "https://thegameawards.com/winners/game-of-the-year"
+    },
+    {
+      "key": "best-game-direction",
+      "name": "Best Game Direction",
+      "display_order": 10,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "control-resonant",
+          "nominee_name": "Control Resonant",
+          "nominee_type": "game",
+          "game_title": "Control Resonant",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "grand-theft-auto-vi",
+          "nominee_name": "Grand Theft Auto VI",
+          "nominee_type": "game",
+          "game_title": "Grand Theft Auto VI",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "phantom-blade-zero",
+          "nominee_name": "Phantom Blade Zero",
+          "nominee_type": "game",
+          "game_title": "Phantom Blade Zero",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "pragmata",
+          "nominee_name": "Pragmata",
+          "nominee_type": "game",
+          "game_title": "Pragmata",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "resident-evil-requiem",
+          "nominee_name": "Resident Evil Requiem",
+          "nominee_type": "game",
+          "game_title": "Resident Evil Requiem",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "source_url": "https://thegameawards.com/winners/best-game-direction"
+    },
+    {
+      "key": "best-narrative",
+      "name": "Best Narrative",
+      "display_order": 20,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "007-first-light",
+          "nominee_name": "007 First Light",
+          "nominee_type": "game",
+          "game_title": "007 First Light",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "control-resonant",
+          "nominee_name": "Control Resonant",
+          "nominee_type": "game",
+          "game_title": "Control Resonant",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "grand-theft-auto-vi",
+          "nominee_name": "Grand Theft Auto VI",
+          "nominee_type": "game",
+          "game_title": "Grand Theft Auto VI",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "resident-evil-requiem",
+          "nominee_name": "Resident Evil Requiem",
+          "nominee_type": "game",
+          "game_title": "Resident Evil Requiem",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "the-blood-of-dawnwalker",
+          "nominee_name": "The Blood of Dawnwalker",
+          "nominee_type": "game",
+          "game_title": "The Blood of Dawnwalker",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "source_url": "https://thegameawards.com/winners/best-narrative"
+    },
+    {
+      "key": "best-art-direction",
+      "name": "Best Art Direction",
+      "display_order": 30,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "control-resonant",
+          "nominee_name": "Control Resonant",
+          "nominee_type": "game",
+          "game_title": "Control Resonant",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "grand-theft-auto-vi",
+          "nominee_name": "Grand Theft Auto VI",
+          "nominee_type": "game",
+          "game_title": "Grand Theft Auto VI",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "mouse-p-i-for-hire",
+          "nominee_name": "Mouse: P.I. For Hire",
+          "nominee_type": "game",
+          "game_title": "Mouse: P.I. For Hire",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "phantom-blade-zero",
+          "nominee_name": "Phantom Blade Zero",
+          "nominee_type": "game",
+          "game_title": "Phantom Blade Zero",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "the-legend-of-zelda-ocarina-of-time",
+          "nominee_name": "The Legend of Zelda: Ocarina of Time",
+          "nominee_type": "game",
+          "game_title": "The Legend of Zelda: Ocarina of Time",
+          "status": "winner",
+          "image_url": null
+        }
+      ],
+      "source_url": "https://thegameawards.com/winners/best-art-direction"
+    },
+    {
+      "key": "best-score-and-music",
+      "name": "Best Score and Music",
+      "display_order": 40,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "ace-combat-8-wings-of-theve",
+          "nominee_name": "Ace Combat 8: Wings of Theve",
+          "nominee_type": "game",
+          "game_title": "Ace Combat 8: Wings of Theve",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "grand-theft-auto-vi",
+          "nominee_name": "Grand Theft Auto VI",
+          "nominee_type": "game",
+          "game_title": "Grand Theft Auto VI",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "mixtape",
+          "nominee_name": "Mixtape",
+          "nominee_type": "game",
+          "game_title": "Mixtape",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "phantom-blade-zero",
+          "nominee_name": "Phantom Blade Zero",
+          "nominee_type": "game",
+          "game_title": "Phantom Blade Zero",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "the-legend-of-zelda-ocarina-of-time",
+          "nominee_name": "The Legend of Zelda: Ocarina of Time",
+          "nominee_type": "game",
+          "game_title": "The Legend of Zelda: Ocarina of Time",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "source_url": "https://thegameawards.com/winners/best-score-and-music"
+    },
+    {
+      "key": "best-audio-design",
+      "name": "Best Audio Design",
+      "display_order": 50,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "ace-combat-8-wings-of-theve",
+          "nominee_name": "Ace Combat 8: Wings of Theve",
+          "nominee_type": "game",
+          "game_title": "Ace Combat 8: Wings of Theve",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "control-resonant",
+          "nominee_name": "Control Resonant",
+          "nominee_type": "game",
+          "game_title": "Control Resonant",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "grand-theft-auto-vi",
+          "nominee_name": "Grand Theft Auto VI",
+          "nominee_type": "game",
+          "game_title": "Grand Theft Auto VI",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "resident-evil-requiem",
+          "nominee_name": "Resident Evil Requiem",
+          "nominee_type": "game",
+          "game_title": "Resident Evil Requiem",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "star-wars-galactic-racer",
+          "nominee_name": "Star Wars: Galactic Racer",
+          "nominee_type": "game",
+          "game_title": "Star Wars: Galactic Racer",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "source_url": "https://thegameawards.com/winners/best-audio-design"
+    },
+    {
+      "key": "best-performance",
+      "name": "Best Performance",
+      "display_order": 60,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "angela-santalbano",
+          "nominee_name": "Angela Sant’Albano",
+          "nominee_type": "person",
+          "game_title": "Resident Evil Requiem",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "liam-mcintyre",
+          "nominee_name": "Liam McIntyre",
+          "nominee_type": "person",
+          "game_title": "Marvel’s Wolverine",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "manni-l-perez",
+          "nominee_name": "Manni L. Perez",
+          "nominee_type": "person",
+          "game_title": "Grand Theft Auto VI",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "patrick-gibson",
+          "nominee_name": "Patrick Gibson",
+          "nominee_type": "person",
+          "game_title": "007 First Light",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "rahul-kohli",
+          "nominee_name": "Rahul Kohli",
+          "nominee_type": "person",
+          "game_title": "Saros",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "source_url": "https://thegameawards.com/winners/best-performance"
+    },
+    {
+      "key": "games-for-impact",
+      "name": "Games for Impact",
+      "display_order": 70,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "big-walk",
+          "nominee_name": "Big Walk",
+          "nominee_type": "game",
+          "game_title": "Big Walk",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "cairn",
+          "nominee_name": "Cairn",
+          "nominee_type": "game",
+          "game_title": "Cairn",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "forever-ago",
+          "nominee_name": "Forever Ago",
+          "nominee_type": "game",
+          "game_title": "Forever Ago",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "life-is-strange-reunion",
+          "nominee_name": "Life is Strange: Reunion",
+          "nominee_type": "game",
+          "game_title": "Life is Strange: Reunion",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "lilys-world-xd",
+          "nominee_name": "lily’s world XD",
+          "nominee_type": "game",
+          "game_title": "lily’s world XD",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "mixtape",
+          "nominee_name": "Mixtape",
+          "nominee_type": "game",
+          "game_title": "Mixtape",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "source_url": "https://thegameawards.com/winners/games-for-impact"
+    },
+    {
+      "key": "innovation-in-accessibility",
+      "name": "Innovation in Accessibility",
+      "display_order": 80,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "assassins-creed-black-flag-resynced",
+          "nominee_name": "Assassin’s Creed Black Flag Resynced",
+          "nominee_type": "game",
+          "game_title": "Assassin’s Creed Black Flag Resynced",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "forza-horizon-6",
+          "nominee_name": "Forza Horizon 6",
+          "nominee_type": "game",
+          "game_title": "Forza Horizon 6",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "gears-of-war-e-day",
+          "nominee_name": "Gears of War: E-Day",
+          "nominee_type": "game",
+          "game_title": "Gears of War: E-Day",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "marvels-wolverine",
+          "nominee_name": "Marvel’s Wolverine",
+          "nominee_type": "game",
+          "game_title": "Marvel’s Wolverine",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "rhythm-heaven-groove",
+          "nominee_name": "Rhythm Heaven Groove",
+          "nominee_type": "game",
+          "game_title": "Rhythm Heaven Groove",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "source_url": "https://thegameawards.com/winners/innovation-in-accessibility"
+    },
+    {
+      "key": "best-ongoing-game",
+      "name": "Best Ongoing",
+      "display_order": 90,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "arc-raiders",
+          "nominee_name": "Arc Raiders",
+          "nominee_type": "game",
+          "game_title": "Arc Raiders",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "final-fantasy-xiv",
+          "nominee_name": "Final Fantasy XIV",
+          "nominee_type": "game",
+          "game_title": "Final Fantasy XIV",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "fortnite",
+          "nominee_name": "Fortnite",
+          "nominee_type": "game",
+          "game_title": "Fortnite",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "no-mans-sky",
+          "nominee_name": "No Man’s Sky",
+          "nominee_type": "game",
+          "game_title": "No Man’s Sky",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "the-witcher-3-wild-hunt",
+          "nominee_name": "The Witcher 3: Wild Hunt",
+          "nominee_type": "game",
+          "game_title": "The Witcher 3: Wild Hunt",
+          "status": "winner",
+          "image_url": null
+        }
+      ],
+      "source_url": "https://thegameawards.com/winners/best-ongoing"
+    },
+    {
+      "key": "best-community-support",
+      "name": "Best Community Support",
+      "display_order": 100,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "crimson-desert",
+          "nominee_name": "Crimson Desert",
+          "nominee_type": "game",
+          "game_title": "Crimson Desert",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "helldivers-2",
+          "nominee_name": "Helldivers 2",
+          "nominee_type": "game",
+          "game_title": "Helldivers 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "no-mans-sky",
+          "nominee_name": "No Man’s Sky",
+          "nominee_type": "game",
+          "game_title": "No Man’s Sky",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "the-witcher-3-wild-hunt",
+          "nominee_name": "The Witcher 3: Wild Hunt",
+          "nominee_type": "game",
+          "game_title": "The Witcher 3: Wild Hunt",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "warframe",
+          "nominee_name": "Warframe",
+          "nominee_type": "game",
+          "game_title": "Warframe",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "source_url": "https://thegameawards.com/winners/best-community-support"
+    },
+    {
+      "key": "best-independent-game",
+      "name": "Best Independent Game",
+      "display_order": 110,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "big-walk",
+          "nominee_name": "Big Walk",
+          "nominee_type": "game",
+          "game_title": "Big Walk",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "cairn",
+          "nominee_name": "Cairn",
+          "nominee_type": "game",
+          "game_title": "Cairn",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "denshattack",
+          "nominee_name": "Denshattack!",
+          "nominee_type": "game",
+          "game_title": "Denshattack!",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "mewgenics",
+          "nominee_name": "Mewgenics",
+          "nominee_type": "game",
+          "game_title": "Mewgenics",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "mina-the-hollower",
+          "nominee_name": "Mina the Hollower",
+          "nominee_type": "game",
+          "game_title": "Mina the Hollower",
+          "status": "winner",
+          "image_url": null
+        }
+      ],
+      "source_url": "https://thegameawards.com/winners/best-independent-game"
+    },
+    {
+      "key": "best-debut-indie-game",
+      "name": "Best Debut Indie Game",
+      "display_order": 120,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "dressmaker",
+          "nominee_name": "Dressmaker",
+          "nominee_type": "game",
+          "game_title": "Dressmaker",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "esoteric-ebb",
+          "nominee_name": "Esoteric Ebb",
+          "nominee_type": "game",
+          "game_title": "Esoteric Ebb",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "orbitals",
+          "nominee_name": "Orbitals",
+          "nominee_type": "game",
+          "game_title": "Orbitals",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "replaced",
+          "nominee_name": "Replaced",
+          "nominee_type": "game",
+          "game_title": "Replaced",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "silver-pines",
+          "nominee_name": "Silver Pines",
+          "nominee_type": "game",
+          "game_title": "Silver Pines",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "source_url": "https://thegameawards.com/winners/best-debut-indie-game"
+    },
+    {
+      "key": "best-mobile-game",
+      "name": "Best Mobile Game",
+      "display_order": 130,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "arknights-endfield",
+          "nominee_name": "Arknights: Endfield",
+          "nominee_type": "game",
+          "game_title": "Arknights: Endfield",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "monster-hunter-outlanders",
+          "nominee_name": "Monster Hunter Outlanders",
+          "nominee_type": "game",
+          "game_title": "Monster Hunter Outlanders",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "neverness-to-everness",
+          "nominee_name": "Neverness to Everness",
+          "nominee_type": "game",
+          "game_title": "Neverness to Everness",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "pok-mon-champions",
+          "nominee_name": "Pokémon Champions",
+          "nominee_type": "game",
+          "game_title": "Pokémon Champions",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "where-winds-meet",
+          "nominee_name": "Where Winds Meet",
+          "nominee_type": "game",
+          "game_title": "Where Winds Meet",
+          "status": "winner",
+          "image_url": null
+        }
+      ],
+      "source_url": "https://thegameawards.com/winners/best-mobile-game"
+    },
+    {
+      "key": "best-vr-ar-game",
+      "name": "Best VR / AR",
+      "display_order": 140,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "forefront",
+          "nominee_name": "Forefront",
+          "nominee_type": "game",
+          "game_title": "Forefront",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "into-the-radius-2",
+          "nominee_name": "Into the Radius 2",
+          "nominee_type": "game",
+          "game_title": "Into the Radius 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "little-nightmares-vr-altered-echoes",
+          "nominee_name": "Little Nightmares VR: Altered Echoes",
+          "nominee_type": "game",
+          "game_title": "Little Nightmares VR: Altered Echoes",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "teenage-mutant-ninja-turtles-empire-city",
+          "nominee_name": "Teenage Mutant Ninja Turtles: Empire City",
+          "nominee_type": "game",
+          "game_title": "Teenage Mutant Ninja Turtles: Empire City",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "thief-vr-legacy-of-shadow",
+          "nominee_name": "Thief VR: Legacy of Shadow",
+          "nominee_type": "game",
+          "game_title": "Thief VR: Legacy of Shadow",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "source_url": "https://thegameawards.com/winners/best-vr-ar"
+    },
+    {
+      "key": "best-action-game",
+      "name": "Best Action Game",
+      "display_order": 150,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "ace-combat-8-wings-of-theve",
+          "nominee_name": "Ace Combat 8: Wings of Theve",
+          "nominee_type": "game",
+          "game_title": "Ace Combat 8: Wings of Theve",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "gears-of-war-e-day",
+          "nominee_name": "Gears of War: E-Day",
+          "nominee_type": "game",
+          "game_title": "Gears of War: E-Day",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "onimusha-way-of-the-sword",
+          "nominee_name": "Onimusha: Way of the Sword",
+          "nominee_type": "game",
+          "game_title": "Onimusha: Way of the Sword",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "phantom-blade-zero",
+          "nominee_name": "Phantom Blade Zero",
+          "nominee_type": "game",
+          "game_title": "Phantom Blade Zero",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "saros",
+          "nominee_name": "Saros",
+          "nominee_type": "game",
+          "game_title": "Saros",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "source_url": "https://thegameawards.com/winners/best-action"
+    },
+    {
+      "key": "best-action-adventure-game",
+      "name": "Best Action / Adventure",
+      "display_order": 160,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "007-first-light",
+          "nominee_name": "007 First Light",
+          "nominee_type": "game",
+          "game_title": "007 First Light",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "control-resonant",
+          "nominee_name": "Control Resonant",
+          "nominee_type": "game",
+          "game_title": "Control Resonant",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "grand-theft-auto-vi",
+          "nominee_name": "Grand Theft Auto VI",
+          "nominee_type": "game",
+          "game_title": "Grand Theft Auto VI",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "pragmata",
+          "nominee_name": "Pragmata",
+          "nominee_type": "game",
+          "game_title": "Pragmata",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "resident-evil-requiem",
+          "nominee_name": "Resident Evil Requiem",
+          "nominee_type": "game",
+          "game_title": "Resident Evil Requiem",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "the-legend-of-zelda-ocarina-of-time",
+          "nominee_name": "The Legend of Zelda: Ocarina of Time",
+          "nominee_type": "game",
+          "game_title": "The Legend of Zelda: Ocarina of Time",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "source_url": "https://thegameawards.com/winners/best-action-adventure"
+    },
+    {
+      "key": "best-rpg",
+      "name": "Best Role Playing",
+      "display_order": 170,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "final-fantasy-resonance",
+          "nominee_name": "Final Fantasy Resonance",
+          "nominee_type": "game",
+          "game_title": "Final Fantasy Resonance",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "fire-emblem-fortunes-weave",
+          "nominee_name": "Fire Emblem Fortune’s Weave",
+          "nominee_type": "game",
+          "game_title": "Fire Emblem Fortune’s Weave",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "monster-hunter-stories-3-twisted-reflection",
+          "nominee_name": "Monster Hunter Stories 3: Twisted Reflection",
+          "nominee_type": "game",
+          "game_title": "Monster Hunter Stories 3: Twisted Reflection",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "the-blood-of-dawnwalker",
+          "nominee_name": "The Blood of Dawnwalker",
+          "nominee_type": "game",
+          "game_title": "The Blood of Dawnwalker",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "trails-in-the-sky-2nd-chapter",
+          "nominee_name": "Trails in the Sky 2nd Chapter",
+          "nominee_type": "game",
+          "game_title": "Trails in the Sky 2nd Chapter",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "source_url": "https://thegameawards.com/winners/best-role-playing"
+    },
+    {
+      "key": "best-fighting-game",
+      "name": "Best Fighting",
+      "display_order": 180,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "2xko",
+          "nominee_name": "2XKO",
+          "nominee_type": "game",
+          "game_title": "2XKO",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "avatar-legends-the-fighting-game",
+          "nominee_name": "Avatar Legends: The Fighting Game",
+          "nominee_type": "game",
+          "game_title": "Avatar Legends: The Fighting Game",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "invincible-vs",
+          "nominee_name": "Invincible VS",
+          "nominee_type": "game",
+          "game_title": "Invincible VS",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "marvel-t-kon-fighting-souls",
+          "nominee_name": "Marvel Tōkon: Fighting Souls",
+          "nominee_type": "game",
+          "game_title": "Marvel Tōkon: Fighting Souls",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "my-hero-academia-alls-justice",
+          "nominee_name": "My Hero Academia: All’s Justice",
+          "nominee_type": "game",
+          "game_title": "My Hero Academia: All’s Justice",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "source_url": "https://thegameawards.com/winners/best-fighting"
+    },
+    {
+      "key": "best-family-game",
+      "name": "Best Family",
+      "display_order": 190,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "big-walk",
+          "nominee_name": "Big Walk",
+          "nominee_type": "game",
+          "game_title": "Big Walk",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "lego-batman-legacy-of-the-dark-knight",
+          "nominee_name": "Lego Batman: Legacy of the Dark Knight",
+          "nominee_type": "game",
+          "game_title": "Lego Batman: Legacy of the Dark Knight",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "nintendo-switch-sports-resort",
+          "nominee_name": "Nintendo Switch Sports Resort",
+          "nominee_type": "game",
+          "game_title": "Nintendo Switch Sports Resort",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "pok-mon-pokopia",
+          "nominee_name": "Pokémon Pokopia",
+          "nominee_type": "game",
+          "game_title": "Pokémon Pokopia",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "yoshi-and-the-mysterious-book",
+          "nominee_name": "Yoshi and the Mysterious Book",
+          "nominee_type": "game",
+          "game_title": "Yoshi and the Mysterious Book",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "source_url": "https://thegameawards.com/winners/best-family"
+    },
+    {
+      "key": "best-sim-strategy",
+      "name": "Best Sim / Strategy",
+      "display_order": 200,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "mewgenics",
+          "nominee_name": "Mewgenics",
+          "nominee_type": "game",
+          "game_title": "Mewgenics",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "planet-zoo-2",
+          "nominee_name": "Planet Zoo 2",
+          "nominee_type": "game",
+          "game_title": "Planet Zoo 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "pok-mon-pokopia",
+          "nominee_name": "Pokémon Pokopia",
+          "nominee_type": "game",
+          "game_title": "Pokémon Pokopia",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "slay-the-spire-2",
+          "nominee_name": "Slay the Spire 2",
+          "nominee_type": "game",
+          "game_title": "Slay the Spire 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "star-wars-zero-company",
+          "nominee_name": "Star Wars Zero Company",
+          "nominee_type": "game",
+          "game_title": "Star Wars Zero Company",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "source_url": "https://thegameawards.com/winners/best-sim-strategy"
+    },
+    {
+      "key": "best-sports-racing",
+      "name": "Best Sports / Racing",
+      "display_order": 210,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "ea-sports-fc-27",
+          "nominee_name": "EA Sports FC 27",
+          "nominee_type": "game",
+          "game_title": "EA Sports FC 27",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "forza-horizon-6",
+          "nominee_name": "Forza Horizon 6",
+          "nominee_type": "game",
+          "game_title": "Forza Horizon 6",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "nintendo-switch-sports-resort",
+          "nominee_name": "Nintendo Switch Sports Resort",
+          "nominee_type": "game",
+          "game_title": "Nintendo Switch Sports Resort",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "screamer",
+          "nominee_name": "Screamer",
+          "nominee_type": "game",
+          "game_title": "Screamer",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "star-wars-galactic-racer",
+          "nominee_name": "Star Wars: Galactic Racer",
+          "nominee_type": "game",
+          "game_title": "Star Wars: Galactic Racer",
+          "status": "winner",
+          "image_url": null
+        }
+      ],
+      "source_url": "https://thegameawards.com/winners/best-sports-racing"
+    },
+    {
+      "key": "best-multiplayer-game",
+      "name": "Best Multiplayer",
+      "display_order": 220,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "big-walk",
+          "nominee_name": "Big Walk",
+          "nominee_type": "game",
+          "game_title": "Big Walk",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "call-of-duty-modern-warfare-4",
+          "nominee_name": "Call of Duty: Modern Warfare 4",
+          "nominee_type": "game",
+          "game_title": "Call of Duty: Modern Warfare 4",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "gears-of-war-e-day",
+          "nominee_name": "Gears of War: E-Day",
+          "nominee_type": "game",
+          "game_title": "Gears of War: E-Day",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "marathon",
+          "nominee_name": "Marathon",
+          "nominee_type": "game",
+          "game_title": "Marathon",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "meccha-chameleon",
+          "nominee_name": "Meccha Chameleon",
+          "nominee_type": "game",
+          "game_title": "Meccha Chameleon",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "orbitals",
+          "nominee_name": "Orbitals",
+          "nominee_type": "game",
+          "game_title": "Orbitals",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "source_url": "https://thegameawards.com/winners/best-multiplayer"
+    },
+    {
+      "key": "best-adaptation",
+      "name": "Best Adaptation",
+      "display_order": 230,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "cyberpunk-edgerunners-2",
+          "nominee_name": "Cyberpunk: Edgerunners 2",
+          "nominee_type": "adaptation",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "fallout-season-2",
+          "nominee_name": "Fallout (Season 2)",
+          "nominee_type": "adaptation",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "mortal-kombat-ii",
+          "nominee_name": "Mortal Kombat II",
+          "nominee_type": "adaptation",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "resident-evil",
+          "nominee_name": "Resident Evil",
+          "nominee_type": "adaptation",
+          "game_title": null,
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "the-super-mario-galaxy-movie",
+          "nominee_name": "The Super Mario Galaxy Movie",
+          "nominee_type": "adaptation",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "source_url": "https://thegameawards.com/winners/best-adaptation"
+    },
+    {
+      "key": "best-user-creation",
+      "name": "Best User Creation",
+      "display_order": 240,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "a-dream-of-silence-revamped",
+          "nominee_name": "A Dream of Silence: Revamped",
+          "nominee_type": "other",
+          "game_title": null,
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "create-aeronautics",
+          "nominee_name": "Create Aeronautics",
+          "nominee_type": "other",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "nopixel-v",
+          "nominee_name": "Nopixel V",
+          "nominee_type": "other",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "star-wars-droid-tycoon",
+          "nominee_name": "Star Wars Droid Tycoon",
+          "nominee_type": "other",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "ttk",
+          "nominee_name": "TTK",
+          "nominee_type": "other",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "source_url": "https://thegameawards.com/winners/best-user-creation"
+    },
+    {
+      "key": "content-creator-of-the-year",
+      "name": "Content Creator of the Year",
+      "display_order": 250,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "cdawg",
+          "nominee_name": "CDawg",
+          "nominee_type": "person",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "cellbit",
+          "nominee_name": "Cellbit",
+          "nominee_type": "person",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "ishowspeed",
+          "nominee_name": "iShowSpeed",
+          "nominee_type": "person",
+          "game_title": null,
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "lilsimsie",
+          "nominee_name": "LilSimsie",
+          "nominee_type": "person",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "ohnepixel",
+          "nominee_name": "OhnePixel",
+          "nominee_type": "person",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "source_url": "https://thegameawards.com/winners/content-creator-of-the-year"
+    },
+    {
+      "key": "best-esports-athlete",
+      "name": "Best Esports Athlete",
+      "display_order": 260,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "chovy",
+          "nominee_name": "Chovy",
+          "nominee_type": "person",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "donk",
+          "nominee_name": "Donk",
+          "nominee_type": "person",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "erde",
+          "nominee_name": "Erde",
+          "nominee_type": "person",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "yatoro",
+          "nominee_name": "Yatoro",
+          "nominee_type": "person",
+          "game_title": null,
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "zywoo",
+          "nominee_name": "ZywOo",
+          "nominee_type": "person",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "source_url": "https://thegameawards.com/winners/best-esports-athlete"
+    },
+    {
+      "key": "best-esports-game",
+      "name": "Best Esports Game",
+      "display_order": 270,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "counter-strike-2",
+          "nominee_name": "Counter-Strike 2",
+          "nominee_type": "game",
+          "game_title": "Counter-Strike 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "dota-2",
+          "nominee_name": "Dota 2",
+          "nominee_type": "game",
+          "game_title": "Dota 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "league-of-legends",
+          "nominee_name": "League of Legends",
+          "nominee_type": "game",
+          "game_title": "League of Legends",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "mobile-legends-bang-bang",
+          "nominee_name": "Mobile Legends: Bang Bang",
+          "nominee_type": "game",
+          "game_title": "Mobile Legends: Bang Bang",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "valorant",
+          "nominee_name": "Valorant",
+          "nominee_type": "game",
+          "game_title": "Valorant",
+          "status": "nominee",
+          "image_url": null
+        }
+      ],
+      "source_url": "https://thegameawards.com/winners/best-esports-game"
+    },
+    {
+      "key": "best-esports-team",
+      "name": "Best Esports Team",
+      "display_order": 280,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "gen-g-league-of-legends",
+          "nominee_name": "Gen.G (League of Legends)",
+          "nominee_type": "team",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "loud-valorant",
+          "nominee_name": "LOUD (Valorant)",
+          "nominee_type": "team",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "team-falcons-counter-strike-2",
+          "nominee_name": "Team Falcons (Counter-Strike 2)",
+          "nominee_type": "team",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "team-falcons-rocket-league",
+          "nominee_name": "Team Falcons (Rocket League)",
+          "nominee_type": "team",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "team-spirit-dota-2",
+          "nominee_name": "Team Spirit (Dota 2)",
+          "nominee_type": "team",
+          "game_title": null,
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "team-vitality-counter-strike-2",
+          "nominee_name": "Team Vitality (Counter-Strike 2)",
+          "nominee_type": "team",
+          "game_title": null,
+          "status": "winner",
+          "image_url": null
+        }
+      ],
+      "source_url": "https://thegameawards.com/winners/best-esports-team"
+    },
+    {
+      "key": "most-anticipated-game",
+      "name": "Most Anticipated Game",
+      "display_order": 290,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "fable",
+          "nominee_name": "Fable",
+          "nominee_type": "game",
+          "game_title": "Fable",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "final-fantasy-vii-revelation",
+          "nominee_name": "Final Fantasy VII Revelation",
+          "nominee_type": "game",
+          "game_title": "Final Fantasy VII Revelation",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "god-of-war-laufey",
+          "nominee_name": "God of War Laufey",
+          "nominee_type": "game",
+          "game_title": "God of War Laufey",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "resident-evil-veronica",
+          "nominee_name": "Resident Evil Veronica",
+          "nominee_type": "game",
+          "game_title": "Resident Evil Veronica",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "the-witcher-4",
+          "nominee_name": "The Witcher 4",
+          "nominee_type": "game",
+          "game_title": "The Witcher IV",
+          "status": "winner",
+          "image_url": null
+        }
+      ],
+      "source_url": "https://thegameawards.com/winners/most-anticipated-game"
+    },
+    {
+      "key": "players-voice",
+      "name": "Players' Voice",
+      "display_order": 300,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "resident-evil-requiem",
+          "nominee_name": "Resident Evil Requiem",
+          "nominee_type": "game",
+          "game_title": "Resident Evil Requiem",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "grand-theft-auto-vi",
+          "nominee_name": "Grand Theft Auto VI",
+          "nominee_type": "game",
+          "game_title": "Grand Theft Auto VI",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "the-legend-of-zelda-ocarina-of-time",
+          "nominee_name": "The Legend of Zelda: Ocarina of Time",
+          "nominee_type": "game",
+          "game_title": "The Legend of Zelda: Ocarina of Time",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "pragmata",
+          "nominee_name": "Pragmata",
+          "nominee_type": "game",
+          "game_title": "Pragmata",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "wuthering-waves",
+          "nominee_name": "Wuthering Waves",
+          "nominee_type": "game",
+          "game_title": "Wuthering Waves",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    }
+  ]
+}

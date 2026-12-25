@@ -70,5 +70,11 @@
     "verified": true,
     "status": "published",
     "sha256": "30d0d40f8f782e69a3a9a09907d6c75d82cc885b318445d26e45243968e035c8"
+  },
+  {
+    "year": 2026,
+    "verified": true,
+    "status": "published",
+    "sha256": "ce31de81e25077aa8c9b6ec0e3090147d197a00cbd74930eaf38860e6e176663"
   }
 ]

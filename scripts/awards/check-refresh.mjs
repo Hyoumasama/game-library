@@ -1,0 +1,61 @@
+import { chromium } from 'playwright';
+import assert from 'node:assert/strict';
+import { writeFile } from 'node:fs/promises';
+const base = process.env.AWARDS_PREVIEW_URL || 'http://127.0.0.1:4400';
+const browser = await chromium.launch({ headless:true, channel:"msedge" });
+const errors = [], results = [];
+try {
+  for (const width of [1440, 768, 390]) {
+    const page = await browser.newPage({ viewport:{ width,height:1000 } });
+    await page.route('**/*', route => route.request().resourceType() === 'image' ? route.abort() : route.continue());
+    page.on('pageerror', error => errors.push(error.message));
+    await page.goto(`${base}/goty`, { waitUntil:'networkidle' });
+    await page.getByRole('heading',{name:'Awards 2026',exact:true}).waitFor();
+    assert.equal(await page.getByRole('combobox',{name:'Year',exact:true}).inputValue(),'2026');
+    assert.equal(await page.getByRole('combobox',{name:'Show',exact:true}).inputValue(),'all');
+    assert.equal(await page.getByRole('navigation',{name:'Award editions'}).count(),0);
+    assert.equal(await page.getByText('Edition coverage',{exact:true}).count(),0);
+    for(const name of ['All entries','Owned games','Winners']) assert.equal(await page.getByRole('button',{name,exact:true}).count(),1);
+    assert.ok(await page.locator('section[id]').count()>0);
+    await page.getByRole('combobox',{name:'Show',exact:true}).selectOption('tga');
+    await page.waitForURL('**/goty?year=2026&show=tga');
+    await page.waitForFunction(()=>document.querySelector('[aria-busy]')?.getAttribute('aria-busy')==='false');
+    assert.equal(await page.getByRole('combobox',{name:'Show',exact:true}).inputValue(),'tga');
+    const all = await page.locator('section[id] article, section[id] a[href^="/game/"]').count();
+    await page.getByRole('button',{name:'Winners',exact:true}).click();
+    const winners = await page.locator('section[id] article, section[id] a[href^="/game/"]').count();
+    assert.ok(winners<all);
+    await page.getByRole('button',{name:'Owned games',exact:true}).click();
+    assert.equal(await page.locator('section[id] article').count(),0);
+    await page.getByRole('button',{name:'All entries',exact:true}).click();
+    await page.getByRole('textbox',{name:'Search nominees and categories'}).fill('no-such-award-xyz');
+    assert.equal(await page.getByText('No entries match these filters.',{exact:true}).count(),1);
+    await page.getByRole('textbox',{name:'Search nominees and categories'}).fill('');
+    await page.getByRole('combobox',{name:'Jump to category'}).selectOption('best-narrative');
+    await page.getByRole('combobox',{name:'Year',exact:true}).selectOption('2025');
+    await page.getByRole('heading',{name:'Awards 2025',exact:true}).waitFor();
+    assert.equal(await page.getByRole('combobox',{name:'Show',exact:true}).inputValue(),'tga');
+    await page.getByRole('combobox',{name:'Show',exact:true}).selectOption('all');
+    await page.waitForURL('**/goty?year=2025');
+    await page.reload({waitUntil:'networkidle'});
+    assert.equal(await page.getByRole('combobox',{name:'Show',exact:true}).inputValue(),'all');
+    await page.getByRole('combobox',{name:'Year',exact:true}).selectOption('2026');
+    await page.getByRole('heading',{name:'Awards 2026',exact:true}).waitFor();
+    await page.getByRole('combobox',{name:'Show',exact:true}).selectOption('steam');
+    await page.waitForURL('**/goty?year=2026&show=steam');
+    await page.waitForFunction(()=>document.querySelector('[aria-busy]')?.getAttribute('aria-busy')==='false');
+    assert.ok(await page.getByText(/Results pending/).count()>0);
+    await page.getByRole('button',{name:'Winners',exact:true}).click();
+    assert.equal(await page.getByText('No entries match these filters.',{exact:true}).count(),1);
+    const overflow = await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth);
+    assert.equal(overflow,false);
+    await page.goto(`${base}/goty`,{waitUntil:'networkidle'});
+    await page.screenshot({path:`.cache/awards-refresh/awards-${width}.png`});
+    results.push({width,all,winners,overflow});
+    await page.close();
+  }
+  assert.deepEqual(errors,[]);
+  await writeFile('docs/awards-refresh-browser-report.json',JSON.stringify({environment:'isolated PGlite preview',results,errors},null,2)+'\n');
+  console.log(JSON.stringify({results,errors}));
+} finally { await browser.close(); }
+

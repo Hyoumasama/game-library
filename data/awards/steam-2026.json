@@ -1,0 +1,687 @@
+{
+  "organization": "steam",
+  "year": 2026,
+  "ceremony_name": "The Steam Awards 2026",
+  "ceremony_date": "2027-01-02",
+  "status": "incomplete",
+  "verified": false,
+  "source_url": "https://store.steampowered.com/steamawards/2026?l=english",
+  "official_source_url": "https://store.steampowered.com/steamawards/2026?l=english",
+  "verification_notes": "",
+  "data_notes": "Official 14-category finalist ballot as of 2026-12-25. Voting closes January 2, 2027; winners have not been announced. All entries remain nominees.",
+  "categories": [
+    {
+      "key": "hall-of-fame",
+      "name": "Hall of Fame",
+      "display_order": 0,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "the-witcher-3-wild-hunt-remastered",
+          "nominee_name": "The Witcher 3: Wild Hunt — Remastered",
+          "nominee_type": "game",
+          "game_title": "The Witcher 3: Wild Hunt — Remastered",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "baldurs-gate-3",
+          "nominee_name": "Baldur's Gate 3",
+          "nominee_type": "game",
+          "game_title": "Baldur's Gate 3",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "red-dead-redemption-2",
+          "nominee_name": "Red Dead Redemption 2",
+          "nominee_type": "game",
+          "game_title": "Red Dead Redemption 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "elden-ring",
+          "nominee_name": "ELDEN RING",
+          "nominee_type": "game",
+          "game_title": "ELDEN RING",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "grand-theft-auto-v-enhanced",
+          "nominee_name": "Grand Theft Auto V Enhanced",
+          "nominee_type": "game",
+          "game_title": "Grand Theft Auto V Enhanced",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "game-of-the-year",
+      "name": "Game of the Year",
+      "display_order": 10,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "forza-horizon-6",
+          "nominee_name": "Forza Horizon 6",
+          "nominee_type": "game",
+          "game_title": "Forza Horizon 6",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "crimson-desert-enhanced",
+          "nominee_name": "Crimson Desert Enhanced",
+          "nominee_type": "game",
+          "game_title": "Crimson Desert Enhanced",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "resident-evil-requiem",
+          "nominee_name": "Resident Evil Requiem",
+          "nominee_type": "game",
+          "game_title": "Resident Evil Requiem",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "007-first-light",
+          "nominee_name": "007 First Light",
+          "nominee_type": "game",
+          "game_title": "007 First Light",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "phantom-blade-zero",
+          "nominee_name": "Phantom Blade Zero",
+          "nominee_type": "game",
+          "game_title": "Phantom Blade Zero",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "vr-game-of-the-year",
+      "name": "VR Game of the Year",
+      "display_order": 20,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "hot-dogs-horseshoes-hand-grenades",
+          "nominee_name": "Hot Dogs, Horseshoes & Hand Grenades",
+          "nominee_type": "game",
+          "game_title": "Hot Dogs, Horseshoes & Hand Grenades",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "into-the-radius-2",
+          "nominee_name": "Into the Radius 2",
+          "nominee_type": "game",
+          "game_title": "Into the Radius 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "little-nightmares-vr-altered-echoes",
+          "nominee_name": "Little Nightmares VR: Altered Echoes",
+          "nominee_type": "game",
+          "game_title": "Little Nightmares VR: Altered Echoes",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "convrgence",
+          "nominee_name": "CONVRGENCE",
+          "nominee_type": "game",
+          "game_title": "CONVRGENCE",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "gas-n-cars",
+          "nominee_name": "Gas N Cars",
+          "nominee_type": "game",
+          "game_title": "Gas N Cars",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "labor-of-love",
+      "name": "Labor of Love",
+      "display_order": 30,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "dota-2",
+          "nominee_name": "Dota 2",
+          "nominee_type": "game",
+          "game_title": "Dota 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "project-zomboid",
+          "nominee_name": "Project Zomboid",
+          "nominee_type": "game",
+          "game_title": "Project Zomboid",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "no-mans-sky",
+          "nominee_name": "No Man's Sky",
+          "nominee_type": "game",
+          "game_title": "No Man's Sky",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "dead-by-daylight",
+          "nominee_name": "Dead by Daylight",
+          "nominee_type": "game",
+          "game_title": "Dead by Daylight",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "helldivers-2",
+          "nominee_name": "HELLDIVERS™ 2",
+          "nominee_type": "game",
+          "game_title": "HELLDIVERS™ 2",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-handheld-game",
+      "name": "Best Handheld Game",
+      "display_order": 40,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "valheim",
+          "nominee_name": "Valheim",
+          "nominee_type": "game",
+          "game_title": "Valheim",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "palworld",
+          "nominee_name": "Palworld",
+          "nominee_type": "game",
+          "game_title": "Palworld",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "subnautica-2",
+          "nominee_name": "Subnautica 2",
+          "nominee_type": "game",
+          "game_title": "Subnautica 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "forza-horizon-6",
+          "nominee_name": "Forza Horizon 6",
+          "nominee_type": "game",
+          "game_title": "Forza Horizon 6",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "slay-the-spire-2",
+          "nominee_name": "Slay the Spire 2",
+          "nominee_type": "game",
+          "game_title": "Slay the Spire 2",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "just-five-more-minutes",
+      "name": "Just Five More Minutes",
+      "display_order": 50,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "palworld",
+          "nominee_name": "Palworld",
+          "nominee_type": "game",
+          "game_title": "Palworld",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "subnautica-2",
+          "nominee_name": "Subnautica 2",
+          "nominee_type": "game",
+          "game_title": "Subnautica 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "slay-the-spire-2",
+          "nominee_name": "Slay the Spire 2",
+          "nominee_type": "game",
+          "game_title": "Slay the Spire 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "death-stranding-2-on-the-beach",
+          "nominee_name": "DEATH STRANDING 2: ON THE BEACH",
+          "nominee_type": "game",
+          "game_title": "DEATH STRANDING 2: ON THE BEACH",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "crimson-desert-enhanced",
+          "nominee_name": "Crimson Desert Enhanced",
+          "nominee_type": "game",
+          "game_title": "Crimson Desert Enhanced",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "defies-description",
+      "name": "Defies Description",
+      "display_order": 60,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "pragmata",
+          "nominee_name": "PRAGMATA",
+          "nominee_type": "game",
+          "game_title": "PRAGMATA",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "yapyap",
+          "nominee_name": "YAPYAP",
+          "nominee_type": "game",
+          "game_title": "YAPYAP",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "scritchy-scratchy",
+          "nominee_name": "Scritchy Scratchy",
+          "nominee_type": "game",
+          "game_title": "Scritchy Scratchy",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "rob-run",
+          "nominee_name": "ROB RUN",
+          "nominee_type": "game",
+          "game_title": "ROB RUN",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "meccha-chameleon",
+          "nominee_name": "MECCHA CHAMELEON",
+          "nominee_type": "game",
+          "game_title": "MECCHA CHAMELEON",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "this-is-my-job-now",
+      "name": "This Is My Job Now",
+      "display_order": 70,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "tcg-card-shop-simulator",
+          "nominee_name": "TCG Card Shop Simulator",
+          "nominee_type": "game",
+          "game_title": "TCG Card Shop Simulator",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "quarantine-zone-the-last-check",
+          "nominee_name": "Quarantine Zone: The Last Check",
+          "nominee_type": "game",
+          "game_title": "Quarantine Zone: The Last Check",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "shift-at-midnight",
+          "nominee_name": "Shift At Midnight",
+          "nominee_type": "game",
+          "game_title": "Shift At Midnight",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "dressmaker",
+          "nominee_name": "Dressmaker",
+          "nominee_type": "game",
+          "game_title": "Dressmaker",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "probably-stolen-cyberpunk-shopkeeper-sim",
+          "nominee_name": "Probably Stolen - Cyberpunk Shopkeeper Sim",
+          "nominee_type": "game",
+          "game_title": "Probably Stolen - Cyberpunk Shopkeeper Sim",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "better-with-friends",
+      "name": "Better With Friends",
+      "display_order": 80,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "lego-batman-legacy-of-the-dark-knight",
+          "nominee_name": "LEGO® Batman™: Legacy of the Dark Knight",
+          "nominee_type": "game",
+          "game_title": "LEGO® Batman™: Legacy of the Dark Knight",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "far-far-west",
+          "nominee_name": "Far Far West",
+          "nominee_type": "game",
+          "game_title": "Far Far West",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "gamble-with-your-friends",
+          "nominee_name": "Gamble With Your Friends",
+          "nominee_type": "game",
+          "game_title": "Gamble With Your Friends",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "how-to-fish",
+          "nominee_name": "How to Fish",
+          "nominee_type": "game",
+          "game_title": "How to Fish",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "bombanana",
+          "nominee_name": "BOMBANANA!",
+          "nominee_type": "game",
+          "game_title": "BOMBANANA!",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "outstanding-visual-style",
+      "name": "Outstanding Visual Style",
+      "display_order": 90,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "reanimal",
+          "nominee_name": "REANIMAL",
+          "nominee_type": "game",
+          "game_title": "REANIMAL",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "mouse-p-i-for-hire",
+          "nominee_name": "MOUSE: P.I. For Hire",
+          "nominee_type": "game",
+          "game_title": "MOUSE: P.I. For Hire",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "control-resonant",
+          "nominee_name": "CONTROL Resonant",
+          "nominee_type": "game",
+          "game_title": "CONTROL Resonant",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "assassins-creed-black-flag-resynced",
+          "nominee_name": "Assassin's Creed Black Flag Resynced",
+          "nominee_type": "game",
+          "game_title": "Assassin's Creed Black Flag Resynced",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "resident-evil-requiem",
+          "nominee_name": "Resident Evil Requiem",
+          "nominee_type": "game",
+          "game_title": "Resident Evil Requiem",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-game-you-suck-at",
+      "name": "Best Game You Suck At",
+      "display_order": 100,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "valheim",
+          "nominee_name": "Valheim",
+          "nominee_type": "game",
+          "game_title": "Valheim",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "mortal-shell-ii",
+          "nominee_name": "Mortal Shell II",
+          "nominee_type": "game",
+          "game_title": "Mortal Shell II",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "onimusha-way-of-the-sword",
+          "nominee_name": "Onimusha: Way of the Sword",
+          "nominee_type": "game",
+          "game_title": "Onimusha: Way of the Sword",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "nioh-3",
+          "nominee_name": "Nioh 3",
+          "nominee_type": "game",
+          "game_title": "Nioh 3",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "phantom-blade-zero",
+          "nominee_name": "Phantom Blade Zero",
+          "nominee_type": "game",
+          "game_title": "Phantom Blade Zero",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-soundtrack",
+      "name": "Best Soundtrack",
+      "display_order": 110,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "mewgenics",
+          "nominee_name": "Mewgenics",
+          "nominee_type": "game",
+          "game_title": "Mewgenics",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "forever-ago",
+          "nominee_name": "Forever Ago",
+          "nominee_type": "game",
+          "game_title": "Forever Ago",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "ace-combat-8-wings-of-theve",
+          "nominee_name": "ACE COMBAT 8: WINGS OF THEVE",
+          "nominee_type": "game",
+          "game_title": "ACE COMBAT 8: WINGS OF THEVE",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "mixtape",
+          "nominee_name": "Mixtape",
+          "nominee_type": "game",
+          "game_title": "Mixtape",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "zenless-zone-zero",
+          "nominee_name": "Zenless Zone Zero",
+          "nominee_type": "game",
+          "game_title": "Zenless Zone Zero",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "outstanding-story-rich-game",
+      "name": "Outstanding Story-Rich Game",
+      "display_order": 120,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "esoteric-ebb",
+          "nominee_name": "Esoteric Ebb",
+          "nominee_type": "game",
+          "game_title": "Esoteric Ebb",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "annihilated",
+          "nominee_name": "Annihilated",
+          "nominee_type": "game",
+          "game_title": "Annihilated",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "final-fantasy-resonance",
+          "nominee_name": "FINAL FANTASY RESONANCE",
+          "nominee_type": "game",
+          "game_title": "FINAL FANTASY RESONANCE",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "the-blood-of-dawnwalker",
+          "nominee_name": "The Blood of Dawnwalker",
+          "nominee_type": "game",
+          "game_title": "The Blood of Dawnwalker",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "007-first-light",
+          "nominee_name": "007 First Light",
+          "nominee_type": "game",
+          "game_title": "007 First Light",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "sit-back-and-relax",
+      "name": "Sit Back and Relax",
+      "display_order": 130,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "big-walk",
+          "nominee_name": "Big Walk",
+          "nominee_type": "game",
+          "game_title": "Big Walk",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "transport-fever-3",
+          "nominee_name": "Transport Fever 3",
+          "nominee_type": "game",
+          "game_title": "Transport Fever 3",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "potato-please",
+          "nominee_name": "Potato Please",
+          "nominee_type": "game",
+          "game_title": "Potato Please",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "moon-sweepers",
+          "nominee_name": "Moon Sweepers",
+          "nominee_type": "game",
+          "game_title": "Moon Sweepers",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "one-more-lawn",
+          "nominee_name": "One More Lawn",
+          "nominee_type": "game",
+          "game_title": "One More Lawn",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    }
+  ],
+  "results_pending": true
+}

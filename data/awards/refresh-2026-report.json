@@ -1,0 +1,99 @@
+{
+  "checked_at": "2026-12-25",
+  "season_convention": "Spring ceremonies honor the previous calendar-year season; autumn/winter shows retain their named year.",
+  "editions": [
+    {
+      "file": "tga-2026.json",
+      "status": "published",
+      "categories": 31,
+      "entries": 160,
+      "winners": 31,
+      "sources": [
+        "https://thegameawards.com/winners",
+        "https://thegameawards.com/brackets/players-voice",
+        "https://www.shacknews.com/article/151615/the-game-awards-2026-winners-trailers"
+      ],
+      "sha256": "ce31de81e25077aa8c9b6ec0e3090147d197a00cbd74930eaf38860e6e176663"
+    },
+    {
+      "file": "dice-2025.json",
+      "status": "published",
+      "categories": 24,
+      "entries": 114,
+      "winners": 24,
+      "sources": [
+        "https://en.wikipedia.org/wiki/29th_Annual_D.I.C.E._Awards",
+        "https://gameinformer.com/2026/02/13/every-winner-at-the-29th-annual-dice-awards"
+      ],
+      "sha256": "6b48e22c0084daa64761cb0e669c57ff912d62b28dcc766c69166933f877d3b1"
+    },
+    {
+      "file": "bafta-2025.json",
+      "status": "published",
+      "categories": 18,
+      "entries": 103,
+      "winners": 18,
+      "sources": [
+        "https://en.wikipedia.org/wiki/22nd_British_Academy_Games_Awards",
+        "https://www.bafta.org/media-centre/press-releases/winners-2026-games-awards/"
+      ],
+      "sha256": "1ac9615d9ab3b78e53813ab8269ad330d8f3809d6e73cfa480072c917d5397ac"
+    },
+    {
+      "file": "gdca-2025.json",
+      "status": "published",
+      "categories": 12,
+      "entries": 48,
+      "winners": 12,
+      "sources": [
+        "https://gamechoiceawards.com/recipients/",
+        "https://gdconf.com/article/don-daglow-and-rebecca-ann-heineman-honored-at-gdca-2026/"
+      ],
+      "sha256": "6c0ff14868d3f124c268002b1b18e3c157f7e85a3e8f3beb83d47280bffd9597"
+    },
+    {
+      "file": "pcgamer-2026.json",
+      "status": "published",
+      "categories": 16,
+      "entries": 16,
+      "winners": 16,
+      "sources": [
+        "https://www.pcgamer.com/games/pc-gamers-game-of-the-year-awards-2026/"
+      ],
+      "sha256": "abe45e9c901df8100a08201a36f6f4ff556db57c30572dc54cfa59f95323846d"
+    },
+    {
+      "file": "joystick-2025.json",
+      "status": "published",
+      "categories": 25,
+      "entries": 173,
+      "winners": 25,
+      "sources": [
+        "https://www.gamesradar.com/games/events-conferences/golden-joystick-awards-2025-all-winners/"
+      ],
+      "sha256": "0b70379a4143efcbab465e53255c278e0d18c373bc3890fdbdab8e39eb4aae65"
+    },
+    {
+      "file": "joystick-2026.json",
+      "status": "published",
+      "categories": 25,
+      "entries": 25,
+      "winners": 25,
+      "sources": [
+        "https://www.gamesradar.com/games/all-the-golden-joystick-awards-2026-winners-revealed/"
+      ],
+      "sha256": "135925133785bbdc9545252358ef06ef64513de1dab0d7e145ead379bf2c1bf6"
+    },
+    {
+      "file": "steam-2026.json",
+      "status": "incomplete",
+      "categories": 14,
+      "entries": 70,
+      "winners": 0,
+      "sources": [
+        "https://store.steampowered.com/steamawards/2026?l=english"
+      ],
+      "sha256": "47f6f6898115ddee78a4c069fd49950accd66a23abd98c764b2abf395ddb58fe"
+    }
+  ]
+}
