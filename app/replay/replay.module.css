@@ -558,3 +558,160 @@
     font-size: 13px;
   }
 }
+.replay section {
+  scroll-margin-top: 28px;
+}
+.replay :is(a, button, select, summary):focus-visible {
+  outline: 2px solid var(--lime);
+  outline-offset: 5px;
+}
+.chapters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 32px;
+}
+.chapters a {
+  padding: 10px 16px;
+  border: 1px solid #3b354b;
+  border-radius: 24px;
+  font: 12px monospace;
+  color: #d5cee8;
+  transition:
+    background 0.2s,
+    border-color 0.2s;
+}
+.chapters a:hover {
+  background: #282034;
+  border-color: var(--purple);
+}
+.row > div,
+.deck > *,
+.shopping > *,
+.equalizer > div > * {
+  min-width: 0;
+}
+.row h3,
+.receipt span,
+.options button {
+  overflow-wrap: anywhere;
+}
+.switcher {
+  flex-wrap: wrap;
+}
+.chart {
+  margin-top: 20px;
+}
+.chart button {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: stretch;
+  text-align: center;
+  gap: 8px;
+  min-width: 0;
+  padding: 6px 2px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #ada4bd;
+}
+.chart button i {
+  background: var(--purple);
+}
+.chart button[aria-pressed="true"] {
+  background: #ffffff0a;
+  color: var(--lime);
+}
+.chart button[aria-pressed="true"] i {
+  background: var(--lime);
+}
+.chart button:hover {
+  background: #ffffff0d;
+}
+.monthDetail {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  min-height: 168px;
+  padding: 28px;
+  border: 1px solid #383044;
+  border-radius: 16px;
+  margin-top: 16px;
+  background: linear-gradient(120deg, #211831, #121017);
+}
+.monthDetail h3 {
+  margin-top: 12px;
+  font-size: clamp(20px, 3vw, 32px);
+  font-weight: bold;
+  letter-spacing: -0.04em;
+}
+.monthDetail li {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  padding: 8px 0;
+  border-bottom: 1px solid #ffffff16;
+}
+.monthDetail a {
+  overflow-wrap: anywhere;
+}
+.monthDetail b {
+  white-space: nowrap;
+  color: var(--lime);
+}
+.outro {
+  text-align: center;
+  margin-top: 100px;
+  padding: 64px 20px;
+  border-top: 1px solid #393044;
+  background: radial-gradient(ellipse at top, #34205788, transparent 70%);
+}
+.outro p {
+  color: #c4bbda;
+}
+@media (max-width: 680px) {
+  .monthDetail {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+  .row {
+    grid-template-columns: 40px minmax(0, 1fr) auto;
+  }
+  .row img {
+    width: 40px;
+    height: 60px;
+  }
+  .replay section {
+    margin-top: 56px;
+  }
+  .options button {
+    padding: 12px 4px;
+    font-size: 13px;
+  }
+  .options i {
+    flex-shrink: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .replay .pending,
+  .replay .pending * {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+@media print {
+  .replay .pending,
+  .replay .pending * {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .chapters,
+  .replay header select {
+    display: none;
+  }
+  .replay section {
+    break-inside: avoid;
+  }
+}

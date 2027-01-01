@@ -1,0 +1,414 @@
+{
+  "organization": "joystick",
+  "year": 2026,
+  "ceremony_name": "44th Golden Joystick Awards",
+  "ceremony_date": "2026-11-11",
+  "status": "published",
+  "verified": true,
+  "source_url": "https://www.gamesradar.com/games/all-the-golden-joystick-awards-2026-winners-revealed/",
+  "official_source_url": "https://www.gamesradar.com/games/all-the-golden-joystick-awards-2026-winners-revealed/",
+  "verification_notes": "Reviewed 2026-12-25 against the cited results. All 25 winners from the organizer’s official results page. This page does not publish nominee lists; this edition contains winners only.",
+  "data_notes": "All 25 winners from the organizer’s official results page. This page does not publish nominee lists; this edition contains winners only.",
+  "categories": [
+    {
+      "key": "best-storytelling",
+      "name": "Best Storytelling",
+      "display_order": 0,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "dispatch",
+          "nominee_name": "Dispatch",
+          "nominee_type": "game",
+          "game_title": "Dispatch",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-audio-design",
+      "name": "Best Audio Design",
+      "display_order": 10,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "onimusha-way-of-the-sword",
+          "nominee_name": "Onimusha: Way of the Sword",
+          "nominee_type": "game",
+          "game_title": "Onimusha: Way of the Sword",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-multiplayer-game",
+      "name": "Best Multiplayer Game",
+      "display_order": 20,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "meccha-chameleon",
+          "nominee_name": "MECCHA CHAMELEON",
+          "nominee_type": "game",
+          "game_title": "MECCHA CHAMELEON",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-visual-design",
+      "name": "Best Visual Design",
+      "display_order": 30,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "control-resonant",
+          "nominee_name": "CONTROL: Resonant",
+          "nominee_type": "game",
+          "game_title": "CONTROL: Resonant",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-game-expansion",
+      "name": "Best Game Expansion",
+      "display_order": 40,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "doom-the-dark-ages-revelations",
+          "nominee_name": "DOOM: The Dark Ages - Revelations",
+          "nominee_type": "game",
+          "game_title": "DOOM: The Dark Ages - Revelations",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-indie-game-self-published",
+      "name": "Best Indie Game - Self-Published",
+      "display_order": 50,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "meccha-chameleon",
+          "nominee_name": "MECCHA CHAMELEON",
+          "nominee_type": "game",
+          "game_title": "MECCHA CHAMELEON",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-indie-game",
+      "name": "Best Indie Game",
+      "display_order": 60,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "valheim",
+          "nominee_name": "Valheim",
+          "nominee_type": "game",
+          "game_title": "Valheim",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-gaming-hardware",
+      "name": "Best Gaming Hardware",
+      "display_order": 70,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "steam-controller",
+          "nominee_name": "Steam Controller",
+          "nominee_type": "other",
+          "game_title": null,
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "studio-of-the-year",
+      "name": "Studio of the Year",
+      "display_order": 80,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "capcom",
+          "nominee_name": "CAPCOM",
+          "nominee_type": "team",
+          "game_title": null,
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-early-access-game",
+      "name": "Best Early Access Game",
+      "display_order": 90,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "subnautica-2",
+          "nominee_name": "Subnautica 2",
+          "nominee_type": "game",
+          "game_title": "Subnautica 2",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-soundtrack",
+      "name": "Best Soundtrack",
+      "display_order": 100,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "dispatch",
+          "nominee_name": "Dispatch",
+          "nominee_type": "game",
+          "game_title": "Dispatch",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "still-playing-award-mobile",
+      "name": "Still Playing Award - Mobile",
+      "display_order": 110,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "balatro",
+          "nominee_name": "Balatro",
+          "nominee_type": "game",
+          "game_title": "Balatro",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "still-playing-award-pc-console",
+      "name": "Still Playing Award - PC & Console",
+      "display_order": 120,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "minecraft",
+          "nominee_name": "Minecraft",
+          "nominee_type": "game",
+          "game_title": "Minecraft",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "streamers-choice-award",
+      "name": "Streamer's Choice Award",
+      "display_order": 130,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "meccha-chameleon",
+          "nominee_name": "MECCHA CHAMELEON",
+          "nominee_type": "game",
+          "game_title": "MECCHA CHAMELEON",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-game-trailer",
+      "name": "Best Game Trailer",
+      "display_order": 140,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "resident-evil-requiem-evil-has-always-had-a-name",
+          "nominee_name": "Resident Evil Requiem - Evil Has Always Had a Name",
+          "nominee_type": "other",
+          "game_title": null,
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-remake-remaster",
+      "name": "Best Remake/Remaster",
+      "display_order": 150,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "the-witcher-3-wild-hunt-remastered",
+          "nominee_name": "The Witcher 3: Wild Hunt Remastered",
+          "nominee_type": "game",
+          "game_title": "The Witcher 3: Wild Hunt Remastered",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "developers-choice",
+      "name": "Developers' Choice",
+      "display_order": 160,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "meccha-chameleon",
+          "nominee_name": "MECCHA CHAMELEON",
+          "nominee_type": "game",
+          "game_title": "MECCHA CHAMELEON",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-game-adaptation",
+      "name": "Best Game Adaptation",
+      "display_order": 170,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "iron-lung",
+          "nominee_name": "Iron Lung",
+          "nominee_type": "adaptation",
+          "game_title": null,
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-supporting-performer",
+      "name": "Best Supporting Performer",
+      "display_order": 180,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "grace-saif",
+          "nominee_name": "Grace Saif",
+          "nominee_type": "person",
+          "game_title": "Pragmata",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "best-lead-performer",
+      "name": "Best Lead Performer",
+      "display_order": 190,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "angela-santalbano",
+          "nominee_name": "Angela Sant'Albano",
+          "nominee_type": "person",
+          "game_title": "Resident Evil Requiem",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "pc-game-of-the-year",
+      "name": "PC Game of the Year",
+      "display_order": 200,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "crimson-desert",
+          "nominee_name": "Crimson Desert",
+          "nominee_type": "game",
+          "game_title": "Crimson Desert",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "console-game-of-the-year",
+      "name": "Console Game of the Year",
+      "display_order": 210,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "resident-evil-requiem",
+          "nominee_name": "Resident Evil Requiem",
+          "nominee_type": "game",
+          "game_title": "Resident Evil Requiem",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "critics-choice-award",
+      "name": "Critics' Choice Award",
+      "display_order": 220,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "big-walk",
+          "nominee_name": "Big Walk",
+          "nominee_type": "game",
+          "game_title": "Big Walk",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "most-wanted-game",
+      "name": "Most Wanted Game",
+      "display_order": 230,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "the-witcher-4",
+          "nominee_name": "The Witcher 4",
+          "nominee_type": "game",
+          "game_title": "The Witcher IV",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "ultimate-game-of-the-year",
+      "name": "Ultimate Game of the Year",
+      "display_order": 240,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "resident-evil-requiem",
+          "nominee_name": "Resident Evil Requiem",
+          "nominee_type": "game",
+          "game_title": "Resident Evil Requiem",
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    }
+  ]
+}

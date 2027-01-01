@@ -1,5 +1,5 @@
 import Link from "next/link";
-import Image from "next/image";
+import SafeImage from "@/components/SafeImage";
 import AppNav from "@/components/AppNav";
 import {
   getMonthlyLogYears,
@@ -8,7 +8,7 @@ import {
 } from "@/lib/server/monthlyLogs";
 import { getReplayDetails } from "@/lib/server/replay";
 import { insights, summarize } from "@/lib/replay";
-import { Setup, Story, YearPicker } from "./Story";
+import { MonthlyTimeline, Setup, Story, YearPicker } from "./Story";
 import s from "./replay.module.css";
 
 export const metadata = { title: "Replay | Game Library" };
@@ -57,7 +57,11 @@ export default async function Replay({
     {
       game: report.regular,
       label: "The regular",
-      value: report.regular?.months.size + " active months",
+      value:
+        report.regular?.months.size +
+        (report.regular?.months.size === 1
+          ? " active month"
+          : " active months"),
     },
     {
       game: report.favorite,
@@ -97,7 +101,12 @@ export default async function Replay({
                 {top.map((g) => (
                   <div key={g.id}>
                     {g.cover ? (
-                      <Image src={g.cover} alt="" fill unoptimized />
+                      <SafeImage
+                        src={g.cover}
+                        alt=""
+                        fill
+                        sizes="(max-width: 680px) 32vw, 220px"
+                      />
                     ) : (
                       g.title
                     )}
@@ -127,7 +136,13 @@ export default async function Replay({
                 {year - 1}
               </p>
             ) : null}
-            <section>
+            <nav className={s.chapters} aria-label="Replay chapters">
+              <a href="#most-played">Most played ↗</a>
+              <a href="#setup">Your setup ↗</a>
+              <a href="#spending">Spending ↗</a>
+              <a href="#timeline">Monthly timeline ↗</a>
+            </nav>
+            <section id="most-played">
               <small>01 / Most played</small>
               <h2>
                 {games[1]?.hours === games[0].hours
@@ -140,13 +155,7 @@ export default async function Replay({
                   <Link className={s.row} key={g.id} href={"/game/" + g.id}>
                     <b>0{i + 1}</b>
                     {g.cover ? (
-                      <Image
-                        src={g.cover}
-                        width={64}
-                        height={96}
-                        alt=""
-                        unoptimized
-                      />
+                      <SafeImage src={g.cover} width={64} height={96} alt="" />
                     ) : (
                       <span />
                     )}
@@ -163,7 +172,7 @@ export default async function Replay({
                 );
               })}
             </section>
-            <section className={s.console}>
+            <section id="setup" className={s.console}>
               <small>02 / Where you played</small>
               <h2>Your setup in rotation.</h2>
               <Setup mix={report.mix} total={total} />
@@ -198,7 +207,7 @@ export default async function Replay({
                 </p>
               </section>
             )}
-            <section className={s.shopping}>
+            <section id="spending" className={s.shopping}>
               <div>
                 <small>04 / The price of play</small>
                 <h2>
@@ -275,12 +284,11 @@ export default async function Replay({
                       >
                         <span>{label}</span>
                         {game.cover ? (
-                          <Image
+                          <SafeImage
                             src={game.cover}
                             width={132}
                             height={198}
                             alt=""
-                            unoptimized
                           />
                         ) : (
                           <strong>★</strong>
@@ -305,7 +313,7 @@ export default async function Replay({
                 </details>
               )}
             </section>
-            <section>
+            <section id="timeline">
               <small>06 / Monthly playtime</small>
               <h2>
                 {months.filter((h) => h === peak).length > 1
@@ -313,25 +321,29 @@ export default async function Replay({
                   : labels[months.indexOf(peak)] + " playtime"}{" "}
                 · {fmt(peak)} hours
               </h2>
-              <div className={s.chart}>
-                {months.map((h, i) => (
-                  <div key={i}>
-                    <span>{fmt(h)}</span>
-                    <i
-                      style={{
-                        height: (70 * h) / peak + "%",
-                        transitionDelay: i * 40 + "ms",
-                        background: h === peak ? "#d4ff47" : "#ab98ff",
-                      }}
-                    />
-                    {labels[i]}
-                  </div>
-                ))}
-              </div>
+              <MonthlyTimeline
+                months={months}
+                games={games.map(({ id, title, monthlyHours }) => ({
+                  id,
+                  title,
+                  monthlyHours,
+                }))}
+              />
               <Link className={s.more} href={"/monthly-log?year=" + year}>
                 Explore the {year} monthly log →
               </Link>
             </section>
+            <footer className={s.outro}>
+              <small>That was your {year}.</small>
+              <h2>{games.length} games. Your own story.</h2>
+              <p>
+                Based on your recorded monthly playtime. Every hour has a game
+                behind it.
+              </p>
+              <Link className={s.more} href={"/rankings?year=" + year}>
+                Rank your {year} games →
+              </Link>
+            </footer>
           </Story>
         )}
       </article>

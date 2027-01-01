@@ -7,10 +7,11 @@ type LookupState =
   | { kind: "idle" }
   | { kind: "loading" }
   | { kind: "found"; result: MetacriticScoreResult }
-  | { kind: "missing" }
+  | { kind: "missing"; linked: boolean }
   | { kind: "error"; message: string };
 
 const MATCH_LABELS: Record<MetacriticScoreResult["matchType"], string> = {
+  link: "from your link",
   exact: "",
   close: "close title match",
   partial: "partial title match - double-check",
@@ -34,18 +35,20 @@ export default function MetacriticScoreField({
   // score is fetched automatically (used after picking a search result).
   autoFillKey?: string | null;
 }) {
+  const [link, setLink] = useState("");
   const [lookup, setLookup] = useState<LookupState>({ kind: "idle" });
   const requestIdRef = useRef(0);
   const valueRef = useRef(value);
 
   const fetchScore = useCallback(
-    async (overwrite: boolean) => {
+    async (overwrite: boolean, manualLink = "") => {
       const cleanTitle = title.trim();
 
-      if (!cleanTitle) return;
+      if (!cleanTitle && !manualLink) return;
 
       const requestId = ++requestIdRef.current;
       const params = new URLSearchParams({ title: cleanTitle });
+      if (manualLink) params.set("link", manualLink);
       const year = release.slice(0, 4);
 
       if (/^\d{4}$/.test(year)) params.set("year", year);
@@ -68,10 +71,11 @@ export default function MetacriticScoreField({
         const result = data.result as MetacriticScoreResult | null;
 
         if (!result) {
-          setLookup({ kind: "missing" });
+          setLookup({ kind: "missing", linked: Boolean(manualLink) });
           return;
         }
 
+        if (manualLink) setLink("");
         setLookup({ kind: "found", result });
 
         if (overwrite || !String(valueRef.current ?? "").trim()) {
@@ -102,8 +106,9 @@ export default function MetacriticScoreField({
     requestIdRef.current++;
 
     const timeout = window.setTimeout(() => {
+      setLink("");
+      setLookup({ kind: "idle" });
       if (!autoFillKey) {
-        setLookup({ kind: "idle" });
         return;
       }
 
@@ -120,7 +125,11 @@ export default function MetacriticScoreField({
       <div className="flex gap-2">
         <input
           value={value}
-          onChange={(e) => onChange(e.target.value)}
+          onChange={(e) => {
+            requestIdRef.current++;
+            setLookup({ kind: "idle" });
+            onChange(e.target.value);
+          }}
           placeholder="Score"
           className="min-w-0 flex-1 rounded-xl border border-zinc-700 bg-black px-4 py-3"
         />
@@ -132,6 +141,30 @@ export default function MetacriticScoreField({
           className="shrink-0 rounded-xl border border-zinc-700 px-3 text-sm font-semibold text-zinc-300 hover:border-yellow-500 hover:text-yellow-400 disabled:opacity-50"
         >
           {lookup.kind === "loading" ? "..." : "MC"}
+        </button>
+      </div>
+
+      <div className="flex gap-2">
+        <input
+          aria-label="Metacritic game link"
+          inputMode="url"
+          value={link}
+          onChange={(e) => setLink(e.target.value)}
+          onKeyDown={(e) => {
+            if (e.key !== "Enter") return;
+            e.preventDefault();
+            if (link.trim() && lookup.kind !== "loading") fetchScore(true, link.trim());
+          }}
+          placeholder="Wrong match? Paste a Metacritic game link"
+          className="min-w-0 flex-1 rounded-xl border border-zinc-700 bg-black px-3 py-2 text-xs"
+        />
+        <button
+          type="button"
+          onClick={() => fetchScore(true, link.trim())}
+          disabled={!link.trim() || lookup.kind === "loading"}
+          className="shrink-0 rounded-xl border border-zinc-700 px-3 text-xs font-semibold hover:border-yellow-500 disabled:opacity-50"
+        >
+          Use link
         </button>
       </div>
 
@@ -168,7 +201,9 @@ export default function MetacriticScoreField({
       )}
 
       {lookup.kind === "missing" && (
-        <p className="px-1 text-xs text-zinc-500">No Metacritic score found</p>
+        <p className="px-1 text-xs text-zinc-500">
+          {lookup.linked ? "No published Metascore on that page. Score unchanged." : "No Metacritic score found"}
+        </p>
       )}
 
       {lookup.kind === "error" && (

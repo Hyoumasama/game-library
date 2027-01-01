@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { summarize, insights } from "../../lib/replay.ts";
 
-test("Replay ranks by annual time, counting each game and month once", () => {
+test("Replay ranks by annual time, aggregating all log entries by game and month", () => {
   const entry = { title: "Game", game_id: 1, month: 1, hours: "2.5" };
   const result = summarize([
     entry,
@@ -16,6 +16,9 @@ test("Replay ranks by annual time, counting each game and month once", () => {
   assert.equal(result.games[0].months.size, 2);
   assert.equal(result.months[0], 11);
   assert.equal(result.months[11], 2.5);
+  assert.equal(result.games[0].monthlyHours[0], 5);
+  assert.equal(result.games[0].monthlyHours[11], 2.5);
+  assert.equal(result.games[1].monthlyHours[11], 0);
 });
 
 test("Replay ignores invalid months and missing time", () => {

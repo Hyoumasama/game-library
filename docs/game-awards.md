@@ -18,7 +18,17 @@ PC Gamer covers the official editorial awards from 2013 through 2025, plus two s
 
 Steam covers 2016 through 2025. The 2023–2025 ballots come directly from Valve and are published. The 2016–2022 editions use a cited historical archive and remain provisional. The 2016 and 2017 ballots had no overall Game of the Year award.
 
-The 2026 result sets will appear in the year picker once there are published results to import.
+The December 25, 2026 refresh adds The Game Awards 2026 (31 categories), Golden Joystick 2025 and 2026 (25 categories each), PC Gamer 2026 (16 categories), and the 2025 seasons of D.I.C.E. (24 categories), GDCA (12), and BAFTA (18), whose ceremonies took place in spring 2026. The spring ceremonies retain the existing season convention. All seven shows were checked against current sources; the eight added editions contain 151 winners/recipients.
+
+Steam 2026 has 14 categories and 70 confirmed finalists. Voting closes January 2, 2027. The edition remains incomplete with `results_pending: true`, and all entries remain nominees until official winners are announced. The importer permits a competitive category without a winner only with that explicit flag on an incomplete edition. Published editions still require one winner per competitive category.
+
+The page defaults to the newest available season and All shows. Year and Show are the only header selectors. The duplicate year tabs, summary counts, comparison prompt, and edition-coverage panel were removed. All entries, Owned games, Winners, search, and the category selector remain. Year and show selections are preserved in URLs.
+
+Source links, counts, and immutable payload digests for the refresh are in [the refresh report](../data/awards/refresh-2026-report.json). Golden Joystick 2026 contains the 25 official winners; its results page does not include shortlists. Golden Joystick 2025 includes the organizer’s available shortlists. No shortlists were inferred.
+
+The refresh is applied with `20261225080011_refresh_awards_2026.sql`. The verified TGA 2026 payload is also available through the existing authenticated import route. Existing applied historical migrations remain unchanged. New editions require a reviewed data import; the archive is not scraped automatically on page loads.
+
+Validation: 68 core tests, 15 awards tests (including repeat import and pending-result publication rejection), TypeScript, targeted ESLint, a production Webpack build, and browser checks at 1440, 768, and 390 pixels. The isolated workspace reuses installed dependencies through a junction, which Turbopack does not support. Browser checks run with remote artwork blocked and verify filters, URL persistence, pending Steam results, and no horizontal overflow. Run `node scripts/awards/check-refresh.mjs` against a preview containing the refresh; see [the browser report](awards-refresh-browser-report.json).
 
 ## Verified history
 

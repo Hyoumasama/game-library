@@ -2,6 +2,7 @@
 
 import { useId, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
+import MonthlyLogHoursInput from "./MonthlyLogHoursInput";
 
 type EditableLog = {
   log_id: number;
@@ -19,6 +20,7 @@ export default function MonthlyLogEditButton({ log }: { log: EditableLog }) {
   const headingId = useId();
   const dialog = useRef<HTMLDialogElement>(null);
   const saving = useRef(false);
+  const [inputVersion, setInputVersion] = useState(0);
   const [hours, setHours] = useState(String(log.hours));
   const [month, setMonth] = useState(String(log.month));
   const [year, setYear] = useState(String(log.year));
@@ -26,6 +28,7 @@ export default function MonthlyLogEditButton({ log }: { log: EditableLog }) {
   const [error, setError] = useState("");
 
   function open() {
+    setInputVersion((version) => version + 1);
     setHours(String(log.hours));
     setMonth(String(log.month));
     setYear(String(log.year));
@@ -35,7 +38,7 @@ export default function MonthlyLogEditButton({ log }: { log: EditableLog }) {
 
   async function save(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    if (saving.current) return;
+    if (saving.current || !Number.isFinite(Number(hours)) || Number(hours) <= 0) return;
     saving.current = true;
     setIsSaving(true);
     setError("");
@@ -79,11 +82,7 @@ export default function MonthlyLogEditButton({ log }: { log: EditableLog }) {
           <h2 id={headingId} className="text-xl font-black">Edit Monthly Log</h2>
           <p className="mt-2 text-sm font-semibold text-zinc-400">{log.title}</p>
           <fieldset disabled={isSaving} className="mt-5 space-y-4 disabled:opacity-60">
-            <label className="block text-sm font-bold text-zinc-400">
-              Log Hours
-              <input autoFocus required type="number" min="0.01" step="0.01" value={hours}
-                onChange={(event) => setHours(event.target.value)} className={inputClass} />
-            </label>
+            <MonthlyLogHoursInput key={inputVersion} label="Log Hours" value={hours} onChange={setHours} />
             <p className="text-xs font-semibold text-zinc-500">Enter hours for this log. The game’s total adjusts automatically.</p>
             <div className="grid grid-cols-2 gap-3">
               <label className="block text-sm font-bold text-zinc-400">
@@ -103,7 +102,7 @@ export default function MonthlyLogEditButton({ log }: { log: EditableLog }) {
           <div className="mt-6 flex justify-end gap-3">
             <button type="button" disabled={isSaving} onClick={() => dialog.current?.close()}
               className="rounded-xl border border-zinc-700 px-4 py-2 text-sm font-bold disabled:opacity-50">Cancel</button>
-            <button type="submit" disabled={isSaving}
+            <button type="submit" disabled={isSaving || !Number.isFinite(Number(hours)) || Number(hours) <= 0}
               className="rounded-xl bg-cyan-300 px-4 py-2 text-sm font-black text-black disabled:opacity-50">
               {isSaving ? "Saving…" : "Save Changes"}
             </button>

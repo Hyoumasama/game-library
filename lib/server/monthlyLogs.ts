@@ -13,9 +13,11 @@ type MonthlyLog = {
   games:
     | {
         steam_vertical_cover: string | null;
+        cover_url: string | null;
       }
     | {
         steam_vertical_cover: string | null;
+        cover_url: string | null;
       }[]
     | null;
 };
@@ -23,10 +25,12 @@ export function getSteamVerticalCover(log: MonthlyLog) {
   if (!log.games) return null;
 
   if (Array.isArray(log.games)) {
-    return log.games[0]?.steam_vertical_cover || null;
+    return (
+      log.games[0]?.steam_vertical_cover || log.games[0]?.cover_url || null
+    );
   }
 
-  return log.games.steam_vertical_cover;
+  return log.games.steam_vertical_cover || log.games.cover_url;
 }
 async function fetchMonthlyLogYears() {
   // Paged: monthly_play_logs grows every month and Supabase silently caps
@@ -55,7 +59,7 @@ async function fetchMonthlyLogsForYear(year: number) {
     supabase
       .from("monthly_play_logs")
       .select(
-        "log_id, game_id, title, hours, month, year, created_at, games(steam_vertical_cover)",
+        "log_id, game_id, title, hours, month, year, created_at, games(steam_vertical_cover,cover_url)",
       )
       .eq("year", year)
       .order("month", { ascending: false })

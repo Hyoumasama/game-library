@@ -1,0 +1,982 @@
+{
+  "organization": "bafta",
+  "year": 2025,
+  "ceremony_name": "22nd BAFTA Games Awards",
+  "ceremony_date": "2026-04-17",
+  "status": "published",
+  "verified": true,
+  "source_url": "https://www.bafta.org/awards/games/?award-year=2026",
+  "official_source_url": "https://www.bafta.org/awards/games/?award-year=2026",
+  "verification_notes": "Reviewed 2026-12-25 against the cited results. 2025 season; 2026 ceremony. Competitive nominees from the cited edition archive; all winners and the Fellowship checked against BAFTA’s official winners announcement.",
+  "data_notes": "2025 season; 2026 ceremony. Competitive nominees from the cited edition archive; all winners and the Fellowship checked against BAFTA’s official winners announcement.",
+  "categories": [
+    {
+      "key": "best-game",
+      "name": "Best Game",
+      "display_order": 0,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "clair-obscur-expedition-33",
+          "nominee_name": "Clair Obscur: Expedition 33",
+          "nominee_type": "game",
+          "game_title": "Clair Obscur: Expedition 33",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "arc-raiders",
+          "nominee_name": "ARC Raiders",
+          "nominee_type": "game",
+          "game_title": "ARC Raiders",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "blue-prince",
+          "nominee_name": "Blue Prince",
+          "nominee_type": "game",
+          "game_title": "Blue Prince",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "dispatch",
+          "nominee_name": "Dispatch",
+          "nominee_type": "game",
+          "game_title": "Dispatch",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "ghost-of-y-tei",
+          "nominee_name": "Ghost of Yōtei",
+          "nominee_type": "game",
+          "game_title": "Ghost of Yōtei",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "indiana-jones-and-the-great-circle",
+          "nominee_name": "Indiana Jones and the Great Circle",
+          "nominee_type": "game",
+          "game_title": "Indiana Jones and the Great Circle",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "animation",
+      "name": "Animation",
+      "display_order": 10,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "dispatch",
+          "nominee_name": "Dispatch",
+          "nominee_type": "game",
+          "game_title": "Dispatch",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "battlefield-6",
+          "nominee_name": "Battlefield 6",
+          "nominee_type": "game",
+          "game_title": "Battlefield 6",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "death-stranding-2-on-the-beach",
+          "nominee_name": "Death Stranding 2: On the Beach",
+          "nominee_type": "game",
+          "game_title": "Death Stranding 2: On the Beach",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "ghost-of-y-tei",
+          "nominee_name": "Ghost of Yōtei",
+          "nominee_type": "game",
+          "game_title": "Ghost of Yōtei",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "hades-ii",
+          "nominee_name": "Hades II",
+          "nominee_type": "game",
+          "game_title": "Hades II",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "hollow-knight-silksong",
+          "nominee_name": "Hollow Knight: Silksong",
+          "nominee_type": "game",
+          "game_title": "Hollow Knight: Silksong",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "artistic-achievement",
+      "name": "Artistic Achievement",
+      "display_order": 20,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "death-stranding-2-on-the-beach",
+          "nominee_name": "Death Stranding 2: On the Beach",
+          "nominee_type": "game",
+          "game_title": "Death Stranding 2: On the Beach",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "clair-obscur-expedition-33",
+          "nominee_name": "Clair Obscur: Expedition 33",
+          "nominee_type": "game",
+          "game_title": "Clair Obscur: Expedition 33",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "dispatch",
+          "nominee_name": "Dispatch",
+          "nominee_type": "game",
+          "game_title": "Dispatch",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "ghost-of-y-tei",
+          "nominee_name": "Ghost of Yōtei",
+          "nominee_type": "game",
+          "game_title": "Ghost of Yōtei",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "hollow-knight-silksong",
+          "nominee_name": "Hollow Knight: Silksong",
+          "nominee_type": "game",
+          "game_title": "Hollow Knight: Silksong",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "south-of-midnight",
+          "nominee_name": "South of Midnight",
+          "nominee_type": "game",
+          "game_title": "South of Midnight",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "audio-achievement",
+      "name": "Audio Achievement",
+      "display_order": 30,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "dispatch",
+          "nominee_name": "Dispatch",
+          "nominee_type": "game",
+          "game_title": "Dispatch",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "arc-raiders",
+          "nominee_name": "ARC Raiders",
+          "nominee_type": "game",
+          "game_title": "ARC Raiders",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "clair-obscur-expedition-33",
+          "nominee_name": "Clair Obscur: Expedition 33",
+          "nominee_type": "game",
+          "game_title": "Clair Obscur: Expedition 33",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "death-stranding-2-on-the-beach",
+          "nominee_name": "Death Stranding 2: On the Beach",
+          "nominee_type": "game",
+          "game_title": "Death Stranding 2: On the Beach",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "ghost-of-y-tei",
+          "nominee_name": "Ghost of Yōtei",
+          "nominee_type": "game",
+          "game_title": "Ghost of Yōtei",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "indiana-jones-and-the-great-circle",
+          "nominee_name": "Indiana Jones and the Great Circle",
+          "nominee_type": "game",
+          "game_title": "Indiana Jones and the Great Circle",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "british-game",
+      "name": "British Game",
+      "display_order": 40,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "atomfall",
+          "nominee_name": "Atomfall",
+          "nominee_type": "game",
+          "game_title": "Atomfall",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "citizen-sleeper-2-starward-vector",
+          "nominee_name": "Citizen Sleeper 2: Starward Vector",
+          "nominee_type": "game",
+          "game_title": "Citizen Sleeper 2: Starward Vector",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "mafia-the-old-country",
+          "nominee_name": "Mafia: The Old Country",
+          "nominee_type": "game",
+          "game_title": "Mafia: The Old Country",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "monument-valley-3",
+          "nominee_name": "Monument Valley 3",
+          "nominee_type": "game",
+          "game_title": "Monument Valley 3",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "powerwash-simulator-2",
+          "nominee_name": "PowerWash Simulator 2",
+          "nominee_type": "game",
+          "game_title": "PowerWash Simulator 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "two-point-museum",
+          "nominee_name": "Two Point Museum",
+          "nominee_type": "game",
+          "game_title": "Two Point Museum",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "debut-game",
+      "name": "Debut Game",
+      "display_order": 50,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "clair-obscur-expedition-33",
+          "nominee_name": "Clair Obscur: Expedition 33",
+          "nominee_type": "game",
+          "game_title": "Clair Obscur: Expedition 33",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "blue-prince",
+          "nominee_name": "Blue Prince",
+          "nominee_type": "game",
+          "game_title": "Blue Prince",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "consume-me",
+          "nominee_name": "Consume Me",
+          "nominee_type": "game",
+          "game_title": "Consume Me",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "despelote",
+          "nominee_name": "Despelote",
+          "nominee_type": "game",
+          "game_title": "Despelote",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "dispatch",
+          "nominee_name": "Dispatch",
+          "nominee_type": "game",
+          "game_title": "Dispatch",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "the-midnight-walk",
+          "nominee_name": "The Midnight Walk",
+          "nominee_type": "game",
+          "game_title": "The Midnight Walk",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "evolving-game",
+      "name": "Evolving Game",
+      "display_order": 60,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "no-mans-sky",
+          "nominee_name": "No Man's Sky",
+          "nominee_type": "game",
+          "game_title": "No Man's Sky",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "fallout-76",
+          "nominee_name": "Fallout 76",
+          "nominee_type": "game",
+          "game_title": "Fallout 76",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "helldivers-2",
+          "nominee_name": "Helldivers 2",
+          "nominee_type": "game",
+          "game_title": "Helldivers 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "hitman-world-of-assassination",
+          "nominee_name": "Hitman World of Assassination",
+          "nominee_type": "game",
+          "game_title": "Hitman World of Assassination",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "vampire-survivors",
+          "nominee_name": "Vampire Survivors",
+          "nominee_type": "game",
+          "game_title": "Vampire Survivors",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "warhammer-40-000-space-marine-2",
+          "nominee_name": "Warhammer 40,000: Space Marine 2",
+          "nominee_type": "game",
+          "game_title": "Warhammer 40,000: Space Marine 2",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "family",
+      "name": "Family",
+      "display_order": 70,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "lego-party",
+          "nominee_name": "Lego Party",
+          "nominee_type": "game",
+          "game_title": "LEGO Party!",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "donkey-kong-bananza",
+          "nominee_name": "Donkey Kong Bananza",
+          "nominee_type": "game",
+          "game_title": "Donkey Kong Bananza",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "is-this-seat-taken",
+          "nominee_name": "Is This Seat Taken?",
+          "nominee_type": "game",
+          "game_title": "Is This Seat Taken?",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "mario-kart-world",
+          "nominee_name": "Mario Kart World",
+          "nominee_type": "game",
+          "game_title": "Mario Kart World",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "powerwash-simulator-2",
+          "nominee_name": "PowerWash Simulator 2",
+          "nominee_type": "game",
+          "game_title": "PowerWash Simulator 2",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "two-point-museum",
+          "nominee_name": "Two Point Museum",
+          "nominee_type": "game",
+          "game_title": "Two Point Museum",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "game-beyond-entertainment",
+      "name": "Game Beyond Entertainment",
+      "display_order": 80,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "despelote",
+          "nominee_name": "Despelote",
+          "nominee_type": "game",
+          "game_title": "Despelote",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "and-roger",
+          "nominee_name": "And Roger",
+          "nominee_type": "game",
+          "game_title": "And Roger",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "citizen-sleeper-2-starward-vector",
+          "nominee_name": "Citizen Sleeper 2: Starward Vector",
+          "nominee_type": "game",
+          "game_title": "Citizen Sleeper 2: Starward Vector",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "consume-me",
+          "nominee_name": "Consume Me",
+          "nominee_type": "game",
+          "game_title": "Consume Me",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "s-t-a-l-k-e-r-2-heart-of-chornobyl",
+          "nominee_name": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+          "nominee_type": "game",
+          "game_title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "the-alters",
+          "nominee_name": "The Alters",
+          "nominee_type": "game",
+          "game_title": "The Alters",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "game-design",
+      "name": "Game Design",
+      "display_order": 90,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "blue-prince",
+          "nominee_name": "Blue Prince",
+          "nominee_type": "game",
+          "game_title": "Blue Prince",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "ball-x-pit",
+          "nominee_name": "Ball x Pit",
+          "nominee_type": "game",
+          "game_title": "Ball x Pit",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "clair-obscur-expedition-33",
+          "nominee_name": "Clair Obscur: Expedition 33",
+          "nominee_type": "game",
+          "game_title": "Clair Obscur: Expedition 33",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "ghost-of-y-tei",
+          "nominee_name": "Ghost of Yōtei",
+          "nominee_type": "game",
+          "game_title": "Ghost of Yōtei",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "hades-ii",
+          "nominee_name": "Hades II",
+          "nominee_type": "game",
+          "game_title": "Hades II",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "split-fiction",
+          "nominee_name": "Split Fiction",
+          "nominee_type": "game",
+          "game_title": "Split Fiction",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "multiplayer",
+      "name": "Multiplayer",
+      "display_order": 100,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "arc-raiders",
+          "nominee_name": "ARC Raiders",
+          "nominee_type": "game",
+          "game_title": "ARC Raiders",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "dune-awakening",
+          "nominee_name": "Dune: Awakening",
+          "nominee_type": "game",
+          "game_title": "Dune: Awakening",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "elden-ring-nightreign",
+          "nominee_name": "Elden Ring Nightreign",
+          "nominee_type": "game",
+          "game_title": "Elden Ring Nightreign",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "lego-party",
+          "nominee_name": "Lego Party",
+          "nominee_type": "game",
+          "game_title": "LEGO Party!",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "peak",
+          "nominee_name": "Peak",
+          "nominee_type": "game",
+          "game_title": "Peak",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "split-fiction",
+          "nominee_name": "Split Fiction",
+          "nominee_type": "game",
+          "game_title": "Split Fiction",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "music",
+      "name": "Music",
+      "display_order": 110,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "ghost-of-y-tei",
+          "nominee_name": "Ghost of Yōtei",
+          "nominee_type": "game",
+          "game_title": "Ghost of Yōtei",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "clair-obscur-expedition-33",
+          "nominee_name": "Clair Obscur: Expedition 33",
+          "nominee_type": "game",
+          "game_title": "Clair Obscur: Expedition 33",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "death-stranding-2-on-the-beach",
+          "nominee_name": "Death Stranding 2: On the Beach",
+          "nominee_type": "game",
+          "game_title": "Death Stranding 2: On the Beach",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "dispatch",
+          "nominee_name": "Dispatch",
+          "nominee_type": "game",
+          "game_title": "Dispatch",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "hollow-knight-silksong",
+          "nominee_name": "Hollow Knight: Silksong",
+          "nominee_type": "game",
+          "game_title": "Hollow Knight: Silksong",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "indiana-jones-and-the-great-circle",
+          "nominee_name": "Indiana Jones and the Great Circle",
+          "nominee_type": "game",
+          "game_title": "Indiana Jones and the Great Circle",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "narrative",
+      "name": "Narrative",
+      "display_order": 120,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "kingdom-come-deliverance-ii",
+          "nominee_name": "Kingdom Come: Deliverance II",
+          "nominee_type": "game",
+          "game_title": "Kingdom Come: Deliverance II",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "blue-prince",
+          "nominee_name": "Blue Prince",
+          "nominee_type": "game",
+          "game_title": "Blue Prince",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "clair-obscur-expedition-33",
+          "nominee_name": "Clair Obscur: Expedition 33",
+          "nominee_type": "game",
+          "game_title": "Clair Obscur: Expedition 33",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "death-stranding-2-on-the-beach",
+          "nominee_name": "Death Stranding 2: On the Beach",
+          "nominee_type": "game",
+          "game_title": "Death Stranding 2: On the Beach",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "indiana-jones-and-the-great-circle",
+          "nominee_name": "Indiana Jones and the Great Circle",
+          "nominee_type": "game",
+          "game_title": "Indiana Jones and the Great Circle",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "the-alters",
+          "nominee_name": "The Alters",
+          "nominee_type": "game",
+          "game_title": "The Alters",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "new-intellectual-property",
+      "name": "New Intellectual Property",
+      "display_order": 130,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "south-of-midnight",
+          "nominee_name": "South of Midnight",
+          "nominee_type": "game",
+          "game_title": "South of Midnight",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "arc-raiders",
+          "nominee_name": "ARC Raiders",
+          "nominee_type": "game",
+          "game_title": "ARC Raiders",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "clair-obscur-expedition-33",
+          "nominee_name": "Clair Obscur: Expedition 33",
+          "nominee_type": "game",
+          "game_title": "Clair Obscur: Expedition 33",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "dispatch",
+          "nominee_name": "Dispatch",
+          "nominee_type": "game",
+          "game_title": "Dispatch",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "split-fiction",
+          "nominee_name": "Split Fiction",
+          "nominee_type": "game",
+          "game_title": "Split Fiction",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "the-alters",
+          "nominee_name": "The Alters",
+          "nominee_type": "game",
+          "game_title": "The Alters",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "performer-in-a-leading-role",
+      "name": "Performer in a Leading Role",
+      "display_order": 140,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "jennifer-english",
+          "nominee_name": "Jennifer English",
+          "nominee_type": "person",
+          "game_title": "Clair Obscur: Expedition 33",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "aaron-paul",
+          "nominee_name": "Aaron Paul",
+          "nominee_type": "person",
+          "game_title": "Dispatch",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "ben-starr",
+          "nominee_name": "Ben Starr",
+          "nominee_type": "person",
+          "game_title": "Clair Obscur: Expedition 33",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "erika-ishii",
+          "nominee_name": "Erika Ishii",
+          "nominee_type": "person",
+          "game_title": "Ghost of Yōtei",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "tom-mckay",
+          "nominee_name": "Tom McKay",
+          "nominee_type": "person",
+          "game_title": "Kingdom Come: Deliverance II",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "troy-baker",
+          "nominee_name": "Troy Baker",
+          "nominee_type": "person",
+          "game_title": "Indiana Jones and the Great Circle",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "performer-in-a-supporting-role",
+      "name": "Performer in a Supporting Role",
+      "display_order": 150,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "jeffrey-wright",
+          "nominee_name": "Jeffrey Wright",
+          "nominee_type": "person",
+          "game_title": "Dispatch",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "alix-wilton-regan",
+          "nominee_name": "Alix Wilton Regan",
+          "nominee_type": "person",
+          "game_title": "Lies of P: Overture",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "charlie-cox",
+          "nominee_name": "Charlie Cox",
+          "nominee_type": "person",
+          "game_title": "Clair Obscur: Expedition 33",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "jane-perry",
+          "nominee_name": "Jane Perry",
+          "nominee_type": "person",
+          "game_title": "Dead Take",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "kirsty-rider",
+          "nominee_name": "Kirsty Rider",
+          "nominee_type": "person",
+          "game_title": "Clair Obscur: Expedition 33",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "troy-baker",
+          "nominee_name": "Troy Baker",
+          "nominee_type": "person",
+          "game_title": "Death Stranding 2: On the Beach",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "technical-achievement",
+      "name": "Technical Achievement",
+      "display_order": 160,
+      "honorary": false,
+      "entries": [
+        {
+          "key": "ghost-of-y-tei",
+          "nominee_name": "Ghost of Yōtei",
+          "nominee_type": "game",
+          "game_title": "Ghost of Yōtei",
+          "status": "winner",
+          "image_url": null
+        },
+        {
+          "key": "arc-raiders",
+          "nominee_name": "ARC Raiders",
+          "nominee_type": "game",
+          "game_title": "ARC Raiders",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "death-stranding-2-on-the-beach",
+          "nominee_name": "Death Stranding 2: On the Beach",
+          "nominee_type": "game",
+          "game_title": "Death Stranding 2: On the Beach",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "doom-the-dark-ages",
+          "nominee_name": "Doom: The Dark Ages",
+          "nominee_type": "game",
+          "game_title": "Doom: The Dark Ages",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "indiana-jones-and-the-great-circle",
+          "nominee_name": "Indiana Jones and the Great Circle",
+          "nominee_type": "game",
+          "game_title": "Indiana Jones and the Great Circle",
+          "status": "nominee",
+          "image_url": null
+        },
+        {
+          "key": "split-fiction",
+          "nominee_name": "Split Fiction",
+          "nominee_type": "game",
+          "game_title": "Split Fiction",
+          "status": "nominee",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "bafta-fellowship",
+      "name": "BAFTA Fellowship",
+      "display_order": 170,
+      "honorary": true,
+      "entries": [
+        {
+          "key": "ilkka-paananen",
+          "nominee_name": "Ilkka Paananen",
+          "nominee_type": "person",
+          "game_title": null,
+          "status": "winner",
+          "image_url": null
+        }
+      ]
+    }
+  ]
+}

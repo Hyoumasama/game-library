@@ -1,3 +1,4 @@
+import { getYear } from "@/lib/gameYear";
 import Link from "next/link";
 import { supabase } from "@/lib/supabase";
 import { fetchAllRows } from "@/lib/server/fetchAllRows";
@@ -57,46 +58,27 @@ const palette = [
 const MONTHLY_LOG_START_YEAR = 2024;
 const STILL_PLAYING_START_YEAR = 2026;
 
-type GameRelation =
-  | {
-      id: number;
-      title: string | null;
-      release: string | null;
-      date_started: string | null;
-      date_of_purchase: string | null;
-      completion_last_played: string | null;
-      steam_vertical_cover: string | null;
-      cover_url: string | null;
-      wide_cover_url: string | null;
-      platform: string | null;
-      hardware: string | null;
-      store: string | null;
-      status: string | null;
-      score: string | number | null;
-      price: string | number | null;
-      genres: string[] | null;
-      hours_played: string | number | null;
-    }
-  | {
-      id: number;
-      title: string | null;
-      release: string | null;
-      date_started: string | null;
-      date_of_purchase: string | null;
-      completion_last_played: string | null;
-      steam_vertical_cover: string | null;
-      cover_url: string | null;
-      wide_cover_url: string | null;
-      platform: string | null;
-      hardware: string | null;
-      store: string | null;
-      status: string | null;
-      score: string | number | null;
-      price: string | number | null;
-      genres: string[] | null;
-      hours_played: string | number | null;
-    }[]
-  | null;
+type StatsGame = {
+  id: number;
+  title: string | null;
+  release: string | null;
+  date_started: string | null;
+  date_of_purchase: string | null;
+  completion_last_played: string | null;
+  steam_vertical_cover: string | null;
+  cover_url: string | null;
+  wide_cover_url: string | null;
+  platform: string | null;
+  hardware: string | null;
+  store: string | null;
+  status: string | null;
+  score: string | number | null;
+  price: string | number | null;
+  genres: string[] | null;
+  hours_played: string | number | null;
+};
+
+type GameRelation = StatsGame | StatsGame[] | null;
 
 type PlayLog = {
   log_id: number;
@@ -275,18 +257,6 @@ function getWideCover(log: PlayLog) {
   );
 }
 
-function getYear(value: string | null | undefined) {
-  if (!value) return null;
-  const text = String(value).trim();
-  const fourDigitYear = text.match(/\b(19|20)\d{2}\b/);
-  if (fourDigitYear) return Number(fourDigitYear[0]);
-
-  const excelDateYear = text.match(/\b\d{1,2}[-/][A-Za-z]{3,9}[-/](\d{2})\b/);
-  if (excelDateYear) return 2000 + Number(excelDateYear[1]);
-
-  const parsedDate = new Date(text);
-  return Number.isNaN(parsedDate.getTime()) ? null : parsedDate.getFullYear();
-}
 
 function getMonth(value: string | null | undefined) {
   if (!value) return null;
@@ -1032,7 +1002,7 @@ async function fetchStatsYearData(year: number) {
   const distRows: DistributedHoursRow[] = [];
   let distGameIds: number[] = [];
   const distributedErrorMessage: string | null = null;
-  const distGamesMap: Record<number, any> = {};
+  const distGamesMap: Record<number, StatsGame> = {};
 
   if (useArchiveTimeline && Number.isInteger(year)) {
     // Fetch distributed hours for historical years only.
@@ -1048,14 +1018,9 @@ async function fetchStatsYearData(year: number) {
     );
 
     if (distributedError) {
-      console.error("get_distributed_game_hours error:", {
-        code: (distributedError as any).code,
-        message: (distributedError as any).message,
-        details: (distributedError as any).details,
-        hint: (distributedError as any).hint,
-      });
+      console.error("get_distributed_game_hours error:", distributedError);
       throw new Error(
-        (distributedError as any).message || "Failed to load distributed game hours"
+        distributedError.message || "Failed to load distributed game hours"
       );
     }
 
@@ -1072,21 +1037,16 @@ async function fetchStatsYearData(year: number) {
         .select(
           `id, title, release, date_started, date_of_purchase, completion_last_played, steam_vertical_cover, cover_url, wide_cover_url, platform, hardware, store, status, score, price, genres, hours_played`
         )
-        .in("id", distGameIds as any[]);
+        .in("id", distGameIds);
 
       if (distGamesError) {
-        console.error("Failed to fetch distributed games metadata:", {
-          code: (distGamesError as any).code,
-          message: (distGamesError as any).message,
-          details: (distGamesError as any).details,
-          hint: (distGamesError as any).hint,
-        });
+        console.error("Failed to fetch distributed games metadata:", distGamesError);
         throw new Error(
-          (distGamesError as any).message || "Failed to load distributed games metadata"
+          distGamesError.message || "Failed to load distributed games metadata"
         );
       }
 
-      (distGames || []).forEach((g: any) => {
+      ((distGames || []) as StatsGame[]).forEach((g) => {
         distGamesMap[Number(g.id)] = g;
       });
     }
@@ -1311,7 +1271,7 @@ export default async function StatsPage({ searchParams }: StatsPageProps) {
     hours: Number(g.hours_played || 0),
     month: getMonth(g.completion_last_played) || 1,
     year: year,
-    games: archiveGames[idx] as any,
+    games: archiveGames[idx],
     isEstimated: useArchiveTimeline,
   }));
 

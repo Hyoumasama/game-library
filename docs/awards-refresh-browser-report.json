@@ -1,0 +1,24 @@
+{
+  "environment": "isolated PGlite preview",
+  "results": [
+    {
+      "width": 1440,
+      "all": 289,
+      "winners": 31,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "all": 289,
+      "winners": 31,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "all": 289,
+      "winners": 31,
+      "overflow": false
+    }
+  ],
+  "errors": []
+}

@@ -2,7 +2,7 @@
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { load } from 'cheerio';
-import { giFacts, gematsuFacts, listFacts } from './review-sources.mjs';
+import { giFacts, gematsuFacts } from './review-sources.mjs';
 await mkdir('data/awards/verification',{recursive:true});
 const sources=[];
 const add=(id,url,content,categories)=>sources.push({id,url,retrieved_at:'2026-10-08',sha256:createHash('sha256').update(content).digest('hex'),categories});

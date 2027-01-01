@@ -16,6 +16,7 @@ export function summarize(entries: Entry[]) {
       cover?: string | null;
       hours: number;
       months: Set<number>;
+      monthlyHours: number[];
     }
   >();
   for (const entry of entries) {
@@ -36,9 +37,11 @@ export function summarize(entries: Entry[]) {
       cover: entry.cover,
       hours: 0,
       months: new Set<number>(),
+      monthlyHours: Array<number>(12).fill(0),
     };
     game.hours += hours;
     game.months.add(month);
+    game.monthlyHours[month - 1] += hours;
     byGame.set(game.id, game);
   }
   const games = [...byGame.values()].sort(

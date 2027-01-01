@@ -54,6 +54,7 @@ const equivalents: Record<string, Record<string, string>> = {
     "ultimate-game-of-the-year": "game-of-the-year", "best-storytelling": "best-narrative",
     "best-visual-design": "best-art-direction", "most-wanted-game": "most-anticipated-game",
     "best-soundtrack": "best-score-and-music", "still-playing-award-console-pc": "best-ongoing-game",
+    "still-playing-award-pc-console": "best-ongoing-game",
     "best-lead-performer": "performer-in-a-leading-role", "best-supporting-performer": "performer-in-a-supporting-role",
     "best-indie-game": "best-independent-game", "best-game-adaptation": "best-adaptation",
     "best-game-expansion": "best-game-expansion",

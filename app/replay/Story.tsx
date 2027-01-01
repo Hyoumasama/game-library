@@ -1,7 +1,8 @@
 "use client";
 import Image from "next/image";
+import Link from "next/link";
 import { getIcon } from "@/lib/gameIcons";
-import { useState } from "react";
+import { useState, useTransition } from "react";
 
 import { useEffect, useRef } from "react";
 import { useRouter } from "next/navigation";
@@ -9,11 +10,17 @@ import styles from "./replay.module.css";
 
 export function YearPicker({ years, year }: { years: number[]; year: number }) {
   const router = useRouter();
+  const [pending, startTransition] = useTransition();
   return (
     <select
       aria-label="Replay year"
+      aria-busy={pending}
+      disabled={pending}
       value={year}
-      onChange={(event) => router.push("/replay?year=" + event.target.value)}
+      onChange={(event) => {
+        const next = event.target.value;
+        startTransition(() => router.push("/replay?year=" + next));
+      }}
     >
       {years.map((y) => (
         <option key={y}>{y}</option>
@@ -25,12 +32,11 @@ export function YearPicker({ years, year }: { years: number[]; year: number }) {
 export function Story({ children }: { children: React.ReactNode }) {
   const root = useRef<HTMLDivElement>(null);
   useEffect(() => {
-    if (
-      !root.current ||
-      matchMedia("(prefers-reduced-motion: reduce)").matches ||
-      !window.IntersectionObserver
-    )
-      return;
+    if (!root.current || !window.IntersectionObserver) return;
+    const sections = [...root.current.querySelectorAll("section")];
+    const motion = matchMedia("(prefers-reduced-motion: reduce)");
+    const reveal = () =>
+      sections.forEach((section) => section.classList.remove(styles.pending));
     const observer = new IntersectionObserver(
       (entries) => {
         for (const entry of entries) {
@@ -41,11 +47,28 @@ export function Story({ children }: { children: React.ReactNode }) {
       },
       { threshold: 0.06 },
     );
-    for (const section of root.current.querySelectorAll("section")) {
-      section.classList.add(styles.pending);
-      observer.observe(section);
-    }
-    return () => observer.disconnect();
+    const update = () => {
+      observer.disconnect();
+      if (motion.matches) return reveal();
+      for (const section of sections) {
+        section.classList.add(styles.pending);
+        observer.observe(section);
+      }
+    };
+    const onFocus = (event: FocusEvent) => {
+      if (event.target instanceof Element)
+        event.target.closest("section")?.classList.remove(styles.pending);
+    };
+    update();
+    motion.addEventListener("change", update);
+    const element = root.current;
+    element.addEventListener("focusin", onFocus);
+    return () => {
+      observer.disconnect();
+      motion.removeEventListener("change", update);
+      element.removeEventListener("focusin", onFocus);
+      reveal();
+    };
   }, []);
   return <div ref={root}>{children}</div>;
 }
@@ -59,11 +82,87 @@ const colors = [
   "#ffa7de",
   "#9dabc0",
 ];
+const monthNames = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" ");
+const hoursLabel = (hours: number) =>
+  hours.toLocaleString("en-US", { maximumFractionDigits: 1 });
+
+export function MonthlyTimeline({
+  months,
+  games,
+}: {
+  months: number[];
+  games: { id: number; title: string; monthlyHours: number[] }[];
+}) {
+  const peak = Math.max(...months) || 1;
+  const [month, setMonth] = useState(months.indexOf(Math.max(...months)));
+  const leaders = games
+    .filter((game) => game.monthlyHours[month] > 0)
+    .sort(
+      (a, b) =>
+        b.monthlyHours[month] - a.monthlyHours[month] ||
+        a.title.localeCompare(b.title),
+    );
+  return (
+    <>
+      <p className={styles.note}>Choose a month to see what you played.</p>
+      <div className={styles.chart} role="group" aria-label="Monthly playtime">
+        {months.map((hours, index) => (
+          <button
+            key={index}
+            type="button"
+            aria-pressed={month === index}
+            aria-label={`${monthNames[index]}: ${hoursLabel(hours)} hours`}
+            aria-controls="month-detail"
+            onClick={() => setMonth(index)}
+          >
+            <span>{hoursLabel(hours)}</span>
+            <i
+              aria-hidden="true"
+              style={{
+                height: `${(70 * hours) / peak}%`,
+                transitionDelay: `${index * 40}ms`,
+              }}
+            />
+            {monthNames[index]}
+          </button>
+        ))}
+      </div>
+      <div
+        id="month-detail"
+        className={styles.monthDetail}
+        aria-live="polite"
+        aria-atomic="true"
+      >
+        <div>
+          <small>{monthNames[month]} / In focus</small>
+          <h3>
+            {hoursLabel(months[month])} hours · {leaders.length}{" "}
+            {leaders.length === 1 ? "game" : "games"}
+          </h3>
+        </div>
+        {leaders.length ? (
+          <ol>
+            {leaders.slice(0, 3).map((game) => (
+              <li key={game.id}>
+                <Link href={`/game/${game.id}`}>{game.title} ↗</Link>
+                <b>{hoursLabel(game.monthlyHours[month])} h</b>
+              </li>
+            ))}
+          </ol>
+        ) : (
+          <p>No playtime recorded this month.</p>
+        )}
+      </div>
+    </>
+  );
+}
+
 export function Setup({ mix, total }: { mix: Mix; total: number }) {
   const [mode, setMode] = useState<keyof Mix>("Hardware");
   const [selected, setSelected] = useState(0);
   const rows = mix[mode];
-  const active = rows[selected];
+  const active = rows[selected] ?? rows[0];
+  if (!active || total <= 0) return <p>No playtime breakdown available.</p>;
   const icon = getIcon(active.name);
   return (
     <>

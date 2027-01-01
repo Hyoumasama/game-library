@@ -192,11 +192,11 @@ const [dateStarted, setDateStarted] = useState(
     setter(value);
   }
 
-  function loadField<T>(setter: (value: T) => void, value: T) {
+  const loadField = useCallback(<T,>(setter: (value: T) => void, value: T) => {
     if (!editedFields.current.has(setter)) setter(value);
-  }
+  }, []);
 
-  function applyGameFields(savedGame: EditableGame) {
+  const applyGameFields = useCallback((savedGame: EditableGame) => {
     loadField(setTitle, savedGame.Title || savedGame.title || "");
     loadField(setRelease, toDateInput(savedGame.Release || savedGame.release || ""));
     loadField(setStatus, savedGame.Status || savedGame.status || "Unplayed");
@@ -227,7 +227,7 @@ const [dateStarted, setDateStarted] = useState(
     loadField(setCompletionLastPlayed, toDateInput(
       savedGame["Completion Last Played"] || savedGame.completion_last_played || ""
     ));
-  }
+  }, [loadField]);
 
   function resetFormToSavedGame() {
     setQuery("");
@@ -290,7 +290,7 @@ setCompletionPercentage("");
         setLoadingGame(false);
       }
     }
-  }, [game.id]);
+  }, [game.id, applyGameFields, loadField]);
     useEffect(() => {
     if (!openSignal) return;
 

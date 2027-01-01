@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
+import MonthlyLogHoursInput from "./MonthlyLogHoursInput";
 
 type SearchGame = {
   id: number;
@@ -181,7 +182,7 @@ export default function MonthlyLogAddModal() {
         >
           <div
             onClick={(event) => event.stopPropagation()}
-            className="w-full max-w-lg rounded-2xl border border-zinc-800 bg-zinc-950 p-5 text-white shadow-2xl"
+            className="max-h-[90dvh] overflow-y-auto w-full max-w-lg rounded-2xl border border-zinc-800 bg-zinc-950 p-5 text-white shadow-2xl"
           >
             <div className="mb-5 flex items-center justify-between">
               <h2 className="text-xl font-black">Add Monthly Log</h2>
@@ -222,7 +223,7 @@ export default function MonthlyLogAddModal() {
                 )}
               </div>
 
-              <div className="grid grid-cols-1 gap-3 md:grid-cols-3">
+              <div className="grid grid-cols-1 gap-3 md:grid-cols-[1fr_2fr_1fr]">
                 <div>
                   <label className="mb-2 block text-sm font-bold text-zinc-400">
                     Previous Total
@@ -235,21 +236,8 @@ export default function MonthlyLogAddModal() {
                   />
                 </div>
 
-                <div>
-                  <label className="mb-2 block text-sm font-bold text-zinc-400">
-                    Current Total
-                  </label>
-
-                  <input
-                    value={currentTotalHours}
-                    onChange={(event) =>
-                      setCurrentTotalHours(event.target.value)
-                    }
-                    type="number"
-                    step="0.01"
-                    className="w-full rounded-xl border border-zinc-700 bg-black px-4 py-3 text-white outline-none"
-                  />
-                </div>
+                <MonthlyLogHoursInput key={selectedGame?.id ?? "none"}
+                  label="Current Total" value={currentTotalHours} onChange={setCurrentTotalHours} />
 
                 <div>
                   <label className="mb-2 block text-sm font-bold text-zinc-400">
