@@ -147,7 +147,9 @@ export function insights(year: number, games: Played, rows: Detail[]) {
   const favorite = played
     .filter((g) => Number(g.score) > 0)
     .sort((a, b) => Number(b.score) - Number(a.score))[0];
-  const regular = [...played].sort((a, b) => b.months.size - a.months.size)[0];
+  const regular = played
+    .filter((game) => game.status?.trim().toLowerCase() !== "dropped")
+    .sort((a, b) => b.months.size - a.months.size)[0];
   return {
     mix: {
       Hardware: distribution("hardware"),

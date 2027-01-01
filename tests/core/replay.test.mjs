@@ -2,6 +2,23 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { summarize, insights } from "../../lib/replay.ts";
 
+test("Dropped games keep their hours but cannot win The Regular", () => {
+  const data = summarize([
+    { game_id: 1, title: "Dropped game", hours: 10, month: 1 },
+    { game_id: 1, title: "Dropped game", hours: 10, month: 2 },
+    { game_id: 2, title: "Completed game", hours: 5, month: 1 },
+  ]);
+  const rows = [
+    { id: 1, title: "Dropped game", status: " Dropped " },
+    { id: 2, title: "Completed game", status: "Completed" },
+  ];
+  const report = insights(2026, data.games, rows);
+  assert.equal(report.regular.id, 2);
+  assert.equal(data.total, 25);
+  assert.equal(report.mix.Hardware[0].hours, 25);
+  assert.equal(insights(2026, data.games, rows.map(row => ({ ...row, status: "Dropped" }))).regular, undefined);
+});
+
 test("Replay ranks by annual time, aggregating all log entries by game and month", () => {
   const entry = { title: "Game", game_id: 1, month: 1, hours: "2.5" };
   const result = summarize([
