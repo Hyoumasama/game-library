@@ -10,3 +10,24 @@ export function getYear(value: string | null | undefined) {
   const parsedDate = new Date(text);
   return Number.isNaN(parsedDate.getTime()) ? null : parsedDate.getFullYear();
 }
+
+export function playedGameIds(
+  year: number,
+  games: {
+    id: number | string;
+    date_started: string | null;
+    completion_last_played: string | null;
+  }[],
+  logsForYear: { game_id: number | string }[],
+) {
+  const ids = new Set(logsForYear.map((log) => Number(log.game_id)));
+  for (const game of games) {
+    if (
+      getYear(game.date_started) === year ||
+      getYear(game.completion_last_played) === year
+    ) {
+      ids.add(Number(game.id));
+    }
+  }
+  return [...ids];
+}

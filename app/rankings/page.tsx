@@ -1,7 +1,7 @@
 import AppNav from "@/components/AppNav";
 import { supabase } from "@/lib/supabase";
 import { fetchAllRows } from "@/lib/server/fetchAllRows";
-import { getYear } from "@/lib/gameYear";
+import { playedGameIds } from "@/lib/gameYear";
 import { cookies } from "next/headers";
 import { ADMIN_SESSION_COOKIE, verifyAdminSessionValue } from "@/lib/adminAuth";
 import { populate } from "./model";
@@ -28,7 +28,7 @@ export default async function Page({
       supabase
         .from("games")
         .select(
-          "id,title,cover_url,steam_vertical_cover,completion_last_played",
+          "id,title,cover_url,steam_vertical_cover,date_started,completion_last_played",
         )
         .order("id")
         .range(a, b),
@@ -49,11 +49,7 @@ export default async function Page({
   ]);
   if (library.error || logs.error || saved.error)
     throw new Error("Could not load rankings");
-  const played = logs.data.length
-    ? logs.data.map((l) => Number(l.game_id))
-    : library.data
-        .filter((g) => getYear(g.completion_last_played) === year)
-        .map((g) => Number(g.id));
+  const played = playedGameIds(year, library.data, logs.data);
   const board = populate(
     saved.data?.board,
     new Set(library.data.map((g) => Number(g.id))),
