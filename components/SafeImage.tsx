@@ -13,7 +13,7 @@ const nextImageHosts = new Set([
   "i.playground.ru",
 ]);
 
-function canUseNextImage(src: string) {
+export function canUseNextImage(src: string) {
   if (src.startsWith("/")) return true;
 
   try {

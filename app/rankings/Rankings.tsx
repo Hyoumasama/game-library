@@ -3,6 +3,7 @@
 import { useRef, useState, useTransition } from "react";
 import Link from "next/link";
 import SafeImage from "@/components/SafeImage";
+import ExportRankings from "./ExportRankings";
 import { useIsAdmin } from "@/lib/useAdminStatus";
 import StatsYearSelect from "../stats/StatsYearSelect";
 import { tiers, move, type Board, type Tier, type Game } from "./model";
@@ -94,6 +95,7 @@ export default function Rankings({
         <h1 className="text-3xl font-black tracking-tight sm:text-4xl">
           Rankings
         </h1>
+        <ExportRankings board={board} games={byId} year={year} />
         <StatsYearSelect
           years={years}
           selectedYear={year}
